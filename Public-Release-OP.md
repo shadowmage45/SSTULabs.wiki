@@ -6,6 +6,9 @@ This is the public release thread for SSTU - Productions (Shadow Space Technolog
 ## Downloads:
 The most recent downloads may be found at <insert link to release page>, <insert link to curse page>, and <insert link to KerbalStuff page>.  Please see below for licensing/legal information.
 
+## Dependencies
+SSTU requires (but does not bundle) ModuleManager for complete functionality.  It may be found at: http://forum.kerbalspaceprogram.com/threads/55219-1-0-5-Module-Manager-2-6-13-%28November-9th%29-With-more-SHA-and-less-bug-%28Upgrade-!!%29
+
 ## Intent and Goals:
 The goal of SSTU is to provide a means to design low-part-count fully functional vessels while maintaining compatibility with stock parts and as many stock-balanced mods as possible.  This is accomplished through CPU-friendly parts that incorporate additional functionality beyond the main function for the part, for example including parachutes, transmitters, and RCS into command pods.  To that end, many parts are configurable in the VAB/SPH editors to allow changing geometry, visible meshes, textures, and even swapping in/out additional modules (landing legs, solar panels, etc).
 
@@ -17,12 +20,40 @@ A collection of low-mid technology parts, intended to help fill in the lower por
 * Procedural Decoupler - A procedurally created stack-decoupler.  Can change radius, height, and thickness in the editor.  Mass and ejection force depends on current physical parameters.
 * Radial Booster Decoupler - A semi-procedural / customizable radial decoupler that includes solid-rocket based separation motors beyond the normal ejection force.  Intended to be used for separation of Solid and Liquid Rocket Boosters.
 * Interstage Petal Adapter - A procedurally created interstage petal adapter (Apollo ISA style).  Allows for encapsulating a secondary payload below the primary payload, as the Apollo missions did with the Lunar Modules.  This is a true interstage adapter, where the adapter supports the full weight of the primary payload at the top of the adapter, and also supports the full weight of the secondary payload at the adapter base.  Top and bottom radius and height are all configurable in the VAB.
+* High-detail Docking Port - A higher poly alternative for the stock docking port.  Fully compatible with standard 1.25m stock docking ports.
+* Radial Materials Experiment - A radially attached version of the Materials Experiment science part.
+* RCS ports - 4-nozzle angled, and 5-nozzle flat RCS arrangements.
 
 ### Part Series - Ship Core: Series B
+A collection of upper-range tech parts, mostly larger sizes and diameters.  Intended to complement and expand upon the late-career game through giving larger lifter options (larger payload with fewer parts), and larger orbiter/vessel options (e.g. the 6-kerbal command pod and system).
+* 5m and 6.25m Customizable Fuel Tanks - available in lengths of 1xDiameter to 8xDiameter.  Many include selectable nosecone / adapter options.  Allows for in-editor switching of the contained resources.  Texture-switching is supported, with several alternate texture sets available.
+* 3.75m Command Pod, Service Module, Launch Abort System - Loosely based on the NASA's upcoming Orion CSM.  Seats 6 Kerbals.  Command Pod includes RCS, SAS, parachutes, heat shield, monopropellant, and basic transmitter.  Service module includes RCS, solar panels, SAS, main engine, monopropellant (both rcs + main engine fuel), and long-range transmitter.
+* Modular Upper Stage - An upper-stage fuel tank with customizable diameter, tank height(s), and engine mounting option.  Can configure fuel type in VAB/SPH editor.  Includes RCS for attitude control and ullage purposes.  Also includes fuel-cell functionality for long-duration missions.
 
 ### Part Series - Ship Core: Engines
+A collection of medium/high detail engines (mostly based on real-world engines).  Pre-built engine clusters are available for all of these engines, ranging from 1-9 engines, with varying engine layout and selectable mounting options.
+* F1
+* J-2
+* F1-B
+* RS-25
+* RL10A-3
+* RL10A-4 (extensible nozzle)
+* RL10B-3 (extensible nozzle)
+* More to come...
 
 ### Part Series - Lander Core
+A set of parts specifically designed to enable low-part-count lander solutions for all bodies in the stock solar system.
+* Command Pods - ~2.5, ~3.75, and ~5m lightweight command pods (2, 3, 6 kerbal capacity).  Include solar panels, RCS, and short-range transmitters.
+* Fuel segments - both solid and hollow, in 2.5, 3.75, and 5m sizes.  Hollow tanks allow for recessed engines as-per Apollo-LM and other recessed designs.
+* Engine Clusters - specially shaped/designed low-profile engine clusters for use on landers.  Both ascent and descent engine clusters are available.
+
+### Notable PartModules
+SSTU makes extensive use of custom plugin code to drive all the added functionality and customization of its parts.  Some of the more notable (and externally useful) PartModules include:
+#### SSTUEngineCluster
+Allows for clustering of any engine model; stock, mod-included, or otherwise.  All of the SSTU engine clusters are built with this module.  See the existing engine cluster configs/patches to see how this is done.
+
+#### SSTUNodeFairing
+Allows for replacement of the stock engine fairing with a procedurally created / adjustable fairing.  Depending upon configuration it can allow for in-editor adjusting of the fairing top/bottom position and radius.
 
 
 ## Legal (Licensing)
