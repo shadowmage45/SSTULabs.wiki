@@ -53,19 +53,19 @@ A set of parts specifically designed to enable low-part-count lander solutions f
 
 ### Part Series - Station Core
 A set of parts designed for orbital installations, including large multi-axis-tracking solar panel arrays, multi-port docking ports, and torus-shaped storage and habitation parts.
-#WIP-Concept#
+**WIP-Concept**
 
 ### Part Series - Base Core
-Parts designed for ground-based installations, inflatable parts and rigid-structure geodesic domes.
-#WIP-Concept#
+Parts designed for ground-based installations, inflatable parts and rigid-structure geodesic domes.  
+**WIP-Concept**
 
 ### Part Series - Rover Core
-Parts intended for low-part-count rover designs (manned and unmanned), including pre-wheeled rover bodies with selectable wheels.
-#WIP-Concept#
+Parts intended for low-part-count rover designs (manned and unmanned), including pre-wheeled rover bodies with selectable wheels.  
+**WIP-Concept**
 
 ### Part Series - Satellite Core
-Intended for low-part-count satellite (and probe) designs
-#WIP-Concept#
+Intended for low-part-count satellite (and probe) designs.  
+**WIP-Concept**
 
 
 ## Notable PartModules
