@@ -23,6 +23,10 @@ A collection of low-mid technology parts, intended to help fill in the lower por
 * High-detail Docking Port - A higher poly alternative for the stock docking port.  Fully compatible with standard 1.25m stock docking ports.
 * Radial Materials Experiment - A radially attached version of the Materials Experiment science part.
 * RCS ports - 4-nozzle angled, and 5-nozzle flat RCS arrangements.
+* 2.5m 3-man Command Pod with integrated transmitter, RCS, Batteries, Fuel Cells, Parachutes, Heat Shield, and Probe-Core.
+* 2.5m Service Module with integrated transmitter, RCS, Batteries, SAS, Fuel, Probe-Core and Engines.
+* 1.875m 2-man Command Pod with integrated transmitter, RCS, Batteries, Fuel Cells, Parachutes, Heat Shield, and Probe-Core.
+* 1.875m Service Module with integrated transmitter, RCS, Batteries, SAS, Fuel, Probe-Core and Engines.
 
 ### Part Series - Ship Core: Series B
 A collection of upper-range tech parts, mostly larger sizes and diameters.  Intended to complement and expand upon the late-career game through giving larger lifter options (larger payload with fewer parts), and larger orbiter/vessel options (e.g. the 6-kerbal command pod and system).
@@ -47,12 +51,29 @@ A set of parts specifically designed to enable low-part-count lander solutions f
 * Fuel segments - both solid and hollow, in 2.5, 3.75, and 5m sizes.  Hollow tanks allow for recessed engines as-per Apollo-LM and other recessed designs.
 * Engine Clusters - specially shaped/designed low-profile engine clusters for use on landers.  Both ascent and descent engine clusters are available.
 
-### Notable PartModules
+### Part Series - Station Core
+A set of parts designed for orbital installations, including large multi-axis-tracking solar panel arrays, multi-port docking ports, and torus-shaped storage and habitation parts.
+#WIP-Concept#
+
+### Part Series - Base Core
+Parts designed for ground-based installations, inflatable parts and rigid-structure geodesic domes.
+#WIP-Concept#
+
+### Part Series - Rover Core
+Parts intended for low-part-count rover designs (manned and unmanned), including pre-wheeled rover bodies with selectable wheels.
+#WIP-Concept#
+
+### Part Series - Satellite Core
+Intended for low-part-count satellite (and probe) designs
+#WIP-Concept#
+
+
+## Notable PartModules
 SSTU makes extensive use of custom plugin code to drive all the added functionality and customization of its parts.  Some of the more notable (and externally useful) PartModules include:
-#### SSTUEngineCluster
+### SSTUEngineCluster
 Allows for clustering of any engine model; stock, mod-included, or otherwise.  All of the SSTU engine clusters are built with this module.  See the existing engine cluster configs/patches to see how this is done.
 
-#### SSTUNodeFairing
+### SSTUNodeFairing
 Allows for replacement of the stock engine fairing with a procedurally created / adjustable fairing.  Depending upon configuration it can allow for in-editor adjusting of the fairing top/bottom position and radius.
 
 
