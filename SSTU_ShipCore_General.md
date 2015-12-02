@@ -1,4 +1,4 @@
-<!-- --- title: My page title -->
+<!-- --- title: TEST -->
 
 My page title
 ==========
