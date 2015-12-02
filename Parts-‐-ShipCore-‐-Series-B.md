@@ -3,7 +3,7 @@ A series of parts loosely inspired by the NASA Orion program.  Includes a 3.75m 
 
 ## The Parts
 
-### SC-B-CM-A - 3.75m Command Module  
+### SC-B-CM-A - 3.75m Re-Entry Command Module  
 A 6-Kerbal re-entry capable command pod with all the bells and whistles.
 * Crew Capacity: 6
 * Integrated Docking Port
@@ -19,7 +19,7 @@ A 6-Kerbal re-entry capable command pod with all the bells and whistles.
 * Electric Charge
 * Can be used with or without the service module.
 
-### SC-B-CM-B - 3.75m Command Module  
+### SC-B-CM-B - 3.75m Orbital Command Module  
 A 6-Kerbal orbital command pod with all the bells and whistles.  Same as the A model, but lacks the heat-shield, parachutes, and second bottom node (geometry changed, as it has no lower heat-shield geometry).
 * Crew Capacity: 6
 * Integrated Docking Port
