@@ -1,1 +1,1 @@
-a
+A series of parts loosely inspired by the NASA Orion program.  Includes a 3.75m command pod and accessories.
