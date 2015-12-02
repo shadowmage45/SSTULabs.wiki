@@ -1,1 +1,1 @@
-a
+A series of parts loosely inspired by the NASA Apollo program.  Includes a 2.5m command pod and accessories.
