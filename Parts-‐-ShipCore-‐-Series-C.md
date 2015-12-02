@@ -1,12 +1,8 @@
 # Ship Core: Series C
-A series of parts loosely inspired by the Russian Soyuz spacecraft.  Includes a 1.875m command pod and accessories.
+A series of parts based around a 1.875m Command Module and accessories
 
-## The Parts
+## SC-C-CM - 1.875m Command Pod
 
-### SC-C-OM - 1.875m Orbital Module
+## SC-C-SM - 1.875m Service Module
 
-### SC-C-CM - 1.875m Soyuz style Command Module
-
-### SC-C-SM - 1.875m Soyuz style Service Module
-
-### SC-C-BPC - Boost Protective Cover / Launch Abort System for SC-C-CM
+## SC-C-BPC - 1.875m Boost Protective Cover / Launch Abort System for SC-C-CM
