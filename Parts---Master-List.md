@@ -82,6 +82,13 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-D-SM
 * SC-D-BPC
 
+#### Series OA - Orbital Freighter Type A
+* Rework of the original SC-C part series.  Might be a more 'standard' layout -- see NASA Phoenix Mars lander concept
+
+#### Series IA - Interplanetary Freighter Type A
+* Large interplanetary long-voyage oriented parts.
+  * Might include a new selection of various types of NTR motors (mostly large/clustered) -- these parts will likely be part of SC-ENG
+----
 ### Lander Core:  
 #### LC2:  
 * LC2-POD
@@ -95,3 +102,15 @@ All engines available in various clusters, depending upon engine geometry.
 * LC5-POD
 * LC5-FUEL
 * LC5-CRG
+----
+### Station Core:  
+* _Multi-Docking Port Module_
+* _Multi-Panel-Multi-Axis Power Module_
+* _Modular Torus Tanks_ - Uses modular fuel-tank module, with torus-shaped fuel tanks.  Adds fuel-switch for Ore/etc.
+  * Might actually be part of SC-FUEL part series
+----
+### Base Core:
+----
+### Satellite Core:
+----
+### Rover Core:
