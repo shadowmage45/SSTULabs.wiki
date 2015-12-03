@@ -12,7 +12,6 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 
 #### Fuel Tanks:
 * SC-FUEL-MFT-A - Modular Fuel Tank - Standard
-* _SC-FUEL-MFT-B - Modular Fuel Tank - S-I_
 * SC-FUEL-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-FUEL-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 
@@ -32,19 +31,19 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-AJ10-XXX_ - Orion SM Main Engine; unknown model or geometry
 * _SC-ENG-H-1_
 * _SC-ENG-S-3_
-* _SC-ENG-MR1-A
-* _SC-ENG-MR1-B
-* _SC-ENG-MR1-C
-* _SC-ENG-MR1-D
-* _SC-ENG-MR1-AV
-* _SC-ENG-MR1-BV
-* _SC-ENG-MR1-CV
-* _SC-ENG-MR1-DV
+* _SC-ENG-MR1-A_
+* _SC-ENG-MR1-B_
+* _SC-ENG-MR1-C_
+* _SC-ENG-MR1-D_
+* _SC-ENG-MR1-AV_
+* _SC-ENG-MR1-BV_
+* _SC-ENG-MR1-CV_
+* _SC-ENG-MR1-DV_
 * _SC-ENG-LR-87_
 * _SC-ENG-LR-79_
 * _SC-ENG-BE-4_
 * _SC-ENG-RL60_
-* _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.
+* _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Integrated separation motors and auto-decoupler.
 
 #### Series A (2.5m command pod):  
 * SC-A-CM
