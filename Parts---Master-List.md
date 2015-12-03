@@ -29,6 +29,7 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-RS-68_
 * _SC-ENG-AJ10-137_
 * _SC-ENG-AJ10-190_
+* _SC-ENG-AJ10-XXX_ - Orion SM Main Engine; unknown model or geometry
 * _SC-ENG-H-1_
 * _SC-ENG-S-3_
 * _SC-ENG-MR1-A
@@ -39,17 +40,21 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-MR1-BV
 * _SC-ENG-MR1-CV
 * _SC-ENG-MR1-DV
+* _SC-ENG-LR-87_
+* _SC-ENG-LR-79_
+* _SC-ENG-BE-4_
+* _SC-ENG-RL60_
 * _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.
 
 #### Series A (2.5m command pod):  
 * SC-A-CM
-* SC-A-CMX
+* SC-A-CMX - no heatshield or parachute
 * SC-A-SM
 * SC-A-BPC
 
 #### Series B (3.75m command pod):
 * SC-B-CM
-* SC-B-CMX
+* SC-B-CMX - no heatshield or parachute
 * SC-B-SM
 * SC-B-BPC
 * SC-B-ICPS
@@ -61,18 +66,26 @@ All engines available in various clusters, depending upon engine geometry.
 
 #### Series C (1.875m command pod):   
 * SC-C-CM  
-* SC-C-CMX
+* SC-C-CMX - no heatshield or parachute
 * SC-C-SM
 * SC-C-BPC
 
 #### Series D (1.25m command pod): 
 * SC-D-CM  
-* SC-D-CM
+* SC-D-CMX - no heatshield or parachute
 * SC-D-SM
 * SC-D-BPC
 
 ### Lander Core:  
-#### General:  
-#### LC2  
-#### LC3  
-#### LC5
+#### LC2:  
+* LC2-POD
+* LC2-FUEL
+* LC2-CRG
+#### LC3:  
+* LC3-POD
+* LC3-FUEL
+* LC3-CRG
+#### LC5:  
+* LC5-POD
+* LC5-FUEL
+* LC5-CRG
