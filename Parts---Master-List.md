@@ -2,9 +2,15 @@
 _Italics_ denote part is not finished, may be in concept, planning, or development phase.
 ### Ship Core:
 #### General:  
-* SC-GEN-RBDC - Radial Booster Decoupler
+* SC-GEN-RBDC - Customizable Radial Booster Decoupler
 * SC-GEN-DC - Procedural Decoupler
 * SC-GEN-ISA - Procedural Interstage Petal Adapter
+* _SC-GEN-RCS-2F_
+* _SC-GEN-RCS-2A_
+* SC-GEN-RCS-4F
+* SC-GEN-RCS-4A
+* _SC-GEN-RCS-4U_
+* SC-GEN-RCS-5F
 * _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal)
 * _SC-GEN-IDC - Procedural Interstage Decoupler_ - top/bottom decoupler w/integrated ullage motors
 * _SC-GEN-FR-S - Customizable Fairing - Standard_ - integrated decoupler, configurable diameter and fairing split options
