@@ -50,7 +50,8 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-LR-79_
 * _SC-ENG-BE-4_
 * _SC-ENG-RL60_
-* _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Integrated separation motors and auto-decoupler.
+* _SC-ENG-V-10_ - RL10 derived vacuum LanderCore engine replacement.  Possibly derived from other engine; likely pressure-fed/expander design, with pumps positioned beside the bell.  Aiming for low-profile engine with realistic stats/performance for its size/layout.
+* _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Integrated separation motors and auto-decoupler on fuel depletion.  No idea how these will work with MJ delta-v calc; probably not so well.
 
 #### Series A (2.5m command pod):  
 * SC-A-CM
