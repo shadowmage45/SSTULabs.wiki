@@ -21,6 +21,7 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-FUEL-MFT-A - Modular Fuel Tank - Standard
 * SC-FUEL-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-FUEL-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
+* _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
 
 #### Engines:
 All engines available in various clusters, depending upon engine geometry.
@@ -93,21 +94,40 @@ All engines available in various clusters, depending upon engine geometry.
 ----
 
 ### Lander Core:  
+(Current Implementation)
 #### LC2:  
 * LC2-POD
 * LC2-FUEL
 * LC2-CRG  
+* LC2-ASCE
+* LC2-DESE  
 
 #### LC3:  
 * LC3-POD
 * LC3-FUEL
 * LC3-CRG  
+* LC3-ASCE  
+* LC3-DESE
 
 #### LC5:  
 * LC5-POD
 * LC5-FUEL
 * LC5-CRG  
+* LC5-ASCE
+* LC5-DESE
 
+(Future Reworked Implementation)
+* _LC1V-POD_
+* _LC2V-POD_
+* _LC3V-POD_
+* _LC5V-POD_
+* _LC1A-POD_
+* _LC2A-POD_
+* _LC3A-POD_
+* _LC5A-POD_
+* _LC-FUEL_
+* _LC-SKY_
+* _LC-SM_
 ----
 
 ### Station Core:  
