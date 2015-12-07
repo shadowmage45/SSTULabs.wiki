@@ -34,8 +34,8 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RS-25
 * _SC-ENG-J-2X_
 * _SC-ENG-RS-68_
-* _SC-ENG-AJ10-137_
-* _SC-ENG-AJ10-190_
+* _SC-ENG-AJ10-137_ - Apollo SM Main Engine
+* _SC-ENG-AJ10-190_ - Space Shuttle OMS pod engine
 * _SC-ENG-AJ10-XXX_ - Orion SM Main Engine; unknown model or geometry
 * _SC-ENG-H-1_
 * _SC-ENG-S-3_
