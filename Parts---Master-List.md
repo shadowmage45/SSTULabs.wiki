@@ -6,12 +6,19 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-GEN-RBDC - Customizable Radial Booster Decoupler
 * SC-GEN-DC - Procedural Decoupler
 * SC-GEN-ISA - Procedural Interstage Petal Adapter
-* _SC-GEN-RCS-2F_
-* _SC-GEN-RCS-2A_
-* SC-GEN-RCS-4F
-* SC-GEN-RCS-4A
-* _SC-GEN-RCS-4U_
-* SC-GEN-RCS-5F
+* SC-GEN-RCS-2F-V - standard 2-port bi-directional RCS block (L/R)  - Apollo-era syle
+* SC-GEN-RCS-2A-V - standard 2-port bi-directional RCS block (angled) (L/R) - Apollo-era syle
+* SC-GEN-RCS-4F-V - standard 4-port quad-directional RCS block (L/R/U/D) - Apollo-era syle
+* SC-GEN-RCS-4TF-V - standard 4-port bi-directional RCS block (L/R) - from Orion SM
+* SC-GEN-RCS-4TA-V - standard 4-port bi-directional RCS block (angled) (L/R) - from Orion SM
+* SC-GEN-RCS-4A-V - standard 4-port quad-directional RCS block (angled) (L/R/U/D) - Apollo-era syle
+* SC-GEN-RCS-5F-V - standard 5-port quad-directional RCS block (L/R/U/D/F) - Apollo-era syle
+* SC-GEN-RCS-4F-U - 4-way upper-stage RCS block (L/R/DD)
+* SC-GEN-RCS-6A-U - 6-port upper stage RCS block (L/R/UU)
+* SC-GEN-RCS-8A-U - 8-port upper stage RCS block (L/R/UU/FF)
+* SC-GEN-RCS-4F-A - 4-port atmospheric 'blister' pod, flat nozzles
+* SC-GEN-RCS-4A-A - 4-port atmospheric 'blister' pod, angled nozzles
+* SC-GEN-RCS-5F-A - 5-port atmospheric 'blister' pod, flat nozzles
 * _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal)
 * _SC-GEN-IDC - Procedural Interstage Decoupler_ - top/bottom decoupler w/integrated ullage motors
 * _SC-GEN-FR-S - Customizable Fairing - Standard_ - integrated decoupler, configurable diameter and fairing split options
