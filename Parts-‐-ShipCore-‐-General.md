@@ -37,29 +37,42 @@ Customizable split-tank style upper stage (Delta-IV CSS).
 * Selectable Fuel Type - Can adjust fuel type in the editor, and optionally in flight (config setting).
 
 ## SC-DC - Procedural Decoupler
-
+  
 ## SC-RBDC - Radial Booster Decoupler
-
+  
 ## SC-ISA - Interstage Petal Adapter
 
+## SC-IDC - Interstage Decoupler
+  
 ## SC-RMB - Radial Science Materials Experiment
+  
+## SC-RCS2F-V - RCS Block (Vacuum) - 2-port - Flat
+  
+## SC-RCS2A-V - RCS Block (Vacuum) - 2-port - Angled
+  
+## SC-RCS4F-V - RCS Block (Vacuum) - 4-port - Flat
+  
+## SC-RCS4A-V - RCS Block (Vacuum) - 4-port - Angled
+    
+## SC-RCS5F-V - RCS Block (Vacuum) - 5-port - Flat
 
-## SC-RCS2F - RCS Block - 2-port - Flat
-
-## SC-RCS2A - RCS Block - 2-port - Angled
-
-## SC-RCS4F - RCS Block - 4-port - Flat
-
-## SC-RCS4A - RCS Block - 4-port - Angled
-
-## SC-RCS4U - RCS Block - 4-port - Upper Stage
-
-## SC-RCS5F - RCS Block - 5-port - Flat
-
-## SC-FRN - Semi-Procedural Fairing, Narrow Base
-
-## SC-FRW - Semi-Procedural Fairing, Wide Base
-
-## SC-DP - 1.25m High-Poly docking port
-
-## SC-DPM - 1.25m High-Poly docking port with integrated parachutes (drogue + main); parachutes sized for ~6t loads.
+## SC-RCS4F-T - RCS Block (Upper-Stage) - 4-port - Flat (Down,Down,Left,Right)
+  
+## SC-FR-N - Semi-Procedural Fairing, Narrow Base
+  
+## SC-FR-W - Semi-Procedural Fairing, Wide Base
+  
+## SC-DP-1P - 1.25m Passive Docking Port
+  
+## SC-DP-1P-P - 1.25m Passive Docking Port w/ parachutes - ~6t load capacity
+  
+## SC-DP-1A - 1.25m Active Docking Port (has tongue/plates that retract for latching compression) -- needs plugin
+  
+## SC-DP-0P - 0.625m Passive Docking Port
+  
+## SC-DP-0P-P - 0.625m Passive Docking Port w/ parachutes - ~4t load capacity
+  
+## SC-DP-0A - 0.625m Active Docking Port - Probe type
+  
+## SC-DP-2P - 2.5m Passive Docking Port
+  
