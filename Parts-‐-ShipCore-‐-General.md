@@ -43,6 +43,8 @@ Customizable split-tank style upper stage (Delta-IV CSS).
 ## SC-ISA - Interstage Petal Adapter
 
 ## SC-IDC - Interstage Decoupler
+* Interstage decoupler.  Replaces engine fairing with a dual-stage decoupler.  First stage event separates from the lower tank using decoupler and ullage engines.  Second stage event (automatic) separates the decoupler from the upper-stage using decoupler and retro-rockets.
+* Unsure how to handle angled sections -- need a straight segment for proper thrust transform setup (so as to not roast the top tank with the retro-rockets).  Might mandate at least a 1m 'straight' portion on the bottom and allow a split from that point up.
   
 ## SC-RMB - Radial Science Materials Experiment
   
@@ -61,18 +63,14 @@ Customizable split-tank style upper stage (Delta-IV CSS).
 ## SC-FR-N - Semi-Procedural Fairing, Narrow Base
   
 ## SC-FR-W - Semi-Procedural Fairing, Wide Base
+
+## SC-DP-1P - 1.25m Passive Docking Port w/ parachutes - ~6t load capacity
   
-## SC-DP-1P - 1.25m Passive Docking Port
+## SC-DP-1A - 1.25m Active Docking Port (has tongue/plates that retract for latching compression) -- needs plugin w/ parachutes - ~6t load capacity
+    
+## SC-DP-0P - 0.625m Passive Docking Port w/ parachutes - ~4t load capacity
   
-## SC-DP-1P-P - 1.25m Passive Docking Port w/ parachutes - ~6t load capacity
+## SC-DP-0A - 0.625m Active Docking Port - Probe type w/ parachutes - ~4t load capacity
   
-## SC-DP-1A - 1.25m Active Docking Port (has tongue/plates that retract for latching compression) -- needs plugin
-  
-## SC-DP-0P - 0.625m Passive Docking Port
-  
-## SC-DP-0P-P - 0.625m Passive Docking Port w/ parachutes - ~4t load capacity
-  
-## SC-DP-0A - 0.625m Active Docking Port - Probe type
-  
-## SC-DP-2P - 2.5m Passive Docking Port
+## SC-DP-2P - 2.5m Passive Docking Port - Universal - Includes parachutes / lights / camera
   
