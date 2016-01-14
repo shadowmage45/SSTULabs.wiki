@@ -4,8 +4,12 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 ### Ship Core:
 #### General:  
 * SC-GEN-RBDC - Customizable Radial Booster Decoupler
-* SC-GEN-DC - Procedural Decoupler
-* SC-GEN-ISA - Procedural Interstage Petal Adapter
+* SC-GEN-PDC - Procedural Decoupler
+* SC-GEN-IPA - Procedural Interstage Petal Adapter
+* SC-GEN-ISDC - Procedural Interstage Decoupler_ - top/bottom decoupler w/integrated ullage motors
+* SC-GEN-FR-N - Customizable Fairing - Standard_ - integrated decoupler, configurable diameter and fairing split options
+* SC-GEN-FR-W - Customizable Fairing - Wide_ - integrated decoupler, configurable diameter and fairing split options
+* SC-GEN-RMB - Radial Materials Bay
 * SC-GEN-RCS-2F-V - standard 2-port bi-directional RCS block (L/R)  - Apollo-era syle
 * SC-GEN-RCS-2A-V - standard 2-port bi-directional RCS block (angled) (L/R) - Apollo-era syle
 * SC-GEN-RCS-4F-V - standard 4-port quad-directional RCS block (L/R/U/D) - Apollo-era syle
@@ -19,13 +23,11 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-GEN-RCS-4F-A - 4-port atmospheric 'blister' pod, flat nozzles
 * SC-GEN-RCS-4A-A - 4-port atmospheric 'blister' pod, angled nozzles
 * SC-GEN-RCS-5F-A - 5-port atmospheric 'blister' pod, flat nozzles
-* _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal)
-* _SC-GEN-IDC - Procedural Interstage Decoupler_ - top/bottom decoupler w/integrated ullage motors
-* _SC-GEN-FR-S - Customizable Fairing - Standard_ - integrated decoupler, configurable diameter and fairing split options
-* _SC-GEN-FR-W - Customizable Fairing - Wide_ - integrated decoupler, configurable diameter and fairing split options
+* _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 
 #### Fuel Tanks:
-* SC-FUEL-MFT-A - Modular Fuel Tank - Standard
+* SC-FUEL-MFT-A - Modular Fuel Tank - Hydrolox Variant
+* SC-FUEL-MFT-B - Modular Fuel Tank - Kerolox Variant
 * SC-FUEL-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-FUEL-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 * _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
@@ -39,11 +41,10 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RL10A-4
 * SC-ENG-RL10B-2
 * SC-ENG-RS-25
+* SC-ENG-RS-68
+* SC-ENG-AJ10-137 - Apollo SM Main Engine
+* SC-ENG-AJ10-190 - Space Shuttle OMS pod engine
 * _SC-ENG-J-2X_
-* _SC-ENG-RS-68_
-* _SC-ENG-AJ10-137_ - Apollo SM Main Engine
-* _SC-ENG-AJ10-190_ - Space Shuttle OMS pod engine
-* _SC-ENG-AJ10-XXX_ - Orion SM Main Engine; unknown model or geometry
 * _SC-ENG-H-1_
 * _SC-ENG-S-3_
 * _SC-ENG-MR1-A_
@@ -58,7 +59,7 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-LR-79_
 * _SC-ENG-BE-4_
 * _SC-ENG-RL60_
-* _SC-ENG-V-10_ - RL10 derived vacuum LanderCore engine replacement.  Possibly derived from other engine; likely pressure-fed/expander design, with pumps positioned beside the bell.  Aiming for low-profile engine with realistic stats/performance for its size/layout.
+* _SC-ENG-V-10_ - RL10/RL60 derived vacuum LanderCore engine replacement.  Possibly derived from other engine; likely pressure-fed/expander design, with pumps positioned beside the bell.  Aiming for low-profile engine with realistic stats/performance for its size/layout.
 * _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Integrated separation motors and auto-decoupler on fuel depletion.  No idea how these will work with MJ delta-v calc; probably not so well.
 
 #### Series A (2.5m command pod):  
