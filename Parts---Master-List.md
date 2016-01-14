@@ -75,14 +75,10 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-B-BPC
 * SC-B-ICPS
 * SC-B-HUS
-* SC-B-SRB2
-* SC-B-SRB3
-* SC-B-SRB4
-* SC-B-SRB5
 
 #### Series C (1.875m command pod):   
-* SC-C-CM  
-* SC-C-CMX - no heatshield or parachute
+* SC-C-OM  
+* SC-C-DM
 * SC-C-SM
 * SC-C-BPC
 
