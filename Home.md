@@ -10,6 +10,11 @@ http://forum.kerbalspaceprogram.com/index.php?/topic/117090-sstulabs-low-part-co
 The development github repository (source/releases) may be found at:  
 https://github.com/shadowmage45/SSTULabs
 
+## Mission:  
+The goal of SSTU is to provide low part-count solutions for common designs, in a semi-realistic model/art style.  This is accomplished through module and part integration (e.g. integrating heat-shields, parachutes/etc into command pods), semi-procedural parts (modular/customizable fuel tanks -- no more tank-stacking), and pre-built multi-engine clusters (need 7 engines on your rocket? got you covered...).
+
+Please see below for albums / images of the series of parts that are currently available.
+
 ## Downloads:   
 The most recent recommended test version is:  
 https://github.com/shadowmage45/SSTULabs/releases/tag/0.3.25-pre6  
@@ -19,9 +24,9 @@ https://github.com/shadowmage45/SSTULabs/releases
 
 An extra set of textures may be found at:  
 https://github.com/shadowmage45/SSTULabs/releases/download/0.3.25-pre6/SSTU-TextureSets-1.3.zip  
-Merge these into your GameData folder as if it were a mod (should place a TextureSets folder in the GameData/SSTU folder).  Anything that is texture-switch enabled will have the additional texture sets added to its list of options.  Note that at this current stage, not all things have an actual texture for each set, so there might be some duplicates for some parts.  
+Merge these into your GameData folder as if it were a mod (should place a TextureSets folder in the GameData/SSTU folder).  Anything that is texture-switch enabled will have the additional texture sets added to its list of options.  Note that at this stage in development, not all things have a texture for each set, so there might be some duplicates for some parts.  
   
-Please keep in mind that these are all beta releases. Things may break between releases. There will be bugs. Many things are unfinished and/or unoptimized. 
+Please keep in mind that these are all beta releases. Things may break between releases. There will be bugs. Many things are unfinished and/or unoptimized.  
 The recommended version is the most recent version with the fewest known issues, and least likely to break or crash your game.  
 The pre-release test versions are for ironing out bugs in new features and for testing out prototype parts before they are finished; as such they will always have bugs, often severe, and there will often be unfinished parts (no textures, missing features, etc).  Please only use these versions if you wish to contribute to testing and are comfortable with the state of the releases. 
 
@@ -46,10 +51,27 @@ While this is the 'dev version' wiki, I will be using it to form the basis of th
 ### Feedback, suggestions, comments, etc:
 Please feel free to post feedback, suggestions, questions, etc regarding development releases and/or any posted previews on the development thread. Even if you are not on the testing team, I still value your feedback and suggestions.  
 Please use the issue tracker for any 'official' feature requests; it may be found at:  https://github.com/shadowmage45/SSTULabs/issues
+  
+## Parts:  
+### Ship Core:
+The Ship Core part series' are designed to fulfill all of your rocket-building needs.  Fuel tanks, engines, command pods, service modules, cargo bays (WIP), fairings, decouplers, and a wide range of general utility parts -- everything you need for general rocket construction.
+
+### Lander Core:
+The Lander Core series of parts is designed to enable low-part count and compact lander solutions for airless bodies.  Includes pods, fuel segments (with integrated swappable module slots), and engines.
+
+### Station Core:
+WIP  
+The Station Core series of parts will include parts designed for enabling of low-part count stations.  To this end many 'pre-welded' station segments will be available, along with a few more general-use parts.  
+Part concepts include:  
+* Multi-axis solar truss segment (ISS solar-arrays)
+* Multi-docking port hubs (single part with multiple docking ports)
+* Welding-docking ports (docking ports that when paired may be 'welded', removing themselves from the craft and permanently attaching their parent parts).
+* Station segments will come with built-in docking ports for ease of assembly and part reduction
+* Large storage arrays (torus-shaped tanks)
 
 
-## Legal:
-
+## Legal:  
+  
 ### Source:  
 All source code and compiled plugin binaries for this addon are
 distributed under the GNU General Public License (GPL) 3.0, except
@@ -69,9 +91,8 @@ https://github.com/shadowmage45/SSTULabs/blob/master/LICENSE-ASSETS.txt
 
 EXCEPTIONS:  
 None at this time
-
- 
-
+  
+  
 ## The Team:
 
 ### Development:
