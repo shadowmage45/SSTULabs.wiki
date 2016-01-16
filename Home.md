@@ -1,7 +1,7 @@
  Shadow Space Technologies Unlimited - Labs Division
 
 This is the public discussion thread for ongoing development of SSTU parts and plugin code.  The public release thread will be opened when enough of the mod is in a polished and stable state to do so (likely after 1.1).
-The development thread may be found at: http://forum.kerbalspaceprogram.com/index.php?/topic/117090-sstulabs-low-part-count-solutions-orbiter-landers-lifters-dev-thread-01-09-16/
+The development thread may be found at: http://forum.kerbalspaceprogram.com/index.php?/topic/117090-sstulabs-low-part-count-solutions-orbiter-landers-lifters-dev-thread-01-09-16/  
 ![](http://i.imgur.com/55XvzLR.png)
  
 
