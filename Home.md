@@ -54,10 +54,17 @@ Please use the issue tracker for any 'official' feature requests; it may be foun
   
 ## Parts:  
 ### Ship Core:
-The Ship Core part series' are designed to fulfill all of your rocket-building needs.  Fuel tanks, engines, command pods, service modules, cargo bays (WIP), fairings, decouplers, and a wide range of general utility parts -- everything you need for general rocket construction.
+The Ship Core part series' are designed to fulfill all of your rocket-building needs.  Fuel tanks, engines, command pods, service modules, cargo bays (WIP), fairings, decouplers, and a wide range of general utility parts -- everything you need for general rocket construction.  
+Series A - https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-ShipCore-%E2%80%90-Series-A  
+Series B - https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-ShipCore-%E2%80%90-Series-B  
+Series C - https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-ShipCore-%E2%80%90-Series-C  
+Series D -  
+Series E -  
 
 ### Lander Core:
-The Lander Core series of parts is designed to enable low-part count and compact lander solutions for airless bodies.  Includes pods, fuel segments (with integrated swappable module slots), and engines.
+The Lander Core series of parts is designed to enable low-part count and compact lander solutions for airless bodies.  Includes pods, fuel segments (with integrated swappable module slots), and engines.  
+https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-LanderCore
+
 
 ### Station Core:
 WIP  
