@@ -33,6 +33,7 @@ A 6-Kerbal orbital command pod with all the bells and whistles.  Same as the A m
 * RCS fuel
 * Electric Charge
 * Can be used with or without the service module.
+![](http://i.imgur.com/D4pbd3r.png) (SC-B-CM shown, CMX lacks parachute cap and heatshield)
 
 ### SC-B-SM - 3.75m Service Module
 * Integrated Solar Panels
@@ -56,7 +57,13 @@ A 6-Kerbal orbital command pod with all the bells and whistles.  Same as the A m
 ![](http://i.imgur.com/WqTt9lE.png)
 
 ### SC-B-ICPS - A 3.75m range extension upper-stage for SC-B parts.
+* Integrated engine
+* Integrated fuel capacity
+* Can be used as a generic upper-stage
 ![](http://i.imgur.com/So2YVld.png)
 
 ### SC-B-HUS - A 5m range extender upper-stage for SC-B parts.
+* Integrated engine
+* Integrated fuel capacity
+* Can be used as a generic upper-stage
 ![](http://i.imgur.com/zBuGEqZ.png)
