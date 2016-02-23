@@ -26,10 +26,14 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 
 #### Fuel Tanks:
-* SC-FUEL-MFT-A - Modular Fuel Tank - Hydrolox Variant
-* SC-FUEL-MFT-B - Modular Fuel Tank - Kerolox Variant
-* SC-FUEL-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
-* SC-FUEL-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
+* SC-TANK-MFT-A - Modular Fuel Tank - Hydrolox Variant
+* SC-TANK-MFT-B - Modular Fuel Tank - Kerolox Variant
+* _SC-TANK-MFT-C_ - Spherical tanks
+* SC-TANK-MFT-D - Soyuz style booster
+* _SC-TANK-MFT-E_ - Semi-Octagonal shipping-container styled container/tanks
+* _SC-TANK-MFT-F_ - Cryogenic / gold foil cylindrical tanks.
+* SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
+* SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 * _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
 
 #### Engines:
@@ -37,6 +41,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-F1
 * SC-ENG-F1B
 * SC-ENG-J-2
+* SC-ENG-J-2X
 * SC-ENG-RL10A-3
 * SC-ENG-RL10A-4
 * SC-ENG-RL10B-2
@@ -44,11 +49,13 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RS-68
 * SC-ENG-AJ10-137 - Apollo SM Main Engine
 * SC-ENG-AJ10-190 - Space Shuttle OMS pod engine
-* _SC-ENG-J-2X_
-* _SC-ENG-H-1_
+* SC-ENG-RD-107A
+* SC-ENG-RD-107X
+* SC-ENG-RD-108A
+* _SC-ENG-H-1_ - placeholder available
 * _SC-ENG-S-3_
 * _SC-ENG-MR1-A_
-* _SC-ENG-MR1-B_
+* _SC-ENG-MR1-B_ - placeholder available
 * _SC-ENG-MR1-C_
 * _SC-ENG-MR1-D_
 * _SC-ENG-MR1-AV_
@@ -60,15 +67,15 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-BE-4_
 * _SC-ENG-RL60_
 * _SC-ENG-V-10_ - RL10/RL60 derived vacuum LanderCore engine replacement.  Possibly derived from other engine; likely pressure-fed/expander design, with pumps positioned beside the bell if expander cycle.  Aiming for low-profile engine with realistic stats/performance for its size/layout.
-* _SC-ENG-MSRB_ - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Integrated separation motors and auto-decoupler on fuel depletion.  No idea how these will work with MJ delta-v calc; probably not so well.
+* SC-ENG-MSRB - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.
 
-#### Series A (2.5m command pod):  
+#### Series A (2.5m command pod) - Apollo inspired:  
 * SC-A-CM
 * SC-A-CMX - no heatshield or parachute
 * SC-A-SM
 * SC-A-BPC
 
-#### Series B (3.75m command pod):
+#### Series B (3.75m command pod) - Orion inspired:
 * SC-B-CM
 * SC-B-CMX - no heatshield or parachute
 * SC-B-SM
@@ -76,22 +83,22 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-B-ICPS
 * SC-B-HUS
 
-#### Series C (1.875m command pod):   
+#### Series C (1.875m command pod) - Soyuz inspired: 
 * SC-C-OM  
 * SC-C-DM
 * SC-C-SM
 * SC-C-BPC
 
-#### Series D (1.25m command pod): 
+#### Series D (1.25m command pod) - Mercury inspired (CONCEPT): 
 * SC-D-CM  
 * SC-D-CMX - no heatshield or parachute
 * SC-D-SM
 * SC-D-BPC
 
-#### Series OA - Orbital Freighter Type A
+#### Series OA - Orbital Freighter Type A (CONCEPT)
 * Rework of the original SC-C part series.  Might be a more 'standard' layout -- see NASA Phoenix Mars lander concept
 
-#### Series IA - Interplanetary Freighter Type A  
+#### Series IA - Interplanetary Freighter Type A (CONCEPT)
 * Large interplanetary long-voyage oriented parts.  
 * Might include a new selection of various types of NTR motors (mostly large/clustered) -- these parts will likely be part of SC-ENG  
 
