@@ -50,6 +50,7 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Tech:
 * Cost:
 * Unlock Cost:
+![](http://i.imgur.com/P4OHI0k.png)
 
 ## J-2
 * Use:  Restartable second-stage engine.
