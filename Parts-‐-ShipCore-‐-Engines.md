@@ -154,6 +154,7 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Tech:
 * Cost:
 * Unlock Cost:
+![](http://i.imgur.com/tfIuTkv.png)
 
 ## RD-107X
 * Use:  First Stage Lifter
@@ -166,6 +167,7 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Tech:
 * Cost:
 * Unlock Cost:
+![](http://i.imgur.com/VfuLgPP.png)
 
 ## RD-108A
 * Use:  First Stage Lifter
@@ -178,3 +180,4 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Tech:
 * Cost:
 * Unlock Cost:
+![](http://i.imgur.com/JY9PxYN.png)
