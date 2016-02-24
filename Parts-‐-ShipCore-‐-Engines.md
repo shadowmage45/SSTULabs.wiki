@@ -181,3 +181,16 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Cost:
 * Unlock Cost:
 ![](http://i.imgur.com/JY9PxYN.png)
+
+## MSRB - Modular Solid Rocket Booster  
+Modular part that includes capability to choose diameter, number of segments, nozzle geometry, and nosecone geometry.
+* Use:  Solid Rocket Booster
+* Thrust: Varies
+* Mass: Varies
+* SISP:
+* VISP: 
+* SLTWR:
+* VTWR:
+* Tech:
+* Cost:
+* Unlock Cost:
