@@ -75,6 +75,7 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Tech:
 * Cost:
 * Unlock Cost:
+![](http://i.imgur.com/aY0FVxS.png)
 
 ## AJ10-137
 * Use:  Service module thruster.
@@ -140,3 +141,39 @@ A collection of engines inspired by (and most modeled directly after) real world
 * Cost:
 * Unlock Cost:
 ![](http://i.imgur.com/qvLQbG0.png)
+
+## RD-107A
+* Use:  First Stage Lifter
+* Thrust: 
+* Mass: 
+* SISP:
+* VISP: 
+* SLTWR:
+* VTWR:
+* Tech:
+* Cost:
+* Unlock Cost:
+
+## RD-107X
+* Use:  First Stage Lifter
+* Thrust: 
+* Mass: 
+* SISP:
+* VISP: 
+* SLTWR:
+* VTWR:
+* Tech:
+* Cost:
+* Unlock Cost:
+
+## RD-108A
+* Use:  First Stage Lifter
+* Thrust: 
+* Mass: 
+* SISP:
+* VISP: 
+* SLTWR:
+* VTWR:
+* Tech:
+* Cost:
+* Unlock Cost:
