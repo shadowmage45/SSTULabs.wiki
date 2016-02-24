@@ -9,6 +9,7 @@ A set of parts inspired by NASA's Space Shuttle Orbiter.  Parts will attach via 
 * Integrated Cargo Bay
 * Integrated Docking Port
 * Integrated Fuel Cell
+* Integrated Drag Chute
 
 ### SC-E-FSX - Fuselage-Blank
 * Integrated RCS
@@ -16,6 +17,7 @@ A set of parts inspired by NASA's Space Shuttle Orbiter.  Parts will attach via 
 * Integrated Cargo Bay
 * Integrated Docking Port
 * Integrated Fuel Cell
+* Integrated Drag Chute
 
 ### SC-E-WL - Wing, Left
 * Integrated Landing Gear
