@@ -53,29 +53,7 @@ Please feel free to post feedback, suggestions, questions, etc regarding develop
 Please use the issue tracker for any 'official' feature requests; it may be found at:  https://github.com/shadowmage45/SSTULabs/issues
   
 ## Parts:  
-### Ship Core:
-The Ship Core part series' are designed to fulfill all of your rocket-building needs.  Fuel tanks, engines, command pods, service modules, cargo bays (WIP), fairings, decouplers, and a wide range of general utility parts -- everything you need for general rocket construction.  
-Series A - https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-ShipCore-%E2%80%90-Series-A  
-Series B - https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-ShipCore-%E2%80%90-Series-B  
-Series C - https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-ShipCore-%E2%80%90-Series-C  
-Series D -  
-Series E -  
-
-### Lander Core:
-The Lander Core series of parts is designed to enable low-part count and compact lander solutions for airless bodies.  Includes pods, fuel segments (with integrated swappable module slots), and engines.  
-https://github.com/shadowmage45/SSTULabs/wiki/Parts-%E2%80%90-LanderCore
-
-
-### Station Core:
-WIP  
-The Station Core series of parts will include parts designed for enabling of low-part count stations.  To this end many 'pre-welded' station segments will be available, along with a few more general-use parts.  
-Part concepts include:  
-* Multi-axis solar truss segment (ISS solar-arrays)
-* Multi-docking port hubs (single part with multiple docking ports)
-* Welding-docking ports (docking ports that when paired may be 'welded', removing themselves from the craft and permanently attaching their parent parts).
-* Station segments will come with built-in docking ports for ease of assembly and part reduction
-* Large storage arrays (torus-shaped tanks)
-
+See the side-bar links for the various groups of parts.
 
 ## Legal:  
   
