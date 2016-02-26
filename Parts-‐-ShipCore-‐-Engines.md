@@ -1,5 +1,7 @@
 A collection of engines inspired by (and most modeled directly after) real world rocket engine designs.
 
+Each of these engines uses a plugin to allow for in-editor configuration of the engines' mount options as well as changing the number of engines and layout for engine clustering purposes (all in a single part).
+
 ## F-1
 * Use: Large Lifter Engine
 * Thrust: 
