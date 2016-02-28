@@ -64,9 +64,7 @@ where noted below, where that code is distributed under its own license.
 The text of this license may be found at: https://github.com/shadowmage45/SSTULabs/blob/master/LICENSE-SOURCE.txt
 
 EXCEPTIONS:   
-Part-Editor-group assignment code based on the following sources:  
-* https://github.com/KospY/KIS/blob/master/Plugins/Source/KISAddonEditorFilter.cs - https://github.com/KospY/KIS/blob/master/LICENSE.md - KIS, by KospY and Winn75
-* https://github.com/BobPalmer/UmbraSpaceIndustries/blob/master/USITools/USITools/PartCatalog.cs - CC-BY-NC-SA-4.0 - USI Mods, by RoverDude
+None at this time
 
 Source code for plugins is included in all releases packs (source may also be found for the most current version at:  https://github.com/shadowmage45/SSTULabs/tree/master/Source).
   
