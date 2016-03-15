@@ -6,3 +6,6 @@ A series of parts dedicated to allowing for the creation of low-part-count stati
 * Multi-docking-truss segment - pre-built truss segment equipped with multiple docking ports - for expansion of the station or docking ships.
 * Welding docking Port - when two welding docking ports are 'docked' together and the 'weld' button is pressed, they will remove themselves from the vessel.  These are intended to cut-down on the number of docking ports needed just to build any multi-part station.
 * Sytlized habitation, storage, power(command?), and science modules.
+
+## Modular Station Parts
+3-7 'base' models, each selectable independently; these could be habs, labs, PDUs, c&c,
