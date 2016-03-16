@@ -11,5 +11,6 @@ A series of parts dedicated to allowing for the creation of low-part-count stati
 3-7 'base' models, each selectable independently; these could be habs, labs, PDUs, c&c,
 
 ## To Investigate:
+* Module-switch capability -- mandatory for any of these parts.
 * Can crew capacity on a part be changed @ runtime?
 * Can IVA models be added/removed/changed @ runtime?
