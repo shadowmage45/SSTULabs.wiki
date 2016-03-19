@@ -37,9 +37,9 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 * _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
-* SC-TANK-MCB-A - Modular Cargo Bay - Round, flap
-* SC-TANK-MCB-B - Modular Cargo Bay - Round, rotate
-* SC-TANK-MCB-A - Modular Cargo Bay - Frame, Round, Open-cryo drop bay
+* _SC-TANK-MCB-A_ - Modular Cargo Bay - Round, flap
+* _SC-TANK-MCB-B_ - Modular Cargo Bay - Round, rotate
+* _SC-TANK-MCB-A_ - Modular Cargo Bay - Frame, Round, Open-cryo drop bay
 
 #### Engines:
 All engines available in various clusters, depending upon engine geometry.
