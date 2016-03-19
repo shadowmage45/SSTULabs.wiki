@@ -6,9 +6,11 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-GEN-RBDC - Customizable Radial Booster Decoupler
 * SC-GEN-PDC - Procedural Decoupler
 * SC-GEN-IPA - Procedural Interstage Petal Adapter
+* SC-GEN-IPA-W - Procedural Interstage Petal Adapter - Wide
 * SC-GEN-ISDC - Procedural Interstage Decoupler - top/bottom decoupler w/integrated ullage motors
 * SC-GEN-FR-N - Customizable Fairing - Standard - integrated decoupler, configurable diameter and fairing split options
 * SC-GEN-FR-W - Customizable Fairing - Wide - integrated decoupler, configurable diameter and fairing split options
+* SC-GEN-MHS - Modular Heat Shield (WIP)
 * SC-GEN-RMB - Radial Materials Bay
 * _SC-GEN-RCS-2F-V - standard 2-port bi-directional RCS block (L/R)  - Apollo-era syle_
 * _SC-GEN-RCS-2A-V - standard 2-port bi-directional RCS block (angled) (L/R) - Apollo-era syle_
@@ -35,6 +37,9 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 * _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
+* SC-TANK-MCB-A - Modular Cargo Bay - Round, flap
+* SC-TANK-MCB-B - Modular Cargo Bay - Round, rotate
+* SC-TANK-MCB-A - Modular Cargo Bay - Frame, Round, Open-cryo drop bay
 
 #### Engines:
 All engines available in various clusters, depending upon engine geometry.
@@ -52,8 +57,12 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RD-107A
 * SC-ENG-RD-107X
 * SC-ENG-RD-108A
-* _SC-ENG-H-1_ - placeholder available
-* _SC-ENG-S-3_
+* SC-ENG-H-1
+* _SC-ENG-RD-0110_ - WIP
+* _SC-ENG-LMAE_ - placeholder available
+* _SC-ENG-LMDE_ - placeholder available
+* _SC-ENG-LR81_ - placeholder available
+* _SC-ENG-RD-0124_
 * _SC-ENG-MR1-A_
 * _SC-ENG-MR1-B_ - placeholder available
 * _SC-ENG-MR1-C_
@@ -87,13 +96,14 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-C-OM  
 * SC-C-DM
 * SC-C-SM
+* SC-C-SMX - Single Part Progress Analogue (station resupply craft) - WIP
 * SC-C-BPC
 
 #### Series D (1.25m command pod) - Mercury inspired (CONCEPT): 
-* SC-D-CM  
-* SC-D-CMX - no heatshield or parachute
-* SC-D-SM
-* SC-D-BPC
+* _SC-D-CM_  
+* _SC-D-CMX_ - no heatshield or parachute
+* _SC-D-SM_
+* _SC-D-BPC_
 
 #### Series OA - Orbital Freighter Type A (CONCEPT)
 * Rework of the original SC-C part series.  Might be a more 'standard' layout -- see NASA Phoenix Mars lander concept
