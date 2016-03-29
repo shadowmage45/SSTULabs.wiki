@@ -99,7 +99,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-C-SMX - Single Part Progress Analogue (station resupply craft) - WIP
 * SC-C-BPC
 
-#### Series D (1.25m command pod) - Mercury inspired (CONCEPT): 
+#### Series D (1.875m command pod) - Gemini/VA inspired (CONCEPT): 
 * _SC-D-CM_  
 * _SC-D-CMX_ - no heatshield or parachute
 * _SC-D-SM_
