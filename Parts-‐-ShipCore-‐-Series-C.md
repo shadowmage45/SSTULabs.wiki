@@ -5,10 +5,13 @@ Includes two-kerbal capacity Orbital and Descent modules, a service module for o
 
 ## SC-C-OM - Orbital Module
 ![](http://i.imgur.com/WMnMSk3.png)
-
+* Crew Capacity: 2
+* Integrated Docking Port
 ## SC-C-DM - Descent Module
 ![](http://i.imgur.com/acKx9x9.png)
-
+* Crew Capacity: 2
+* Integrated Parachute
+* Integrated Heatshield
 ## SC-C-SM - Service Module
 ![](http://i.imgur.com/hsmvMLo.png)
 
