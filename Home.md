@@ -16,18 +16,10 @@ The goal of SSTU is to provide low part-count solutions for common designs, in a
 Please see below for albums / images of the series of parts that are currently available.
 
 ## Downloads:   
-The most recent recommended test version is:  
-https://github.com/shadowmage45/SSTULabs/releases/tag/0.3.25-pre6  
-
 The latest pre-release test versions may be found at:  
 https://github.com/shadowmage45/SSTULabs/releases  
-
-An extra set of textures may be found at:  
-https://github.com/shadowmage45/SSTULabs/releases/download/0.3.25-pre6/SSTU-TextureSets-1.3.zip  
-Merge these into your GameData folder as if it were a mod (should place a TextureSets folder in the GameData/SSTU folder).  Anything that is texture-switch enabled will have the additional texture sets added to its list of options.  Note that at this stage in development, not all things have a texture for each set, so there might be some duplicates for some parts.  
   
 Please keep in mind that these are all beta releases. Things may break between releases. There will be bugs. Many things are unfinished and/or unoptimized.  
-The recommended version is the most recent version with the fewest known issues, and least likely to break or crash your game.  
 The pre-release test versions are for ironing out bugs in new features and for testing out prototype parts before they are finished; as such they will always have bugs, often severe, and there will often be unfinished parts (no textures, missing features, etc).  Please only use these versions if you wish to contribute to testing and are comfortable with the state of the releases. 
 
 ## Bug Reports:
