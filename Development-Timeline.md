@@ -4,15 +4,15 @@ The given parts are scheduled for creation during the update sequence for the gi
 * 0.4.32 - Re-add SC-E parts (after working wheel system is available).  Initial 'stable public release' after it wheel stuff is available (if ever).
   * **SC-ENG-LR-81-8048**
   * **SC-ENG-LR-81-8096**
-  * SC-ENG-LMAE
-  * SC-ENG-LMDE
+  * **SC-ENG-LMAE**
+  * **SC-ENG-LMDE**
   * SC-E Series Re-Introduction.
     * This is awaiting a working wheel system.
   * Craft Files - 
     * Selection of SSTU-central craft files for SC-A/B/C/E series parts.
     * Generic lifters for various tech-levels and payload sizes/masses.
 * 0.5.xx - Initial station and structural parts.  Trusses, cargo bays, solar-panels, welding docking port, generic containers (MFT with new models).
-  * SC-ENG-SuperDraco - Micro KLOX engine, high-thrust for its small size.  Replacement for removed lander-core engines.
+  * **SC-ENG-SuperDraco** - Micro UDMG engine, high-thrust for its small size.  Replacement for removed lander-core engines.
   * **SC-GEN-MCB-A - Modular Cargo Bay - Saddle Truss.  Integrated Fairings.  Various Adapters/end-caps available**.
   * SC-GEN-MCB-B - Modular Cargo Bay - Round, Hinged.  Various Adapters/end-caps available.
   * SC-GEN-MCB-C - Modular Cargo Bay - Round, Rotating.  Various Adapters/end-caps available.
