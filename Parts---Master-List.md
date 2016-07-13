@@ -25,6 +25,7 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * _SC-GEN-RCS-4F-A - 4-port atmospheric 'blister' pod, flat nozzles_
 * _SC-GEN-RCS-4A-A - 4-port atmospheric 'blister' pod, angled nozzles_
 * _SC-GEN-RCS-5F-A - 5-port atmospheric 'blister' pod, flat nozzles_
+* _SC-GEN-MRCS_ - Modular RCS part; allows for switching of models, # of nozzles, and fuel type(s) used.
 * _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 
 #### Fuel Tanks:
