@@ -34,6 +34,7 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-TANK-MFT-D - Soyuz style booster
 * _SC-TANK-MFT-E_ - Semi-Octagonal shipping-container styled container/tanks
 * _SC-TANK-MFT-F_ - Cryogenic / gold foil cylindrical tanks.
+* SC-TANK-MFT-L - Octogonal Lander Core tanks; reworked into a single MFT'ized part.
 * SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 * _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
@@ -49,6 +50,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-J-2X
 * SC-ENG-RL10A-3
 * SC-ENG-RL10A-4
+* SC-ENG-RL10A-5
 * SC-ENG-RL10B-2
 * SC-ENG-RS-25
 * SC-ENG-RS-68
@@ -58,46 +60,41 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RD-107X
 * SC-ENG-RD-108A
 * SC-ENG-H-1
-* _SC-ENG-RD-0110_ - WIP
+* SC-ENG-RD-0110
+* SC-ENG-LR81-8048
+* SC-ENG-LR81-8096
+* SC-ENG-Merlin-1A
+* SC-ENG-Merlin-1B
+* SC-ENG-Merlin-1BV
+* SC-ENG-Merlin-1C
+* SC-ENG-Merlin-1CV
+* SC-ENG-Merlin-1D
+* SC-ENG-Merlin-1DV
 * _SC-ENG-LMAE_ - placeholder available
 * _SC-ENG-LMDE_ - placeholder available
-* _SC-ENG-LR81_ - placeholder available
 * _SC-ENG-RD-0124_
-* _SC-ENG-MR1-A_
-* _SC-ENG-MR1-B_ - placeholder available
-* _SC-ENG-MR1-C_
-* _SC-ENG-MR1-D_
-* _SC-ENG-MR1-AV_
-* _SC-ENG-MR1-BV_
-* _SC-ENG-MR1-CV_
-* _SC-ENG-MR1-DV_
-* _SC-ENG-LR-87_
-* _SC-ENG-LR-79_
-* _SC-ENG-BE-4_
-* _SC-ENG-RL60_
-* _SC-ENG-V-10_ - RL10/RL60 derived vacuum LanderCore engine replacement.  Possibly derived from other engine; likely pressure-fed/expander design, with pumps positioned beside the bell if expander cycle.  Aiming for low-profile engine with realistic stats/performance for its size/layout.
 * SC-ENG-MSRB - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.
 
-#### Series A (2.5m command pod) - Apollo inspired:  
-* SC-A-CM
-* SC-A-CMX - no heatshield or parachute
+#### Series A (1.875 command pod) - Soyuz inspired:  
+* SC-A-OM
+* SC-A-DM
 * SC-A-SM
 * SC-A-BPC
+* SC-A-SMX - Single Part Progress Analogue (station resupply craft) - WIP
 
-#### Series B (3.75m command pod) - Orion inspired:
+#### Series B (2.5m command pod) - Apollo inspired:
 * SC-B-CM
 * SC-B-CMX - no heatshield or parachute
 * SC-B-SM
 * SC-B-BPC
-* SC-B-ICPS
-* SC-B-HUS
 
-#### Series C (1.875m command pod) - Soyuz inspired: 
-* SC-C-OM  
-* SC-C-DM
+#### Series C (3.75m command pod) - Orion inspired: 
+* SC-C-CM  
+* SC-C-CMX
 * SC-C-SM
-* SC-C-SMX - Single Part Progress Analogue (station resupply craft) - WIP
 * SC-C-BPC
+* SC-C-ICPS
+* SC-C-HUS
 
 #### Series D (1.875m command pod) - Gemini/VA inspired (CONCEPT): 
 * _SC-D-CM_  
@@ -116,42 +113,13 @@ All engines available in various clusters, depending upon engine geometry.
 
 ### Lander Core:  
 (Current Implementation)
-#### LC2:  
 * LC2-POD
-* LC2-FUEL
-* LC2-CRG  
-* LC2-ASCE
-* LC2-DESE  
-
-#### LC3:  
 * LC3-POD
-* LC3-FUEL
-* LC3-CRG  
-* LC3-ASCE  
-* LC3-DESE
-
-#### LC5:  
 * LC5-POD
-* LC5-FUEL
-* LC5-CRG  
-* LC5-ASCE
-* LC5-DESE
 
-(Future Reworked Implementation)
-* _LC1V-POD_
-* _LC2V-POD_
-* _LC3V-POD_
-* _LC5V-POD_
-* _LC1A-POD_
-* _LC2A-POD_
-* _LC3A-POD_
-* _LC5A-POD_
-* _LC-FUEL_
-* _LC-SKY_
-* _LC-SM_
-----
 
 ### Station Core:  
+* _Welding Docking Port_
 * _Multi-Docking Port Module_
 * _Multi-Panel-Multi-Axis Power Module_
 * _Modular Torus Tanks_ - Uses modular fuel-tank module, with torus-shaped fuel tanks.  Adds fuel-switch for Ore/etc.
