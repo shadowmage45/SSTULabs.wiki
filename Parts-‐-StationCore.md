@@ -1,3 +1,31 @@
+## Goal:
+Reduction of part count for stations, to enable them to actually be useful as stations rather than slideshows.
+
+Ideally an ISS-type station should be able to be reduced to <30 parts total.  This should leave plenty of room to have a few other reasonable part-count vessels docked at it without resulting in undesirable drops in frame-rate.
+
+### Observations:
+A large majority of the part-count used in stations comes not from the 'core' modules of the station, but in all of the adapters, docking ports, solar panels, and structural parts needed to make a nice looking station.
+
+### Largest users of part-count for an ISS styled station:
+* Each 'module' requires at least one adapter and one docking port on each end.  That is 4 unnecessary parts per module.  The adapters could be included in a modular fashion E.G. the MFT tanks.  The docking ports could also be included as modular selections for the core parts, or allow for use of the welded docking ports for more permanent and stable constructions.
+* Solar panels - The ISS has ~12 solar panels, 8 being the wing arrays, the other 4 belonging to the Russian modules.
+* Docking Hubs - each hub generally consists of a hub part + 5-6 docking ports.  These could easily be combined into a single docking-hub part.  Net reduction of 4-5 parts per hub.
+
+### Condensed ISS part list:
+* 2 x Quad Solar Wing Truss Segment - Contains 4 of the 'wing' style solar panels, and two radiator panels.
+* 2 x Structural Truss Segment - form the 'core' of the station; each solar truss is mounted to the open ends of these two structural trusses.
+* 2 x Large Radiator Panels
+* 2 x DOS styled station core modules (Zvezda, Zarya)
+* 3 x Docking Hub (Unity, Tranquility, Harmony)
+* 5 x Lab/Hab (Destiny, Columbus, Kibo, Leonardo, JEM ELM-PS)
+* 1 x Cuppola
+* 1 x Dedicated Airlock (Quest)
+* Total Part Count: 18, not including various experiment packages and logistics bits (ESP, ELC, PMA, MRM)
+  
+
+----
+Original Brief/Concept development:
+
 A series of parts dedicated to allowing for the creation of low-part-count stations.
 
 ## Parts Concepts
@@ -6,33 +34,6 @@ A series of parts dedicated to allowing for the creation of low-part-count stati
 * **Inflatable Hab** - See Bigelow Aerospace / Boeing inflatable modules.  Possibly 2-3 different lengths with varying crew capacity and/or integrated labs or storage.
 * **Inflatable Torus** - Basic habitation ring, or storage?, e.g. UKS Hab Ring.  Is this even needed given the UKS one exists?
 * **Multi-docking-port-truss segment** - pre-built truss segment(s) equipped with multiple docking ports.  Basically a docking 'hub' that can be added to existing stations.  May have some modularity to it for swapping the length of the truss arm it is attached to.
-* **Rigid Torus** - Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much that you can resize and select various model part diameters.
+* **Rigid Torus** - Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much that you can resize and select various model part diameters and adapters from the core.  May have integrated docking ports along its circumference.  May or may not be an animated part.
 * **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
-* **Station Command** - Stylized command part that includes small crew capacity (1-2), unmanned control, RCS, and reaction wheels.
-  
-  
-## Modular Parts Concepts
-* **Station Core - A** - Single part, multi-module, configurable station core.  Will consist of three main configurable segments as well as top and bottom configurable structural adapters.  Potentially accessory modules could be added for the main modules such as solar panels, though these may also be incorporated in the other modules.  Will be based around a 2.5m core diameter and will not be freely scalable.  All crew capacity will come from the main module
-  * Main Module Options
-    * Small Hab
-    * Med Hab
-    * Large Hab
-    * Small Lab
-    * Large Lab
-  * Top and Bottom Module Options
-    * Logistics - transmitter, probe-core capability, reaction wheels, potentially rcs thrusters?
-    * Reactor - integrated reactor unit
-    * Solar Panel module
-  * Top and Bottom Cap Options
-    * Docking Port (possibly multiple variants?)
-    * Docking Hub
-    * truss adapter
-    * 1.25m adapter
-    * truss hub
-    * large antenna array (one end only?)
-* **Station Core - B** - Single part, multi-module, configurable station core with models based on the Russian station concepts.
-  * Main Module Options
-  * Top Module Options
-  * Bottom Module Options
-  * Top Cap Options
-  * Bottom Cap Options 
+* **Station Command** - Stylized command part that includes small crew capacity (1-2), unmanned control, RCS, and reaction wheels.  Will likely be designed in the fashion of the Russian DOS station modules (DOS-7/8; Mir core and Zvezda module of the ISS)
