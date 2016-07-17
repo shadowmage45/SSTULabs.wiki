@@ -57,13 +57,18 @@ A large majority of the part-count used in stations comes not from the 'core' mo
     * single docking port
     * 3-way docking hub
     * 5-way docking hub
+    * Solar Truss
+    * Antenna Array
   * TOP options:
-    * Science package
-    * Storage package
+    * Science package w/ solar panels
+    * Storage package w/ solar panels
+    * Logistics packag w/ solar panels
   * CORE options (2.5m):
     * FGB Tapered
     * FGB Cylindrical
   * BOTTOM options:
-    * Conical tapered
-    * Cylindrical
+    * Conical tapered w/ oms
+    * Cylindrical w/ oms
   * BOTTOM CAP options:
+    * docking port
+    * structural adapters?
