@@ -24,10 +24,6 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   
 
 ----
-Original Brief/Concept development:
-
-A series of parts dedicated to allowing for the creation of low-part-count stations.
-
 ## Parts Concepts
 * **Welding docking Port** - when two welding docking ports are 'docked' together and the 'weld' button is pressed, they will remove themselves from the vessel.  These are intended to cut-down on the number of docking ports needed just to build any multi-part station, to reduce wobbles from excess docking port joints, and cut down on the part-count of a finished station (you just won't be able to undock/decouple modules from the finished article).
 * **Multi-axis Solar Panel Truss Segment** - large truss with 2 or 4 solar panels, whole truss rotates for second axis of sun-tracking, e.g. the ISS solar panel trusses.  May have deployable radiators on the non-solar-panel equipped sides?  Will likely only be available in a single size (2.5m), and will be based on the NF-OctoTruss form factor for compatibility.
@@ -37,3 +33,37 @@ A series of parts dedicated to allowing for the creation of low-part-count stati
 * **Rigid Torus** - Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much that you can resize and select various model part diameters and adapters from the core.  May have integrated docking ports along its circumference.  May or may not be an animated part.
 * **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
 * **Station Command** - Stylized command part that includes small crew capacity (1-2), unmanned control, RCS, and reaction wheels.  Will likely be designed in the fashion of the Russian DOS station modules (DOS-7/8; Mir core and Zvezda module of the ISS)
+
+----
+## Modular Parts
+
+### Modular Part Composition
+* 5 Segmented modular part
+  * Top Cap
+  * Top
+  * Core
+  * Bottom
+  * Bottom Cap
+
+### Modular Parts Concepts:
+* DOS based 'Station Core'
+  * 2.5m maximal diameter
+  * Optional tapered bottom
+  * uses FGB/TKS based body
+  * Integrated RCS and OMS
+  * Many options have integrated solar panels
+  * Cores have integrated storage; other options may add additional storage space
+  * TOP CAP options
+    * single docking port
+    * 3-way docking hub
+    * 5-way docking hub
+  * TOP options:
+    * Science package
+    * Storage package
+  * CORE options (2.5m):
+    * FGB Tapered
+    * FGB Cylindrical
+  * BOTTOM options:
+    * Conical tapered
+    * Cylindrical
+  * BOTTOM CAP options:
