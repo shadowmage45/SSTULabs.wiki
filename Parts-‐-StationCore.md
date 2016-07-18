@@ -53,22 +53,24 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * Integrated RCS and OMS
   * Many options have integrated solar panels
   * Cores have integrated storage; other options may add additional storage space
-  * TOP CAP options
+  * TOP CAP options (1.875 -> 1.25 + hubs)
     * single docking port
     * 3-way docking hub
     * 5-way docking hub
     * Solar Truss
     * Antenna Array
-  * TOP options:
+  * TOP options (1.875):
     * Science package w/ solar panels
     * Storage package w/ solar panels
     * Logistics packag w/ solar panels
-  * CORE options (2.5m):
+    * TKS Short Logistics
+  * CORE options (2.5m -> 1.875):
     * FGB Tapered
+    * TKS Tapered-Long w/ solar panels
     * FGB Cylindrical
-  * BOTTOM options:
+  * BOTTOM options (2.5m -> 1.25):
     * Conical tapered w/ oms
     * Cylindrical w/ oms
-  * BOTTOM CAP options:
+  * BOTTOM CAP options (1.25):
     * docking port
     * structural adapters?
