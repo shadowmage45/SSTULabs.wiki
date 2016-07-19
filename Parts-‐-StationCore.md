@@ -53,24 +53,26 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * Integrated RCS and OMS
   * Many options have integrated solar panels
   * Cores have integrated storage; other options may add additional storage space
-  * TOP CAP options (1.875 -> 1.25 + hubs)
-    * single docking port
-    * 3-way docking hub
-    * 5-way docking hub
-    * Solar Truss
-    * Antenna Array
-  * TOP options (1.875):
-    * Science package w/ solar panels
-    * Storage package w/ solar panels
-    * Logistics packag w/ solar panels
-    * TKS Short Logistics
+  * TOP options (1.875 -> 1.25 + hubs)
+    * single docking port, 1.25m
+    * single docking port, 0.625m
+    * 3-way docking hub, 1.25m
+    * 5-way docking hub, 1.25m
+    * 5-way docking hub, mixed 1.25m / 0.625m
+    * Angled Solar Truss w/ 1.25m dock
+    * Large Antenna Array - no dock/hub
   * CORE options (2.5m -> 1.875):
-    * FGB Tapered
-    * TKS Tapered-Long w/ solar panels
-    * FGB Cylindrical
-  * BOTTOM options (2.5m -> 1.25):
-    * Conical tapered w/ oms
+    * FGB - Full Widebody 2.5m - No examples / new part
+    * FGB - Bottom Widebody 2.5m - Mir Core / Almaz stations
+    * FGB - Upper Widebody 2.5m - No examples / new part
+    * FGB - Full Tapered - Kvant2/Piroda/Spektr
+    * FGB - Double Tapered - Kristall
+    * VA-TKS - Full Tapered, shorter than regular FGB block
+  * BOTTOM options (2.5m -> 1.25m / 0.625m)
+    * Short 1.25
+    * Short 0.625
+    * Medium 1.25
+    * Medium 0.625
+    * Almaz 1.25m (with solar panel)
+    * Almaz 0.625m (with solar panel)
     * Cylindrical w/ oms
-  * BOTTOM CAP options (1.25):
-    * docking port
-    * structural adapters?
