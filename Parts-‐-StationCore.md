@@ -47,20 +47,20 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 
 ### Modular Parts Concepts:
 * DOS based 'Station Core'
-  * 2.5m maximal diameter
-  * Optional tapered bottom
-  * uses FGB/TKS based body
+  * 2.5m maximum exterior diameter
   * Integrated RCS and OMS
   * Many options have integrated solar panels
-  * Cores have integrated storage; other options may add additional storage space
+  * Cores have integrated storage and crew capacity; other options may add additional storage space
+  * CORE determines what IVA is used, and if it is a lab or hab
   * TOP options (1.875 -> 1.25 + hubs)
     * single docking port, 1.25m
     * single docking port, 0.625m
     * 3-way docking hub, 1.25m
     * 5-way docking hub, 1.25m
     * 5-way docking hub, mixed 1.25m / 0.625m
-    * Angled Solar Truss w/ 1.25m dock
+    * Angled Solar Truss w/single 1.25m dock
     * Large Antenna Array - no dock/hub
+    * Large Telescope Experiment - no dock/hub
   * CORE options (2.5m -> 1.875):
     * FGB - Full Widebody 2.5m - No examples / new part
     * FGB - Bottom Widebody 2.5m - Mir Core / Almaz stations
@@ -75,4 +75,5 @@ A large majority of the part-count used in stations comes not from the 'core' mo
     * Medium 0.625
     * Almaz 1.25m (with solar panel)
     * Almaz 0.625m (with solar panel)
-    * Cylindrical w/ oms
+    * 2.5m Cylindrical, 1.25m dock
+    * 2.5m Cylindrical, 0.625m dock
