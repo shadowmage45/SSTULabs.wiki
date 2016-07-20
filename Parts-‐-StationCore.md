@@ -32,7 +32,7 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * **Multi-docking-port-truss segment** - pre-built truss segment(s) equipped with multiple docking ports.  Basically a docking 'hub' that can be added to existing stations.  May have some modularity to it for swapping the length of the truss arm it is attached to.
 * **Rigid Torus** - Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much that you can resize and select various model part diameters and adapters from the core.  May have integrated docking ports along its circumference.  May or may not be an animated part.
 * **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
-* **Station Command** - Stylized command part that includes small crew capacity (1-2), unmanned control, RCS, and reaction wheels.  Will likely be designed in the fashion of the Russian DOS station modules (DOS-7/8; Mir core and Zvezda module of the ISS)
+* **Modular Station Core** - See below for information on the Modular station parts concepts.
 
 ----
 ## Modular Parts
@@ -44,7 +44,7 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * Bottom - Bottom docking hub/bottom adapter.  May include additional storage capacity
 
 ### Modular Parts Concepts:
-* DOS based 'Station Core'
+* DOS based Modular Station Core
   * 2.5m maximum exterior diameter
   * Integrated RCS and OMS
   * Many options have integrated solar panels
@@ -75,3 +75,9 @@ A large majority of the part-count used in stations comes not from the 'core' mo
     * Almaz 0.625m (with solar panel)
     * 2.5m Cylindrical, 1.25m dock
     * 2.5m Cylindrical, 0.625m dock
+* USOS based Modular Station Core
+  * 
+  * TOP options:
+    *
+  * CORE options:
+  * BOTTOM options:
