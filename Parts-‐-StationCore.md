@@ -39,11 +39,9 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 
 ### Modular Part Composition
 * 5 Segmented modular part
-  * Top Cap
-  * Top
-  * Core
-  * Bottom
-  * Bottom Cap
+  * Top - Top docking hub/top adapter.  May include additional storage capacity
+  * Core - Main storage, hab, lab
+  * Bottom - Bottom docking hub/bottom adapter.  May include additional storage capacity
 
 ### Modular Parts Concepts:
 * DOS based 'Station Core'
