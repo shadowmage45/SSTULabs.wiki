@@ -75,6 +75,12 @@ A large majority of the part-count used in stations comes not from the 'core' mo
     * Almaz 0.625m (with solar panel)
     * 2.5m Cylindrical, 1.25m dock
     * 2.5m Cylindrical, 0.625m dock
+  * MODELs needed:
+    * Deployable Solar Panel - Multiple Variants - added as SUBMODELs to various core parts at different scales.
+      * Also made available as stand-alone parts at a single scale
+    * CORE modules with integrated RCS (solar are added as SUBMODEL)
+    * TOP modules (solar and dock are added as SUBMODEL)
+    * BOTTOM modules (solar and dock are added as SUBMODEL)
 * USOS based Modular Station Core
   * 
   * TOP options:
