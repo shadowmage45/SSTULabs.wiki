@@ -32,58 +32,42 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * **Multi-docking-port-truss segment** - pre-built truss segment(s) equipped with multiple docking ports.  Basically a docking 'hub' that can be added to existing stations.  May have some modularity to it for swapping the length of the truss arm it is attached to.
 * **Rigid Torus** - Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much that you can resize and select various model part diameters and adapters from the core.  May have integrated docking ports along its circumference.  May or may not be an animated part.
 * **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
-* **Modular Station Core** - See below for information on the Modular station parts concepts.
 
 ----
 ## Modular Parts
+Intended as low part-count station cores, many should be able to function independently as single/low part count stations, though obviously can be combined for increased functionality and capacity.
+
+Currently two variants are planned; the first based on the Russian DOS/FGB modules, the second being based on the ISS-USOS modules.
 
 ### Modular Part Composition
-* 5 Segmented modular part
-  * Top - Top docking hub/top adapter.  May include additional storage capacity
-  * Core - Main storage, hab, lab
-  * Bottom - Bottom docking hub/bottom adapter.  May include additional storage capacity
+* 3 Segmented modular part
+  * Top - Top adapter.  Simple structural adapter, no additional functionality.
+  * Core - Main storage, hab and/or lab.  Most will include RCS and solar panels if applicable.
+  * Bottom - Bottom adapter.  May include engines if applicable.
 
-### Modular Parts Concepts:
-* DOS based Modular Station Core
+### Semi-Modular Parts Concepts:
+* DOS based Modular Station Cores
+  * 5 distinct parts, one for each core type
   * 2.5m maximum exterior diameter
   * Integrated RCS and OMS
   * Many options have integrated solar panels
   * Cores have integrated storage and crew capacity; other options may add additional storage space
   * CORE determines what IVA is used, and if it is a lab or hab
   * TOP options (1.875 -> 1.25 + hubs)
-    * single docking port, 1.25m
-    * single docking port, 0.625m
-    * 3-way docking hub, 1.25m
-    * 5-way docking hub, 1.25m
-    * 5-way docking hub, mixed 1.25m / 0.625m
-    * Angled Solar Truss w/single 1.25m dock
-    * Large Antenna Array - no dock/hub
-    * Large Telescope Experiment - no dock/hub
+    * 0.625m short
+    * 1.25m short
+    * 0.625m long
+    * 1.25m long
+    * 1.25m hub
   * CORE options (2.5m -> 1.875):
-    * FGB - Full Widebody 2.5m - No examples / new part
-    * FGB - Bottom Widebody 2.5m - Mir Core / Almaz stations
-    * FGB - Upper Widebody 2.5m - No examples / new part
-    * FGB - Full Tapered - Kvant2/Piroda/Spektr
-    * FGB - Double Tapered - Kristall
-    * VA-TKS - Full Tapered, shorter than regular FGB block
+    * CORE-1 -- Bottom Widebody 2.5m - Mir Core / Almaz stations
+    * CORE-2 -- Full Tapered - Kvant2/Piroda/Spektr
+    * CORE-3 -- TKS - Full Tapered, shorter than CORE-2
+    * CORE-4 -- Upper Widebody 2.5m - No examples / new part
+    * CORE-5 -- Dogbone
   * BOTTOM options (2.5m -> 1.25m / 0.625m)
-    * Short 1.25
-    * Short 0.625
-    * Medium 1.25
-    * Medium 0.625
-    * Almaz 1.25m (with solar panel)
-    * Almaz 0.625m (with solar panel)
-    * 2.5m Cylindrical, 1.25m dock
-    * 2.5m Cylindrical, 0.625m dock
-  * MODELs needed:
-    * Deployable Solar Panel - Multiple Variants - added as SUBMODELs to various core parts at different scales.
-      * Also made available as stand-alone parts at a single scale
-    * CORE modules with integrated RCS (solar are added as SUBMODEL)
-    * TOP modules (solar and dock are added as SUBMODEL)
-    * BOTTOM modules (solar and dock are added as SUBMODEL)
-* USOS based Modular Station Core
-  * 
-  * TOP options:
-    *
-  * CORE options:
-  * BOTTOM options:
+    * Flat 1.25
+    * Flat 0.625
+    * Cone 1.25
+    * Cone 0.625
+    * Cylindrical 2.5m
