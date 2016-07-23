@@ -32,9 +32,46 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * **Multi-docking-port-truss segment** - pre-built truss segment(s) equipped with multiple docking ports.  Basically a docking 'hub' that can be added to existing stations.  May have some modularity to it for swapping the length of the truss arm it is attached to.
 * **Rigid Torus** - Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much that you can resize and select various model part diameters and adapters from the core.  May have integrated docking ports along its circumference.  May or may not be an animated part.
 * **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
-
+  
 ----
-## Modular Parts
+## Planned Parts
+* ST-DOS-A - DOS based module
+* ST-DOS-B - DOS based module
+* ST-DOS-C - DOS based module
+* ST-DOS-D - DOS based module
+* ST-DOS-E - DOS based module
+* ST-DOS-F - DOS based module
+* ST-COS-A - USOS based module
+* ST-COS-B - USOS based module
+* ST-COS-C - USOS based module
+* ST-COS-D - USOS based module
+* ST-COS-D - USOS based module
+* ST-COS-F - USOS based module
+* ST-HAB-A - Inflatable Hab
+* ST-HAB-B - Inflatable Hab
+* ST-HAB-C - Inflatable Hab
+* ST-MST-A - MultiAxis Solar Truss
+* ST-MST-B - MultiAxis Solar Truss
+* ST-HUB-A - Multi-Docking Hub
+* ST-HUB-B - Multi-Docking Hub
+* ST-HUB-C - Multi-Docking Hub
+* ST-MTS-A - Modular Torus Storage/Docking, static
+* ST-MTS-B - Modular Torus Habitation, centrifuge/animated
+* ST-MSY-A - Modular Shipyard - Small
+* ST-MSY-B - Modular Shipyard - Medium
+* ST-MSY-C - Modular Shipyard - Large
+* ST-GEN-WDP - Welding Docking Port
+* ST-GEN-DSP-1 - Deployable Solar Panel
+* ST-GEN-DSP-2 - Deployable Solar Panel
+* ST-GEN-DSP-3 - Deployable Solar Panel
+* ST-GEN-DSP-4 - Deployable Solar Panel
+* SC-D-CM - VA Capsule (parachutes, docking port, heat-shield)
+* SC-D-SM - VA orbital engines
+* SC-D-LAS - VA Launch Abort System
+
+  
+----
+## (Semi) Modular Parts
 Intended as low part-count station cores, many should be able to function independently as single/low part count stations, though obviously can be combined for increased functionality and capacity.
 
 Currently two variants are planned; the first based on the Russian DOS/FGB modules, the second being based on the ISS-USOS modules.
@@ -47,27 +84,21 @@ Currently two variants are planned; the first based on the Russian DOS/FGB modul
 
 ### Semi-Modular Parts Concepts:
 * DOS based Modular Station Cores
-  * 5 distinct parts, one for each core type
-  * 2.5m maximum exterior diameter
-  * Integrated RCS and OMS
-  * Many options have integrated solar panels
-  * Cores have integrated storage and crew capacity; other options may add additional storage space
-  * CORE determines what IVA is used, and if it is a lab or hab
-  * TOP options (1.875 -> 1.25 + hubs)
-    * 0.625m short
-    * 1.25m short
-    * 0.625m long
-    * 1.25m long
-    * 1.25m hub
-  * CORE options (2.5m -> 1.875):
-    * CORE-1 -- Bottom Widebody 2.5m - Mir Core / Almaz stations
-    * CORE-2 -- Full Tapered - Kvant2/Piroda/Spektr
-    * CORE-3 -- TKS - Full Tapered, shorter than CORE-2
-    * CORE-4 -- Upper Widebody 2.5m - No examples / new part
-    * CORE-5 -- Dogbone
-  * BOTTOM options (2.5m -> 1.25m / 0.625m)
-    * Flat 1.25
-    * Flat 0.625
-    * Cone 1.25
-    * Cone 0.625
-    * Cylindrical 2.5m
+  * 6 distinct parts, one for each core type
+  * swappable top and bottom adapters
+  * 2.5m maximum core diameter
+  * 1.875m upper diameter, 1.875m, 1.25m or 0.625m top adapter.
+  * 2.5m, 1.875m, 1.25m or 0.625m bottom adapter with integrated OMS
+  * Integrated RCS, OMS, Solar Panels, Antenna
+* USOS based Modular Station Cores
+  * 6 core variants of different lengths and capacities
+  * 2.5m maximum core diameter
+  * swappable top and bottom adapters
+* HAB based Modular Station Cores
+  * 3 core variants of different core and inflated diameters
+  * swappable top and bottom adapters
+* Modular Torus
+  * Selectable core diameter
+  * swappable top and bottom adapters for core
+  * Selectable torus outer diameter (at least a few model variants available?)
+  * Selectable torus 'cylinder' diameter ?
