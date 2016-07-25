@@ -35,23 +35,29 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   
 ----
 ## Planned Parts
-* ST-DOS-A - DOS based module
-* ST-DOS-B - DOS based module
-* ST-DOS-C - DOS based module
-* ST-DOS-D - DOS based module
-* ST-DOS-E - DOS based module
-* ST-DOS-F - DOS based module
-* ST-COS-A - USOS based module
-* ST-COS-B - USOS based module
-* ST-COS-C - USOS based module
-* ST-COS-D - USOS based module
-* ST-COS-D - USOS based module
-* ST-COS-F - USOS based module
-* ST-HAB-A - Inflatable Hab
-* ST-HAB-B - Inflatable Hab
-* ST-HAB-C - Inflatable Hab
-* ST-MST-A - MultiAxis Solar Truss
-* ST-MST-B - MultiAxis Solar Truss
+* DOS Based Modules - Dockable Orbital Segment
+  * ST-DOS-A - Service Module (bottom cylinder)
+  * ST-DOS-B - Habitation Module (full tapered)
+  * ST-DOS-C - TKS Service Module - Lab/Hab Combo (short tapered)
+  * ST-DOS-D - Lab Module (bottom tapered)
+  * ST-DOS-E - Storage Module (straight cylinder)
+  * ST-DOS-F - Entertainment Module (dogbone shaped)
+* USOS Based Modules - Combinable Orbital Segment
+  * ST-COS-A - Habitat (short)
+  * ST-COS-B - Lab (short)
+  * ST-COS-C - Storage (short)
+  * ST-COS-D - Habitat (long)
+  * ST-COS-D - Lab (long)
+  * ST-COS-F - Storage (long)
+* TRANSHAB Based Modules - Inflatable Habitat/Lab moduels
+  * ST-HAB-A - 2.5m x 4.5m -> 5m x 5m - Inflatable Hab Module (BA330?)
+  * ST-HAB-B - 3.75m x 5m -> 7.5m x 6m - Large Inflatable Hab Module (BA550?)
+  * ST-HAB-C - 5m x 8m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
+* Modular Solar Truss 
+  * ST-MST-A - 1.25m core, gigantor-sized panels
+  * ST-MST-B - 1.875m core, DOS sized panels
+  * ST-MST-C - 2.5m core, ISS Style extra-large Solar truss, swappable end-caps/adapters
+  * ST-MST-D - 3.75m core, ISS sized panels
 * ST-HUB-A - Multi-Docking Hub
 * ST-HUB-B - Multi-Docking Hub
 * ST-HUB-C - Multi-Docking Hub
@@ -61,10 +67,10 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * ST-MSY-B - Modular Shipyard - Medium
 * ST-MSY-C - Modular Shipyard - Large
 * ST-GEN-WDP - Welding Docking Port
-* ST-GEN-DSP-1 - Deployable Solar Panel
-* ST-GEN-DSP-2 - Deployable Solar Panel
-* ST-GEN-DSP-3 - Deployable Solar Panel
-* ST-GEN-DSP-4 - Deployable Solar Panel
+* ST-GEN-DSP-1 - Deployable Solar Panel (DOS-1)
+* ST-GEN-DSP-2 - Deployable Solar Panel (DOS-2)
+* ST-GEN-DSP-3 - Deployable Solar Panel (DOS-3)
+* ST-GEN-DSP-4 - Deployable Solar Panel (ISS)
 * SC-D-CM - VA Capsule (parachutes, docking port, heat-shield)
 * SC-D-SM - VA orbital engines
 * SC-D-LAS - VA Launch Abort System
