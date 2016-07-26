@@ -7,7 +7,7 @@ Ideally an ISS-type station should be able to be reduced to <30 parts total.  Th
 A large majority of the part-count used in stations comes not from the 'core' modules of the station, but in all of the adapters, docking ports, solar panels, and structural parts needed to make a nice looking station.
 
 ### Largest users of part-count for an ISS styled station:
-* Each 'module' requires at least one adapter and one docking port on each end.  That is 4 unnecessary parts per module.  The adapters could be included in a modular fashion E.G. the MFT tanks.  The docking ports could also be included as modular selections for the core parts, or allow for use of the welded docking ports for more permanent and stable constructions.
+* Each 'module' requires at least one adapter and one docking port on each end.  That is 4 unnecessary parts per module.  The adapters could be included in a modular fashion E.G. the MFT tanks.  The docking ports unfortunately cannot be integrated if any sort of modularity is used.
 * Solar panels - The ISS has ~12 solar panels, 8 being the wing arrays, the other 4 belonging to the Russian modules.
 * Docking Hubs - each hub generally consists of a hub part + 5-6 docking ports.  These could easily be combined into a single docking-hub part.  Net reduction of 4-5 parts per hub.
 
