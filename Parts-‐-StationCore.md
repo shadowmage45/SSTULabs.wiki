@@ -48,9 +48,9 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * ST-COS-D - Lab (long)
   * ST-COS-F - Storage (long)
 * TRANSHAB Based Modules - Inflatable Habitat/Lab modules
-  * ST-HAB-A - 2.5m x 4.5m -> 5m x 5m - Inflatable Hab Module (BA330?)
-  * ST-HAB-B - 3.75m x 5m -> 7.5m x 6m - Large Inflatable Hab Module (BA550?)
-  * ST-HAB-C - 5m x 8m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
+  * *ST-HAB-A - 2.5m x 4.5m -> 5m x 5m - Inflatable Hab Module (BA330?)
+  * *ST-HAB-B - 3.75m x 5m -> 7.5m x 6m - Large Inflatable Hab Module (BA550?)
+  * *ST-HAB-C - 5m x 8m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
 * Modular Solar Truss 
   * ST-MST-A - 1.25m core, gigantor-sized panels
   * ST-MST-B - 1.875m core, DOS sized panels
