@@ -21,16 +21,8 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * 1 x Cuppola
 * 1 x Dedicated Airlock (Quest)
 * Total Part Count: 18, not including various experiment packages and logistics bits (ESP, ELC, PMA, MRM)
-  
 
-----
-## Unvalidated Parts Concepts
-* **Multi-docking-port-truss segment** - pre-built truss segment(s) equipped with multiple docking ports.  Basically a docking 'hub' that can be added to existing stations.  May have some modularity to it for swapping the length of the structural arm it is attached to (no arm, short arm, long arm).
-* **Inflatable Torus** - Basic habitation ring/centrifuge, e.g. UKS Hab Ring / Porkjets' Centrifuge model.
-  * Will require additional support for the rotation; can... potentially... use a custom looping animation, but will require adding looped-animation support to the animation stuff.  Alternatively, may just make a simple module that rotates things around a specified axis at a specified speed and have that hook into check for animation status to determine if it should play or not.
-* **Rigid Torus** - Non-animated Storage part.  Intended to be constructed in-orbit through EPL as it will be non-deployable and far too large to launch on a standard rocket.  Modular in so much as that you can select the adapters for the top and bottom.  May include modular torus section selection as well.  May include docking ports around the circumference (if single model -- multi-model/modular prevents docking ports)
-* **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
-  
+
 ----
 ## Planned Parts (**bold** denotes prototype available)
 * DOS Based Modules - Dockable Orbital Segment
