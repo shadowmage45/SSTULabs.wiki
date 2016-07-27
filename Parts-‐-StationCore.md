@@ -32,32 +32,31 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * **Orbital Shipyard** - Deployable EPL shipyard part. 2.5m stowed form-factor, expands to 5m+ 'construction' area.  Will likely be very similar to the UKS shipyard part... but easier to launch due to smaller diameter.  Mass will likely be very similar; the thing should be heavy... but nobody needs 3.75m payloads.  Ideally would be able to have a 'small', 'medium', and 'large' shipyard part with each having a maximum size (mass) of craft it can construct.
   
 ----
-## Planned Parts (* denotes prototype available)
+## Planned Parts (**bold** denotes prototype available)
 * DOS Based Modules - Dockable Orbital Segment
-  * *ST-DOS-A - Service Module (bottom cylinder)
-  * *ST-DOS-B - Habitation Module (full tapered)
-  * *ST-DOS-C - TKS Service Module - Lab/Hab Combo (short tapered)
-  * *ST-DOS-D - Lab Module (bottom tapered)
-  * *ST-DOS-E - Storage Module (straight cylinder)
-  * *ST-DOS-F - Entertainment Module (dogbone shaped)
+  * **ST-DOS-A** - Service Module (bottom cylinder)
+  * **ST-DOS-B** - Habitation Module (full tapered)
+  * **ST-DOS-C** - TKS Service Module - Lab/Hab Combo (short tapered)
+  * **ST-DOS-D** - Lab Module (bottom tapered)
+  * **ST-DOS-E** - Storage Module (straight cylinder)
+  * **ST-DOS-F** - Entertainment Module (dogbone shaped)
 * USOS Based Modules - Combinable Orbital Segment
-  * *ST-COS-HAB-S - Habitat (short)
-  * *ST-COS-HAB-M - Habitat (medium)
-  * *ST-COS-HAB-L - Habitat (long)
-  * ST-COS-LAB-S - Lab (short)
-  * *ST-COS-LAB-M - Lab (medium)
-  * ST-COS-LAB-L - Lab (long)
-  * ST-COS-STR-S - Storage (short)
-  * ST-COS-STR-M - Storage (medium)
-  * ST-COS-STR-L - Storage (long)
-* TRANSHAB Based Modules - Inflatable Habitat/Lab modules
-  * *ST-HAB-A - 2.5m x 4.5m -> 5m x 5m - Inflatable Hab Module (BA330?)
-  * *ST-HAB-B - 3.75m x 5m -> 7.5m x 6m - Large Inflatable Hab Module (BA550?)
-  * *ST-HAB-C - 5m x 8m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
+  * **ST-COS-HAB-S** - Habitat (short)
+  * **ST-COS-HAB-M** - Habitat (medium)
+  * **ST-COS-HAB-L** - Habitat (long)
+  * **ST-COS-LAB-S** - Lab (short)
+  * **ST-COS-LAB-M** - Lab (medium)
+  * **ST-COS-LAB-L** - Lab (long)
+* Inflatable Habitat/Lab modules
+  * **ST-HAB-A** - 2.5m x 5m -> 5m x 5m - Inflatable Hab Module (BA330?)
+  * **ST-HAB-B** - 3.75m x 7.5m -> 7.5m x 7.5m - Large Inflatable Hab Module (BA550?)
+  * **ST-HAB-C** - 5m x 10m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
+  * ST-HAB-T - Inflatable Torus/Centrifuge; 1.25m core, ~2.5m deflated diameter, 10m+ inflated diameter
+  * ST-HAB-S - 1.25m x 2.5m -> 2.5m x 2.5m - Soyuz-SM inflatable
 * Modular Solar Truss 
   * ST-MST-A - 1.25m core, gigantor-sized panels
   * ST-MST-B - 1.875m core, DOS sized panels
-  * *ST-MST-C - 2.5m core, ISS Style extra-large Solar truss, swappable end-caps/adapters
+  * **ST-MST-C** - 2.5m core, ISS sized panels
   * ST-MST-D - 3.75m core, ISS sized panels
 * Multi-Docking Hubs
   * ST-HUB-A - Multi-Docking Hub - 0.625m ports
@@ -66,11 +65,11 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * ST-HUB-D - Multi-Docking Hub - 2.5m / 1.25m mix
   * ST-HUB-E - Multi-Docking Hub - 2.5m ports
 * Solar Panels
-  * ST-GEN-DSP-1 - Deployable Solar Panel (DOS-1)
-  * ST-GEN-DSP-2 - Deployable Solar Panel (DOS-2)
-  * ST-GEN-DSP-3 - Deployable Solar Panel (DOS-3)
-  * *ST-GEN-DSP-4 - Deployable Solar Panel (ISS)
-* *ST-GEN-WDP - Welding Docking Port
+  * **ST-GEN-DSP-DOS-S** - Deployable Solar Panel
+  * **ST-GEN-DSP-DOS-M** - Deployable Solar Panel
+  * **ST-GEN-DSP-DOS-L** - Deployable Solar Panel
+  * **ST-GEN-DSP-ISS** - Deployable Solar Panel
+* **ST-GEN-WDP** - Welding Docking Port
 * ShipCore - Series D
   * SC-D-CM - VA Capsule (parachutes, docking port, heat-shield)
   * SC-D-SM - VA orbital engines
@@ -81,4 +80,4 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * ST-MSY-C - Modular Shipyard - Large
 * Modular Torus
   * ST-MTS-A - Modular Torus Storage/Docking, static
-  * ST-MTS-B - Modular Torus Habitation, centrifuge/animated
+  * ST-MTS-B - Modular Torus Habitation, centrifuge/animated?
