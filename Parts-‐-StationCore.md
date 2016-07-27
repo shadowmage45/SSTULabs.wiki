@@ -6,10 +6,15 @@ Ideally an ISS-type station should be able to be reduced to <30 parts total.  Th
 ### Observations:
 A large majority of the part-count used in stations comes not from the 'core' modules of the station, but in all of the adapters, docking ports, solar panels, and structural parts needed to make a nice looking station.
 
-## TODO:
+### TODO for prototypes:
 * Add hatches to all crewed parts (HAB, DOS, COS)
 * Rotation capability for torus part(s)
 * Adapters for truss segments; need multiple adapter sizes for the trusses.
+* Finish inflatable modules
+* Add docking hubs
+* Add rigid torus model(s)
+* Add shipyard model(s)
+
 
 ----
 ## Planned Parts (**bold** denotes prototype available)
