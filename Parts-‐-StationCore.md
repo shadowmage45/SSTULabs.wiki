@@ -6,24 +6,10 @@ Ideally an ISS-type station should be able to be reduced to <30 parts total.  Th
 ### Observations:
 A large majority of the part-count used in stations comes not from the 'core' modules of the station, but in all of the adapters, docking ports, solar panels, and structural parts needed to make a nice looking station.
 
-### Largest users of part-count for an ISS styled station:
-* Each 'module' requires at least one adapter and one docking port on each end.  That is 4 unnecessary parts per module.  The adapters could be included in a modular fashion E.G. the MFT tanks.  The docking ports unfortunately cannot be integrated if any sort of modularity is used.
-* Solar panels - The ISS has ~12 solar panels, 8 being the wing arrays, the other 4 belonging to the Russian modules.
-* Docking Hubs - each hub generally consists of a hub part + 5-6 docking ports.  These could easily be combined into a single docking-hub part.  Net reduction of 4-5 parts per hub.
-
-### Condensed ISS part list:
-* 2 x Quad Solar Wing Truss Segment - Contains 4 of the 'wing' style solar panels, and two radiator panels.
-* 2 x Structural Truss Segment - form the 'core' of the station; each solar truss is mounted to the open ends of these two structural trusses.
-* 2 x Large Radiator Panels
-* 2 x DOS styled station core modules (Zvezda, Zarya)
-* 3 x Docking Hub (Unity, Tranquility, Harmony)
-* 5 x Lab/Hab (Destiny, Columbus, Kibo, Leonardo, JEM ELM-PS)
-* 1 x Cuppola
-* 1 x Dedicated Airlock (Quest)
-* Total Part Count: 18, not including various experiment packages and logistics bits (ESP, ELC, PMA, MRM), or docking ports
-* Docking ports will be >50% of the part-count for said station.
-* Prototype testing station came in at ~65 parts when stand-alone docking ports were used.  Can be further reduced through the use of multi-docking hubs for the USOS nodes, and for the ROS module top caps.
-
+## TODO:
+* Add hatches to all crewed parts (HAB, DOS, COS)
+* Rotation capability for torus part(s)
+* Adapters for truss segments; need multiple adapter sizes for the trusses.
 
 ----
 ## Planned Parts (**bold** denotes prototype available)
