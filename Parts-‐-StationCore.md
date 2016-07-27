@@ -20,7 +20,9 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * 5 x Lab/Hab (Destiny, Columbus, Kibo, Leonardo, JEM ELM-PS)
 * 1 x Cuppola
 * 1 x Dedicated Airlock (Quest)
-* Total Part Count: 18, not including various experiment packages and logistics bits (ESP, ELC, PMA, MRM)
+* Total Part Count: 18, not including various experiment packages and logistics bits (ESP, ELC, PMA, MRM), or docking ports
+* Docking ports will be >50% of the part-count for said station.
+* Prototype testing station came in at ~65 parts when stand-alone docking ports were used.  Can be further reduced through the use of multi-docking hubs for the USOS nodes, and for the ROS module top caps.
 
 
 ----
@@ -45,11 +47,8 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * **ST-HAB-C** - 5m x 10m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
   * ST-HAB-T - Inflatable Torus/Centrifuge; 1.25m core, ~2.5m deflated diameter, 10m+ inflated diameter
   * ST-HAB-S - 1.25m x 2.5m -> 2.5m x 2.5m - Soyuz-SM inflatable
-* Modular Solar Truss 
-  * ST-MST-A - 1.25m core, gigantor-sized panels
-  * ST-MST-B - 1.875m core, DOS sized panels
-  * **ST-MST-C** - 2.5m core, ISS sized panels
-  * ST-MST-D - 3.75m core, ISS sized panels
+* Modular Solar Truss - integrated solar panels and dual-axis sun-tracking (e.g. ISS solar arrays)
+  * **ST-MST-A** - 2.5m core, ISS sized panels
 * Multi-Docking Hubs
   * ST-HUB-A - Multi-Docking Hub - 0.625m ports
   * ST-HUB-B - Multi-Docking Hub - 0.625m / 1.25m mix
