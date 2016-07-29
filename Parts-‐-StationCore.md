@@ -8,10 +8,7 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 
 ### TODO for prototypes:
 * Add hatches to all crewed parts (HAB, DOS, COS)
-* Rotation capability for torus part(s)
 * Adapters for truss segments; need multiple adapter sizes for the trusses.
-* Finish inflatable modules
-* Add docking hubs
 * Add rigid torus model(s)
 * Add shipyard model(s)
 
@@ -36,16 +33,17 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * **ST-HAB-A** - 2.5m x 5m -> 5m x 5m - Inflatable Hab Module (BA330?)
   * **ST-HAB-B** - 3.75m x 7.5m -> 7.5m x 7.5m - Large Inflatable Hab Module (BA550?)
   * **ST-HAB-C** - 5m x 10m -> 10m x 10m - ExLarge Inflatable Lab/Hab Combo Module (BA2300?)
-  * ST-HAB-T - Inflatable Torus/Centrifuge; 1.25m core, ~2.5m deflated diameter, 10m+ inflated diameter
-  * ST-HAB-S - 1.25m x 2.5m -> 2.5m x 2.5m - Soyuz-SM inflatable
+  * **ST-HAB-D** - 1.25m -> 2.5m dome
+  * **ST-HAB-E** - 10m torus
+  * **ST-HAB-F** - 10m torus
+  * **ST-HAB-G** - 10m torus
+  * **ST-HAB-H** - 10m torus
 * Modular Solar Truss - integrated solar panels and dual-axis sun-tracking (e.g. ISS solar arrays)
   * **ST-MST-A** - 2.5m core, ISS sized panels
 * Multi-Docking Hubs
-  * ST-HUB-A - Multi-Docking Hub - 0.625m ports
-  * ST-HUB-B - Multi-Docking Hub - 0.625m / 1.25m mix
-  * ST-HUB-C - Multi-Docking Hub - 1.25m ports
-  * ST-HUB-D - Multi-Docking Hub - 2.5m / 1.25m mix
-  * ST-HUB-E - Multi-Docking Hub - 2.5m ports
+  * **ST-HUB-DOS** - Multi-Docking Hub - 1.25m DOS variant
+  * **ST-HUB-COS** - Multi-Docking Hub - 1.25m COS variant
+  * ST-HUB-XXX - Multi-Docking Hub - 2.5m ports
 * Solar Panels
   * **ST-GEN-DSP-DOS-S** - Deployable Solar Panel
   * **ST-GEN-DSP-DOS-M** - Deployable Solar Panel
@@ -62,4 +60,3 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * ST-MSY-C - Modular Shipyard - Large
 * Modular Torus
   * ST-MTS-A - Modular Torus Storage/Docking, static
-  * ST-MTS-B - Modular Torus Habitation, centrifuge/animated?
