@@ -15,6 +15,12 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * Add shipyard model(s)
 * Add hatches to all crewed parts (HAB, DOS, COS)
 * Adapt HUB parts to potentially use modular end-cap functionality
+* DOS module engine thrust and heat, needs thrust increased quite a bit
+* RealPlumes setup for SC-D parts
+* Setup categories for all parts
+* Fix part search tags for all parts
+* Mass balance for COS parts
+* Cost balance for all parts
 
 ----
 ## Planned Parts (**bold** denotes prototype available)
