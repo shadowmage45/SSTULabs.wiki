@@ -14,12 +14,19 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * Add rigid torus model(s)
 * Add shipyard model(s)
 * Add hatches to all crewed parts (HAB, DOS, COS)
+* Add end-caps to HAB modules
+* Add optional solar panels to HAB modules where applicable.
 * Adapt HUB parts to potentially use modular end-cap functionality
+* Adapt MSC module to allow for plugin-level insertion of docking ports
+  * Use custom docking transform names
+  * Add button/selection to add/remove/change top/bottom port models
+  * can use the node location from the docking port ModelData to determine where to position the top/bottom docking transforms.
 * DOS module engine thrust and heat, needs thrust increased quite a bit
 * RealPlumes setup for SC-D parts
 * Setup categories for all parts
 * Fix part search tags for all parts
-* Mass balance for COS parts
+* Storage volume/use for COS modules.  Fill with EC for the stock setup?
+* Mass balance for HUBs
 * Cost balance for all parts
 
 ----
