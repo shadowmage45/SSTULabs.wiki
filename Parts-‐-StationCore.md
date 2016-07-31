@@ -22,7 +22,6 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * RealPlumes setup for SC-D parts
 * Setup categories for all parts
 * Fix part search tags for all parts
-* Mass/volume balance for HAB parts
 * Cost balance for all parts
 
 ----
