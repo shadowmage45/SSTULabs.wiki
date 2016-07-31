@@ -18,12 +18,11 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * setup proper end-caps for HAB parts
 * Add optional solar panels to HAB modules where applicable.
   * Will include for standard inflatable habs on one end only?
-* DOS module engine thrust and heat, needs thrust increased quite a bit
+* DOS module engine thrust and heat
 * RealPlumes setup for SC-D parts
 * Setup categories for all parts
 * Fix part search tags for all parts
-* Storage volume/use for COS modules.  Fill with EC for the stock setup?
-* Mass balance for HUBs
+* Mass/volume balance for HAB parts
 * Cost balance for all parts
 
 ----
