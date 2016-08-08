@@ -71,6 +71,81 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * ST-MSY-A - Modular Shipyard - Small
   * ST-MSY-B - Modular Shipyard - Medium
   * ST-MSY-C - Modular Shipyard - Large
+
+----
+## Part Stats:
+* Part Name
+* VOL - Raw geometry volume
+* SVOL - Structural Volume
+* HVOL - Habitation Volume
+* PVOL - Propellant Volume
+* LVOL - Life Support/Configurable Volume
+* MASS - Total mass of the fully loaded part regardless of if stock or using LS
+
+Part Name    | VOL | SVOL | HVOL | PVOL | LVOL | MASS |
+-------------|-----|------|------|------|------|------|
+ST-DOS-COM   |     |      |      |      |      |      |
+ST-DOS-HAB   |     |      |      |      |      |      |
+ST-DOS-LAB   |     |      |      |      |      |      |
+ST-DOS-STR   |     |      |      |      |      |      |
+ST-DOS-PWR   |     |      |      |      |      |      |
+ST-DOS-TKS   |     |      |      |      |      |      |
+ST-DOS-FEM   |     |      |      |      |      |      |
+ST-COS-HAB-S |     |      |      |      |      |      |
+ST-COS-HAB-M |     |      |      |      |      |      |
+ST-COS-HAB-L |     |      |      |      |      |      |
+ST-COS-LAB-S |     |      |      |      |      |      |
+ST-COS-LAB-M |     |      |      |      |      |      |
+ST-COS-LAB-L |     |      |      |      |      |      |
+ST-HUB-COS   |     |      |      |      |      |      |
+ST-HAB-A     |     |      |      |      |      |      |
+ST-HAB-B     |     |      |      |      |      |      |
+ST-HAB-C     |     |      |      |      |      |      |
+ST-HAB-D     |     |      |      |      |      |      |
+ST-HAB-E     |     |      |      |      |      |      |
+ST-HAB-F     |     |      |      |      |      |      |
+ST-HAB-G     |     |      |      |      |      |      |
+ST-HAB-H     |     |      |      |      |      |      |
+
+### Module Functions
+
+* Part Name
+* Crew - crew capacity as # of seats on the part; may not actually support that many when LS is installed
+* SAS - Stock SAS level for part (MJ included on all if installed)
+* LAB - Grade of lab; 0 denotes no lab, 1-3 are varying grades (higher/faster return)
+* SOL - Integrated solar panel output in EC/S
+* LSS - Life-support supplies, in kerbal-days
+* LSR - Life-support supported #/% recycled
+* LSC - Life-support converter output in kerbal-days/day
+* LSH - Life-support habitation value in kerbal-days
+* LSM - Life-support multiplier, 0 = none
+* WS  - UKS-Workspaces
+* PF  - EL-Productivity Factor
+  
+Part Name    | Crew | SAS | LAB | SOL | LSS | LSR | LSC | LSH | LSM | WS  | LS  | PF  |
+-------------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+ST-DOS-COM   | 3    | 3   | 0   | X   | 60  | 25  | 0   | 60  | 0   | 1   | 1   | 1   |
+ST-DOS-HAB   | 3    | 1   | 0   | X   | 120 | 50  | 1   | 120 | 0   | 0.5 | 2   | 1   |
+ST-DOS-LAB   | 3    | 1   | 3   | X   | 60  | 65  | 0   | 60  | 0   | 1   | 1   | 1   |
+ST-DOS-STR   | 3    | 1   | 0   | X   | 120 | 50  | 1   | 60  | 0   | 2   | 1   | 2   |
+ST-DOS-PWR   | 3    | 1   | 2   | X   | 60  | 65  | 0   | 60  | 0   | 0   | 1   | 1   |
+ST-DOS-TKS   | 2    | 3   | 1   | X   | 60  | 50  | 0   | 60  | 0   | 1   | 1   | 1   |
+ST-DOS-FEM   | 3    | 1   | 2   | X   | 120 | 75  | 2   | 60  | 1.5 | 1   | 1   | 1   |
+ST-COS-HAB-S |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-COS-HAB-M |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-COS-HAB-L |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-COS-LAB-S |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-COS-LAB-M |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-COS-LAB-L |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HUB-COS   |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-A     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-B     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-C     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-D     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-E     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-F     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-G     |      |     |     |     |     |     |     |     |     |     |     |     |
+ST-HAB-H     |      |     |     |     |     |     |     |     |     |     |     |     |
   
 ----
 ## Life Support Details:
@@ -84,36 +159,3 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * Habitation calculated in K-months.  
   * Habitation multipliers stack additively, with a base of 1
   * Total habitation value is the sum of K-months * the sum H-mult.
-
-### Per-Part balance details:
-* DOS modules - 2-crew @ 60 days each (120 k-days total)
-  * 972u (0.972t) raw supplies -- 60 k-days
-  * 50% recycler w/ capacity 2 -- 60 * 2 = 120 k-days total
-* DOS-FEM - 2-crew @ 60 days each (120 k-days total)
-  * 972u (0.972t) raw supplies -- 60 k-days
-  * 50% recycler w/ capacity 2 -- 60 * 2 = 120 k-days total
-  * Converter - 32.2 supplies/day output, ??? fert/??? supplies input
-* COS-HAB-S - 2-crew @ 120 days each (240 k-days total)
-  * 1944u (1.944t) raw supplies -- 120 k-days
-  * 50% recycler w/ capacity 2 -- 120 * 2 = 240 k-days total
-  * 50% recycler w/ capacity 2
-* COS-HAB-M - 4-crew @ 120 days each (480 k-days total)
-  * 50% recycler w/ capacity 4
-* COS-HAB-L - 6-crew @ 120 days each (720 k-days total)
-  * 50% recycler w/ capacity 6
-  * Converter - 32.2 supplies/day output, ??? fert/??? supplies input
-* COS-LAB-S - 2-crew @ 120 days each (240 k-days total)
-  * 75% recycler w/ capacity 2
-* COS-LAB-M - 3-crew @ 120 days each (360 k-days total)
-  * 75% recycler w/ capacity 4
-* COS-LAB-L - 4-crew @ 120 days each (480 k-days total)
-  * 75% recycler w/ capacity 6
-  * Converter - 32.2 supplies/day output, ??? fert/??? supplies input
-* HAB-A
-* HAB-B
-* HAB-C
-* HAB-D
-* HAB-E
-* HAB-F
-* HAB-G
-* HAB-H
