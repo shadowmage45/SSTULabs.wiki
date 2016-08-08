@@ -79,74 +79,128 @@ A large majority of the part-count used in stations comes not from the 'core' mo
 * SVOL - Structural Volume
 * HVOL - Habitation Volume
 * PVOL - Propellant Volume
-* LVOL - Life Support/Configurable Volume
+* LVOL - EC/Life Support/Configurable Volume
 * MASS - Total mass of the fully loaded part regardless of if stock or using LS
 
-Part Name    | VOL | SVOL | HVOL | PVOL | LVOL | MASS |
--------------|-----|------|------|------|------|------|
-ST-DOS-COM   |     |      |      |      |      |      |
-ST-DOS-HAB   |     |      |      |      |      |      |
-ST-DOS-LAB   |     |      |      |      |      |      |
-ST-DOS-STR   |     |      |      |      |      |      |
-ST-DOS-PWR   |     |      |      |      |      |      |
-ST-DOS-TKS   |     |      |      |      |      |      |
-ST-DOS-FEM   |     |      |      |      |      |      |
-ST-COS-HAB-S |     |      |      |      |      |      |
-ST-COS-HAB-M |     |      |      |      |      |      |
-ST-COS-HAB-L |     |      |      |      |      |      |
-ST-COS-LAB-S |     |      |      |      |      |      |
-ST-COS-LAB-M |     |      |      |      |      |      |
-ST-COS-LAB-L |     |      |      |      |      |      |
-ST-HUB-COS   |     |      |      |      |      |      |
-ST-HAB-A     |     |      |      |      |      |      |
-ST-HAB-B     |     |      |      |      |      |      |
-ST-HAB-C     |     |      |      |      |      |      |
-ST-HAB-D     |     |      |      |      |      |      |
-ST-HAB-E     |     |      |      |      |      |      |
-ST-HAB-F     |     |      |      |      |      |      |
-ST-HAB-G     |     |      |      |      |      |      |
-ST-HAB-H     |     |      |      |      |      |      |
+Part Name    | VOL    | SVOL | HVOL | PVOL | LVOL | MASS | DMASS | ISP |  dV  |
+-------------|--------|------|------|------|------|------|-------|-----|------|
+ST-DOS-COM   |   23.0 |  3.0 | 15.2 |  1.8 |  3.0 |  8.0 |   5.7 | 291 |  925 |
+ST-DOS-HAB   |   23.0 |  3.0 | 15.2 |  1.8 |  3.0 |  8.0 |   5.7 | 291 |  925 |
+ST-DOS-LAB   |   23.0 |  3.0 | 15.2 |  1.8 |  3.0 |  8.0 |   5.7 | 291 |  925 |
+ST-DOS-STR   |   23.0 |  3.0 | 15.2 |  1.8 |  3.0 |  8.0 |   5.7 | 291 |  925 |
+ST-DOS-PWR   |   23.0 |  3.0 | 15.2 |  1.8 |  3.0 |  8.0 |   5.7 | 291 |  925 |
+ST-DOS-TKS   |   15.7 |  2.0 |  9.8 |  1.3 |  2.6 |  5.2 |   3.6 | 291 | 1021 |
+ST-DOS-FEM   |   23.0 |  3.0 | 15.2 |  1.8 |  3.0 |  8.0 |   5.7 | 291 |  925 |
+ST-COS-HAB-S |    9.7 |    1 |  5.7 |  0.0 |  3.0 |  3.2 |   3.2 |   0 |    0 |
+ST-COS-HAB-M |   17.0 |    2 |  9.0 |  0.0 |  6.0 |  3.9 |   3.9 |   0 |    0 |
+ST-COS-HAB-L |   24.3 |    3 | 12.3 |  0.0 |  9.0 |  4.6 |   4.6 |   0 |    0 |
+ST-COS-LAB-S |    9.7 |    1 |  5.7 |  0.0 |  3.0 |  4.1 |   4.1 |   0 |    0 |
+ST-COS-LAB-M |   17.0 |    2 | 10.5 |  0.0 |  4.5 |  5.2 |   5.2 |   0 |    0 |
+ST-COS-LAB-L |   24.3 |    3 | 15.3 |  0.0 |  6.0 |  6.5 |   6.5 |   0 |    0 |
+ST-HUB-COS   |    5.0 |  1.0 |  2.0 |  1.0 |  1.0 |  4.9 |   3.9 |   0 |    0 |
+ST-HAB-A     |   86.0 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-B     |  292.0 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-C     |  691.0 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-D     |    9.2 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-E     |  114.0 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-F     |  400.0 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-G     | 1068.0 |      |      |      |      |      |       |   0 |    0 |
+ST-HAB-H     | 2736.0 |      |      |      |      |      |       |   0 |    0 |
 
-### Module Functions
-
+### Stock Module Stats and Functions
 * Part Name
 * Crew - crew capacity as # of seats on the part; may not actually support that many when LS is installed
 * SAS - Stock SAS level for part (MJ included on all if installed)
 * LAB - Grade of lab; 0 denotes no lab, 1-3 are varying grades (higher/faster return)
 * SOL - Integrated solar panel output in EC/S
-* LSS - Life-support supplies, in kerbal-days
-* LSR - Life-support supported #/% recycled
-* LSC - Life-support converter output in kerbal-days/day
-* LSH - Life-support habitation value in kerbal-days
-* LSM - Life-support multiplier, 0 = none
-* WS  - UKS-Workspaces
-* PF  - EL-Productivity Factor
+* EC - Stock battery capacity
+* RCS - kn/thruster for RCS output
   
-Part Name    | Crew | SAS | LAB | SOL | LSS | LSR | LSC | LSH | LSM | WS  | LS  | PF  |
--------------|------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-ST-DOS-COM   | 3    | 3   | 0   | X   | 60  | 25  | 0   | 60  | 0   | 1   | 1   | 1   |
-ST-DOS-HAB   | 3    | 1   | 0   | X   | 120 | 50  | 1   | 120 | 0   | 0.5 | 2   | 1   |
-ST-DOS-LAB   | 3    | 1   | 3   | X   | 60  | 65  | 0   | 60  | 0   | 1   | 1   | 1   |
-ST-DOS-STR   | 3    | 1   | 0   | X   | 120 | 50  | 1   | 60  | 0   | 2   | 1   | 2   |
-ST-DOS-PWR   | 3    | 1   | 2   | X   | 60  | 65  | 0   | 60  | 0   | 0   | 1   | 1   |
-ST-DOS-TKS   | 2    | 3   | 1   | X   | 60  | 50  | 0   | 60  | 0   | 1   | 1   | 1   |
-ST-DOS-FEM   | 3    | 1   | 2   | X   | 120 | 75  | 2   | 60  | 1.5 | 1   | 1   | 1   |
-ST-COS-HAB-S |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-COS-HAB-M |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-COS-HAB-L |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-COS-LAB-S |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-COS-LAB-M |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-COS-LAB-L |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HUB-COS   |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-A     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-B     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-C     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-D     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-E     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-F     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-G     |      |     |     |     |     |     |     |     |     |     |     |     |
-ST-HAB-H     |      |     |     |     |     |     |     |     |     |     |     |     |
+Part Name    | Crew | SAS | LAB | SOL | EC  | RCS |
+-------------|------|-----|-----|-----|-----|-----|
+ST-DOS-COM   | 3    | 3   | 0   |     |     |     |
+ST-DOS-HAB   | 3    | 1   | 0   |     |     |     |
+ST-DOS-LAB   | 3    | 1   | 3   |     |     |     |
+ST-DOS-STR   | 3    | 1   | 0   |     |     |     |
+ST-DOS-PWR   | 3    | 1   | 2   |     |     |     |
+ST-DOS-TKS   | 2    | 3   | 1   |     |     |     |
+ST-DOS-FEM   | 3    | 1   | 0   |     |     |     |
+ST-COS-HAB-S | 2    | 0   | 0   |     |     |     |
+ST-COS-HAB-M | 4    | 0   | 0   |     |     |     |
+ST-COS-HAB-L | 6    | 0   | 0   |     |     |     |
+ST-COS-LAB-S | 2    | 0   | 1   |     |     |     |
+ST-COS-LAB-M | 3    | 0   | 2   |     |     |     |
+ST-COS-LAB-L | 4    | 0   | 3   |     |     |     |
+ST-HUB-COS   |      | 0   | 0   |     |     |     |
+ST-HAB-A     |      |     |     |     |     |     |
+ST-HAB-B     |      |     |     |     |     |     |
+ST-HAB-C     |      |     |     |     |     |     |
+ST-HAB-D     |      |     |     |     |     |     |
+ST-HAB-E     |      |     |     |     |     |     |
+ST-HAB-F     |      |     |     |     |     |     |
+ST-HAB-G     |      |     |     |     |     |     |
+ST-HAB-H     |      |     |     |     |     |     |
+
+### USI-LS Part Stats and Functions
+* SOL - EC/S output from integrated solar panels
+* EC  - Kerbal-days of battery capacity
+* SUP - Kerbal-days of supplies
+* REC - Recycler percent / capacity
+* CON - Converter output in kerbal-days / day
+* HAB - Habitation duration value
+* MLT - Habitation multiplier
   
+Part Name    | Crew | SOL | EC  | SUP | REC  | CON | HAB | MLT |
+-------------|------|-----|-----|-----|------|-----|-----|-----|
+ST-DOS-COM   | 3    |     |     | 60  | 25/2 | 0   | 60  | 0   |
+ST-DOS-HAB   | 3    |     |     | 120 | 50/2 | 1   | 120 | 0.5 |
+ST-DOS-LAB   | 3    |     |     | 60  | 65/2 | 0   | 60  | 0   |
+ST-DOS-STR   | 3    |     |     | 120 | 50/2 | 1   | 60  | 0   |
+ST-DOS-PWR   | 3    |     |     | 60  | 65/2 | 0   | 60  | 0   |
+ST-DOS-TKS   | 2    |     |     | 60  | 50/2 | 0   | 60  | 0   |
+ST-DOS-FEM   | 3    |     |     | 120 | 75/2 | 2   | 60  | 1.5 |
+ST-COS-HAB-S | 2    |     |     | 60  |      |     | 120 |     |
+ST-COS-HAB-M | 4    |     |     | 120 |      |     | 120 |     |
+ST-COS-HAB-L | 6    |     |     | 180 |      |     | 120 |     |
+ST-COS-LAB-S | 2    |     |     | 60  |      |     | 60  |     |
+ST-COS-LAB-M | 3    |     |     | 90  |      |     | 60  |     |
+ST-COS-LAB-L | 4    |     |     | 120 |      |     | 60  |     |
+ST-HUB-COS   |      |     |     | 0   |      |     | 25  |     |
+ST-HAB-A     |      |     |     |     |      |     |     |     |
+ST-HAB-B     |      |     |     |     |      |     |     |     |
+ST-HAB-C     |      |     |     |     |      |     |     |     |
+ST-HAB-D     |      |     |     |     |      |     |     |     |
+ST-HAB-E     |      |     |     |     |      |     |     |     |
+ST-HAB-F     |      |     |     |     |      |     |     |     |
+ST-HAB-G     |      |     |     |     |      |     |     |     |
+ST-HAB-H     |      |     |     |     |      |     |     |     |
+
+### UKS/EPL Part Stats
+Part Name    | Crew | WRK | LIV | EPF |
+-------------|------|-----|-----|-----|
+ST-DOS-COM   | 3    | 1   | 1   | 1   |
+ST-DOS-HAB   | 3    | 0   | 2   | 1   |
+ST-DOS-LAB   | 3    | 0   | 1   | 1   |
+ST-DOS-STR   | 3    | 2   | 1   | 2   |
+ST-DOS-PWR   | 3    | 0   | 1   | 1   |
+ST-DOS-TKS   | 2    | 1   | 1   | 1   |
+ST-DOS-FEM   | 3    | 1   | 1   | 1   |
+ST-COS-HAB-S | 2    | 1   | 1   | 1.2 |
+ST-COS-HAB-M | 4    | 2   | 2   | 1.4 |
+ST-COS-HAB-L | 6    | 3   | 3   | 1.6 |
+ST-COS-LAB-S | 2    | 0   | 1   | 1   |
+ST-COS-LAB-M | 3    | 1   | 1   | 1   |
+ST-COS-LAB-L | 4    | 1   | 2   | 1   |
+ST-HUB-COS   | 1?   | 0   | 0   | 1   |
+ST-HAB-A     |      |     |     | 1   |
+ST-HAB-B     |      |     |     | 1   |
+ST-HAB-C     |      |     |     | 1   |
+ST-HAB-D     |      |     |     | 1   |
+ST-HAB-E     |      |     |     | 1   |
+ST-HAB-F     |      |     |     | 1   |
+ST-HAB-G     |      |     |     | 1   |
+ST-HAB-H     |      |     |     | 1   |
+
 ----
 ## Life Support Details:
 * Supplies = 0.001t each (1kg), consumed at 2.7/hour.
@@ -154,6 +208,12 @@ ST-HAB-H     |      |     |     |     |     |     |     |     |     |     |     
   * 16.2u / 0.0162t day
   * 486u / 0.486t month (30 k-days)
   * 5832u / 5.832t year (12 k-months)
+* EC
+  * 0.01 / s
+  * 0.6 / m
+  * 36 / h
+  * 216 / k-day
+  * 6480 / k-month
 * Recyclers offer a flat percentage discount for a specified # of kerbals; they do not effect K's beyond their 'capacity'.
 * Habitation:
   * Habitation calculated in K-months.  
