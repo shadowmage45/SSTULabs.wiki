@@ -71,3 +71,49 @@ A large majority of the part-count used in stations comes not from the 'core' mo
   * ST-MSY-A - Modular Shipyard - Small
   * ST-MSY-B - Modular Shipyard - Medium
   * ST-MSY-C - Modular Shipyard - Large
+  
+----
+## Life Support Details:
+* Supplies = 0.001t each (1kg), consumed at 2.7/hour.
+  * 2.7u / 0.0027t hour
+  * 16.2u / 0.0162t day
+  * 486u / 0.486t month (30 k-days)
+  * 5832u / 5.832t year (12 k-months)
+* Recyclers offer a flat percentage discount for a specified # of kerbals; they do not effect K's beyond their 'capacity'.
+* Habitation:
+  * Habitation calculated in K-months.  
+  * Habitation multipliers stack additively, with a base of 1
+  * Total habitation value is the sum of K-months * the sum H-mult.
+
+### Per-Part balance details:
+* DOS modules - 2-crew @ 60 days each (120 k-days total)
+  * 972u (0.972t) raw supplies -- 60 k-days
+  * 50% recycler w/ capacity 2 -- 60 * 2 = 120 k-days total
+* DOS-FEM - 2-crew @ 60 days each (120 k-days total)
+  * 972u (0.972t) raw supplies -- 60 k-days
+  * 50% recycler w/ capacity 2 -- 60 * 2 = 120 k-days total
+  * Converter - 32.2 supplies/day output, ??? fert/??? supplies input
+* COS-HAB-S - 2-crew @ 120 days each (240 k-days total)
+  * 1944u (1.944t) raw supplies -- 120 k-days
+  * 50% recycler w/ capacity 2 -- 120 * 2 = 240 k-days total
+  * 50% recycler w/ capacity 2
+* COS-HAB-M - 4-crew @ 120 days each (480 k-days total)
+  * 50% recycler w/ capacity 4
+* COS-HAB-L - 6-crew @ 120 days each (720 k-days total)
+  * 50% recycler w/ capacity 6
+  * Converter - 32.2 supplies/day output, ??? fert/??? supplies input
+* COS-LAB-S - 2-crew @ 120 days each (240 k-days total)
+  * 75% recycler w/ capacity 2
+* COS-LAB-M - 3-crew @ 120 days each (360 k-days total)
+  * 75% recycler w/ capacity 4
+* COS-LAB-L - 4-crew @ 120 days each (480 k-days total)
+  * 75% recycler w/ capacity 6
+  * Converter - 32.2 supplies/day output, ??? fert/??? supplies input
+* HAB-A
+* HAB-B
+* HAB-C
+* HAB-D
+* HAB-E
+* HAB-F
+* HAB-G
+* HAB-H
