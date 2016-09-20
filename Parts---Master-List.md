@@ -5,12 +5,13 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 #### General:  
 * SC-GEN-RBDC - Customizable Radial Booster Decoupler
 * SC-GEN-PDC - Procedural Decoupler
+* SC-GEN-PPC - Procedural Probe Core
 * SC-GEN-IPA - Procedural Interstage Petal Adapter
 * SC-GEN-IPA-W - Procedural Interstage Petal Adapter - Wide
 * SC-GEN-ISDC - Procedural Interstage Decoupler - top/bottom decoupler w/integrated ullage motors
 * SC-GEN-FR-N - Customizable Fairing - Standard - integrated decoupler, configurable diameter and fairing split options
 * SC-GEN-FR-W - Customizable Fairing - Wide - integrated decoupler, configurable diameter and fairing split options
-* SC-GEN-MHS - Modular Heat Shield (WIP)
+* SC-GEN-MHS - Modular Heat Shield
 * SC-GEN-RMB - Radial Materials Bay
 * _SC-GEN-RCS-2F-V - standard 2-port bi-directional RCS block (L/R)  - Apollo-era syle_
 * _SC-GEN-RCS-2A-V - standard 2-port bi-directional RCS block (angled) (L/R) - Apollo-era syle_
@@ -20,8 +21,8 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-GEN-RCS-4A-V - standard 4-port quad-directional RCS block (angled) (L/R/U/D) - Apollo-era syle
 * SC-GEN-RCS-5F-V - standard 5-port quad-directional RCS block (L/R/U/D/F) - Apollo-era syle
 * SC-GEN-RCS-4F-T - 4-way upper-stage RCS block (L/R/DD)
-* _SC-GEN-RCS-6A-T - 6-port upper stage RCS block (L/R/UU)_
-* _SC-GEN-RCS-8A-T - 8-port upper stage RCS block (L/R/UU/FF)_
+* SC-GEN-RCS-6A-T - 6-port upper stage RCS block (L/R/UU)
+* SC-GEN-RCS-8A-T - 8-port upper stage RCS block (L/R/UU/FF)
 * _SC-GEN-RCS-4F-A - 4-port atmospheric 'blister' pod, flat nozzles_
 * _SC-GEN-RCS-4A-A - 4-port atmospheric 'blister' pod, angled nozzles_
 * _SC-GEN-RCS-5F-A - 5-port atmospheric 'blister' pod, flat nozzles_
@@ -31,17 +32,20 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 #### Fuel Tanks:
 * SC-TANK-MFT-A - Modular Fuel Tank - Hydrolox Variant
 * SC-TANK-MFT-B - Modular Fuel Tank - Kerolox Variant
-* _SC-TANK-MFT-C_ - Spherical tanks
+* SC-TANK-MFT-C - Modular Fuel Tank - Cryogenic - single tank (no interstage or piping)
+* SC-TANk-MFT-CF - Modular Fuel Tank - Cryogenic, Framed - as per above with integrated frame (re-use MCB-A geometry/textures)
 * SC-TANK-MFT-D - Soyuz style booster
-* _SC-TANK-MFT-E_ - Semi-Octagonal shipping-container styled container/tanks
-* _SC-TANK-MFT-F_ - Cryogenic / gold foil cylindrical tanks.
+* _SC-TANK-MFT-F_ - Semi-Octagonal shipping-container styled container/tanks
 * SC-TANK-MFT-L - Octogonal Lander Core tanks; reworked into a single MFT'ized part.
+* _SC-TANK-MFT-R_ - Radial attached tank selection.  Currently available using stock part models.  Supports rescaling and fuel switching.
+* _SC-TANK-MFT-S_ - Spherical tanks
 * SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
-* _SC-FUEL-MSM_ - Modular Service Module - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.
-* _SC-TANK-MCB-A_ - Modular Cargo Bay - Round, flap
-* _SC-TANK-MCB-B_ - Modular Cargo Bay - Round, rotate
-* _SC-TANK-MCB-A_ - Modular Cargo Bay - Frame, Round, Open-cryo drop bay
+* _SC-TANK-MSM_ - Service Module Fuel Tank - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.  Includes selectable top and bottom adapters.  Possible just re-use the ModularStationCore setup with solar panel and docking port switching.  Part should be usable stand-alone as a propulsion (fuel?) module, and as a complete cargo-delivery part (minus engines)
+* SC-TANK-MCB-A - Modular Cargo Bay - Saddle Truss
+* _SC-TANK-MCB-B_ - Modular Cargo Bay - Round, flap
+* _SC-TANK-MCB-C_ - Modular Cargo Bay - Round, rotate
+* _SC-TANK-MCB-D_ - Modular Cargo Bay - Round, drop bay
 
 #### Engines:
 All engines available in various clusters, depending upon engine geometry.
@@ -74,7 +78,7 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-ENG-LMAE_ - placeholder available
 * _SC-ENG-LMDE_ - placeholder available
 * _SC-ENG-RD-0124_
-* SC-ENG-MSRB - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.
+* SC-ENG-MSRB - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Four body variants and six nozzle variants are available.  Multiple texture sets available.
 
 #### Series A (1.875 command pod) - Soyuz inspired:  
 * SC-A-OM
@@ -97,7 +101,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-C-ICPS
 * SC-C-HUS
 
-#### Series D (1.875m command pod) - Gemini/VA inspired (CONCEPT): 
+#### Series D (1.875m command pod) - VA based - 3 crew
 * _SC-D-CM_  
 * _SC-D-CMX_ - no heatshield or parachute
 * _SC-D-SM_
@@ -121,11 +125,35 @@ All engines available in various clusters, depending upon engine geometry.
 ----
 
 ### Station Core:  
-* _Welding Docking Port_
-* _Multi-Docking Port Module_
-* _Multi-Panel-Multi-Axis Power Module_
-* _Modular Torus Tanks_ - Uses modular fuel-tank module, with torus-shaped fuel tanks.  Adds fuel-switch for Ore/etc.
-* Might actually be part of SC-FUEL part series
+#### ST-DOS - Dockable Orbital Segment - Loosely based on Russian DOS/FGB modules and ISS-ROS.
+* DOS-COM
+* DOS-HAB
+* DOS-LAB
+* DOS-FEM
+* DOS-TKS - service module for SC-D spacecraft.  Also usable as a station part.
+* DOS-PWR
+
+#### ST-COS - Combinable Orbital Segment - Loosely based on ISS-USOS
+* _COS-HAB-XS_ - 
+* COS-HAB-S - 
+* COS-HAB-M - 
+* COS-HAB-L - 
+* COS-LAB-S - 
+* COS-LAB-M - 
+* COS-LAB-L - 
+
+#### ST-MST - Modular Solar Truss - Includes top/bottom/docking port switching
+* MST-ISS - Multi-axis solar truss, ISS solar-array styled.
+
+#### ST-HUB - Multi docking Hubs
+* HUB-DOS - DOS styled docking hub.  Contains 5 docking ports and one blank node.
+* HUB-COS - COS styled docking hub.  Contains 6 docking ports, no un-used ports.
+
+#### ST-GEN
+* Welding Docking Port
+
+#### ST-GEN-DSP - Deployable Solar Panels
+* Large selection of deployable solar panels.  18 'rigid' variants and 1 'blanket' variant currently available.
 
 ----
 
@@ -134,10 +162,13 @@ All engines available in various clusters, depending upon engine geometry.
 ----
 
 ### Satellite Core:
+* Single part probe body/bus system with integrated solar, rcs, fuel, generator, scanner/antenna; everything but the science payload
 
 ----
 
 ### Rover Core:
+* Single part rover bodies
+* Modular rover systems
   
 ---
   
