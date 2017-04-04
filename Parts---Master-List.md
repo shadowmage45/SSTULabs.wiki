@@ -37,12 +37,12 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-TANK-MFT-D - Soyuz style booster
 * _SC-TANK-MFT-F_ - Semi-Octagonal shipping-container styled container/tanks
 * SC-TANK-MFT-L - Octogonal Lander Core tanks; reworked into a single MFT'ized part.
-* _SC-TANK-MFT-R_ - Radial attached tank selection.  Currently available using stock part models.  Supports rescaling and fuel switching.
-* _SC-TANK-MFT-S_ - Spherical tanks
+* SC-TANK-MFT-R - Radial attached tank selection.  Currently available using stock part models.  Supports rescaling and fuel switching.
+* SC-TANK-MFT-S - Spherical tanks -- framed variants are available, non-framed variants are WIP.
 * SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
 * SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
 * _SC-TANK-MSM_ - Service Module Fuel Tank - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.  Includes selectable top and bottom adapters.  Possible just re-use the ModularStationCore setup with solar panel and docking port switching.  Part should be usable stand-alone as a propulsion (fuel?) module, and as a complete cargo-delivery part (minus engines)
-* SC-TANK-MCB-A - Modular Cargo Bay - Saddle Truss
+* SC-TANK-MCB-A - Modular Cargo Bay - Saddle Truss.  Full truss and saddle variants available.
 * _SC-TANK-MCB-B_ - Modular Cargo Bay - Round, flap
 * _SC-TANK-MCB-C_ - Modular Cargo Bay - Round, rotate
 * _SC-TANK-MCB-D_ - Modular Cargo Bay - Round, drop bay
@@ -64,8 +64,11 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RD-107A
 * SC-ENG-RD-107X
 * SC-ENG-RD-108A
-* SC-ENG-H-1
 * SC-ENG-RD-0110
+* SC-ENG-RD-180
+* SC-ENG-RD-171
+* _SC-ENG-RD-191_
+* SC-ENG-H-1
 * SC-ENG-LR81-8048
 * SC-ENG-LR81-8096
 * SC-ENG-Merlin-1A
@@ -107,6 +110,17 @@ All engines available in various clusters, depending upon engine geometry.
 * _SC-D-SM_
 * _SC-D-BPC_
 
+#### Series E (Space Shuttle)
+* SC-E-FS - Fuselage.  Integrated engines, cargo bay, RCS, wheels.
+* SC-E-FSX - Fuselage, no enginges.  Integrated cargo bay, RCS, wheels.
+* SC-E-WT - Tail, integrated drag parachute
+* SC-E-WL - Left Wing.  Integrated landing gear.
+* SC-E-WR - Right Wing.  Integrated landing gear.
+* SC-E-EL - Left Elevon.
+* SC-E-ER - Right Elevon.
+* SC-E-DA - Docking Adapter and Airlock.  Includes crew capacity of 1.
+* SC-E-DAX - Extending Docking Adapter and Airlock.  Includes crew capacity of 1.  Extends out of cargo bay to allow for docking with non-extruded docking ports.
+
 #### Series OA - Orbital Freighter Type A (CONCEPT)
 * Rework of the original SC-C part series.  Might be a more 'standard' layout -- see NASA Phoenix Mars lander concept
 
@@ -134,7 +148,7 @@ All engines available in various clusters, depending upon engine geometry.
 * DOS-PWR
 
 #### ST-COS - Combinable Orbital Segment - Loosely based on ISS-USOS
-* _COS-HAB-XS_ - 
+* COS-HAB-XS - 
 * COS-HAB-S - 
 * COS-HAB-M - 
 * COS-HAB-L - 
@@ -199,11 +213,10 @@ Models are available for various tanks and engines as adapters, mounts, etc; but
 * NOSECONE3
 * NOSECONE4
 * NOSECONE5
-* NOSECONE6
 * SRBNOSECONE1
-* SRBNOSECONE1
-* SRBNOSECONE1
-* SRBNOSECONE1
-* SRBNOSECONE1
-* SRBNOSECONE1
+* SRBNOSECONE2
+* SRBNOSECONE3
+* SRBNOSECONE4
+* SRBNOSECONE5
+* SRBNOSECONE6
 * ... lots more ...
