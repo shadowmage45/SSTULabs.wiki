@@ -2,7 +2,7 @@
   
 ![](http://i.imgur.com/55XvzLR.png)
    
-This is the development branch for SSTU parts and plugin code.  The public release branch will be opened when enough of the mod is in a polished and stable state to do so (likely after 1.1).  
+This is the development branch for SSTU parts and plugin code.  The public release branch will be opened when enough of the mod is in a polished and stable state to do so (unknown ETA).
 
 The development thread may be found at:  
 http://forum.kerbalspaceprogram.com/index.php?/topic/117090-sstulabs-low-part-count-solutions-orbiter-landers-lifters-dev-thread-01-09-16/  
