@@ -121,6 +121,12 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-E-DA - Docking Adapter and Airlock.  Includes crew capacity of 1.
 * SC-E-DAX - Extending Docking Adapter and Airlock.  Includes crew capacity of 1.  Extends out of cargo bay to allow for docking with non-extruded docking ports.
 
+#### Series F - Space-X Dragon (cargo) and Dragon (crew) capsules and SMs
+* SC-F-CM - Dragon Crew capsule.  Includes heat shield, rcs, sas, parachutes.  Includes retro rockets and fuel for propulsive landing and/or launch-abort.
+* SC-F-CMX - Dragon Cargo capsule.  Includes rcs, and sas.
+* SC-F-SM - Standard (short) Dragon Service Module
+* SC-F-SMX - Extended (long) Dragon Service Module
+
 #### Series OA - Orbital Freighter Type A (CONCEPT)
 * Rework of the original SC-C part series.  Might be a more 'standard' layout -- see NASA Phoenix Mars lander concept
 
