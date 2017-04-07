@@ -5,13 +5,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ## F-1
 * Use: Large Lifter Engine
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 11.405
+* SISP: 265
+* VISP: 310
 * SLTWR:
 * VTWR:
 * Tech:
-* Cost:
+* Cost: 30,000
 * Unlock Cost:
 ![](http://i.imgur.com/eOaXzfh.png)
 
