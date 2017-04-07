@@ -10,7 +10,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * VISP: 310
 * SLTWR:
 * VTWR:
-* Tech:
+* Tech: heavierRocketry
 * Cost: 30,000
 * Unlock Cost:
 ![](http://i.imgur.com/eOaXzfh.png)
