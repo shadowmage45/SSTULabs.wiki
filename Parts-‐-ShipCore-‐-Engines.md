@@ -12,7 +12,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * VTWR:
 * Tech: heavierRocketry
 * Cost: 30,000
-* Unlock Cost:
+* Unlock Cost: 120,000
 ![](http://i.imgur.com/eOaXzfh.png)
 
 ## F-1B
@@ -63,8 +63,8 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * SLTWR:
 * VTWR:
 * Tech: fuelSystems
-* Cost: 5500
-* Unlock Cost: 22000
+* Cost: 5,500
+* Unlock Cost: 22,000
 ![](http://i.imgur.com/tYV4B8i.png)
 
 ## J-2X
@@ -76,47 +76,47 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * SLTWR:
 * VTWR:
 * Tech: veryHeavyRocketry
-* Cost: 9500
+* Cost: 9,500
 * Unlock Cost: 38,000
 ![](http://i.imgur.com/aY0FVxS.png)
 
 ## AJ10-137
 * Use:  Service module thruster.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 0.4096
+* SISP: 260
+* VISP: 314
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: propulsionSystems
+* Cost: 400
+* Unlock Cost: 1,600
 ![](http://i.imgur.com/qXTPBrn.png)
 
 ## AJ10-190
 * Use:  Service module thruster.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 0.2
+* SISP: 260
+* VISP: 330
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: precisionPropulsion
+* Cost: 250
+* Unlock Cost: 1,000
 ![](http://i.imgur.com/EmhezHK.png)
 
 ## RL10A-3
 * Use:  Upper stage high-efficiency engine.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 0.215
+* SISP: 170
+* VISP: 450
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: advRocketry
+* Cost: 400
+* Unlock Cost: 1,600
 ![](http://i.imgur.com/9gpNnHD.png)
 
 ## RL10A-4
