@@ -18,66 +18,66 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ## F-1B
 * Use: Large Lifter Engine
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 13.1
+* SISP: 272
+* VISP: 305
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: veryHeavyRocketry
+* Cost: 40,000
+* Unlock Cost: 160,000
 ![](http://i.imgur.com/5MSndcf.png)
 
 ## RS-25
 * Use: High-efficiency re-usable LH2 engine.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 5.75
+* SISP: 365
+* VISP: 452
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: heavierRocketry
+* Cost: 15,000
+* Unlock Cost: 60,000
 ![](http://i.imgur.com/sWlzO4B.png)
 
 ## RS-68
 * Use:  Low-cost disposable LH2 engine.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 10.81
+* SISP: 365
+* VISP: 410
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: veryHeavyRocketry
+* Cost: 20,000
+* Unlock Cost: 80,000
 ![](http://i.imgur.com/P4OHI0k.png)
 
 ## J-2
 * Use:  Restartable second-stage engine.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 2.93
+* SISP: 200
+* VISP: 421
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: fuelSystems
+* Cost: 5500
+* Unlock Cost: 22000
 ![](http://i.imgur.com/tYV4B8i.png)
 
 ## J-2X
 * Use:  Restartable second-stage engine.
 * Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Mass: 4.05
+* SISP: 342
+* VISP: 448
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: veryHeavyRocketry
+* Cost: 9500
+* Unlock Cost: 38,000
 ![](http://i.imgur.com/aY0FVxS.png)
 
 ## AJ10-137
