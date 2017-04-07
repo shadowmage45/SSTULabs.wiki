@@ -4,7 +4,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## F-1
 * Use: Large Lifter Engine
-* Thrust: 
+* Thrust: 3,174
 * Mass: 11.405
 * SISP: 265
 * VISP: 310
@@ -17,7 +17,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## F-1B
 * Use: Large Lifter Engine
-* Thrust: 
+* Thrust: 4,190
 * Mass: 13.1
 * SISP: 272
 * VISP: 305
@@ -30,7 +30,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RS-25
 * Use: High-efficiency re-usable LH2 engine.
-* Thrust: 
+* Thrust: 932
 * Mass: 5.75
 * SISP: 365
 * VISP: 452
@@ -43,7 +43,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RS-68
 * Use:  Low-cost disposable LH2 engine.
-* Thrust: 
+* Thrust: 1,356
 * Mass: 10.81
 * SISP: 365
 * VISP: 410
@@ -56,7 +56,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## J-2
 * Use:  Restartable second-stage engine.
-* Thrust: 
+* Thrust: 423
 * Mass: 2.93
 * SISP: 200
 * VISP: 421
@@ -69,7 +69,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## J-2X
 * Use:  Restartable second-stage engine.
-* Thrust: 
+* Thrust: 535
 * Mass: 4.05
 * SISP: 342
 * VISP: 448
@@ -82,7 +82,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## AJ10-137
 * Use:  Service module thruster.
-* Thrust: 
+* Thrust: 37
 * Mass: 0.4096
 * SISP: 260
 * VISP: 314
@@ -95,7 +95,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## AJ10-190
 * Use:  Service module thruster.
-* Thrust: 
+* Thrust: 11
 * Mass: 0.2
 * SISP: 260
 * VISP: 330
@@ -108,7 +108,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RL10A-3
 * Use:  Upper stage high-efficiency engine.
-* Thrust: 
+* Thrust: 27
 * Mass: 0.215
 * SISP: 170
 * VISP: 450
@@ -121,28 +121,28 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RL10A-4
 * Use:  Upper stage high-efficiency engine.
-* Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Thrust: 37
+* Mass: 0.275
+* SISP: 150
+* VISP: 457
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: propulsionSystems
+* Cost: 525
+* Unlock Cost: 1,600
 ![](http://i.imgur.com/34HDBmv.png)
 
 ## RL10B-2
 * Use:  Upper stage high-efficiency engine.
-* Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Thrust: 45
+* Mass: 0.45
+* SISP: 90
+* VISP: 465
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: advFuelSystems
+* Cost: 650
+* Unlock Cost: 2,000
 ![](http://i.imgur.com/qvLQbG0.png)
 
 ## RD-107A
