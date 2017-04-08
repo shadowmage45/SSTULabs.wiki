@@ -4,12 +4,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## F-1
 * Use: Large Lifter Engine
-* Thrust: 3,174
+* SeaLvl Thrust: 2,773
+* Vacuum Thrust: 3,174
 * Mass: 11.405
 * SISP: 265
 * VISP: 310
 * SLTWR:
-* VTWR:
+* VTWR: 27.83
 * Tech: heavierRocketry
 * Cost: 30,000
 * Unlock Cost: 120,000
@@ -17,12 +18,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## F-1B
 * Use: Large Lifter Engine
-* Thrust: 4,190
+* SeaLvl Thrust: 3,279
+* Vacuum Thrust: 4,190
 * Mass: 13.1
 * SISP: 272
 * VISP: 305
 * SLTWR:
-* VTWR:
+* VTWR: 31.97
 * Tech: veryHeavyRocketry
 * Cost: 40,000
 * Unlock Cost: 160,000
@@ -30,12 +32,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## H-1
 * Use: Lifter Engine
-* Thrust: 388
+* SeaLvl Thrust: 342
+* Vacuum Thrust: 388
 * Mass: 1.638
 * SISP: 255
 * VISP: 290
 * SLTWR:
-* VTWR:
+* VTWR: 23.68
 * Tech: heavyRocketry
 * Cost: 2,000
 * Unlock Cost: 8,000
@@ -43,12 +46,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1A
 * Use: Low thrust lifter engine designed for clustering
-* Thrust: 152
+* SeaLvl Thrust: 133
+* Vacuum Thrust: 152
 * Mass: 0.87
 * SISP: 254
 * VISP: 289
 * SLTWR:
-* VTWR:
+* VTWR: 17.5
 * Tech: basicRocketry
 * Cost: 800
 * Unlock Cost: 3,600
@@ -56,12 +60,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1B
 * Use: Low thrust lifter engine designed for clustering
-* Thrust: 161
+* SeaLvl Thrust: 143
+* Vacuum Thrust: 161
 * Mass: 1.08
 * SISP: 265
 * VISP: 302
 * SLTWR:
-* VTWR:
+* VTWR: 15
 * Tech: advRocketry
 * Cost: 900
 * Unlock Cost: 4,000
@@ -69,12 +74,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1BV
 * Use: Vacuum Optimized Engine
-* Thrust: 197
+* SeaLvl Thrust: 0
+* Vacuum Thrust: 197
 * Mass: 1.57
 * SISP: 15
 * VISP: 322
 * SLTWR:
-* VTWR:
+* VTWR: 12.5
 * Tech: heavyRocketry
 * Cost: 1,000
 * Unlock Cost: 5,000
@@ -82,12 +88,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1C
 * Use: Low thrust lifter engine designed for clustering
-* Thrust: 197
+* SeaLvl Thrust: 173
+* Vacuum Thrust: 197
 * Mass: 0.87
 * SISP: 267
 * VISP: 305
 * SLTWR:
-* VTWR:
+* VTWR: 22.59
 * Tech: heavierRocketry
 * Cost: 1,100
 * Unlock Cost: 6,000
@@ -95,12 +102,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1CV
 * Use: Vacuum Optimized Engine
-* Thrust: 213
+* SeaLvl Thrust: 0
+* Vacuum Thrust: 213
 * Mass: 1.06
 * SISP: 10
 * VISP: 336
 * SLTWR:
-* VTWR:
+* VTWR: 20
 * Tech: heavierRocketry
 * Cost: 1,200
 * Unlock Cost: 7,000
@@ -108,12 +116,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1D
 * Use: Low thrust lifter engine designed for clustering
-* Thrust: 304
+* SeaLvl Thrust: 268
+* Vacuum Thrust: 304
 * Mass: 1.1
 * SISP: 282
 * VISP: 320
 * SLTWR:
-* VTWR:
+* VTWR: 27.63
 * Tech: veryHeavyRocketry
 * Cost: 1,600
 * Unlock Cost: 9,000
@@ -121,12 +130,13 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1DV
 * Use: Vacuum Optimized Engine
-* Thrust: 345
+* SeaLvl Thrust: 0
+* Vacuum Thrust: 330
 * Mass: 1.43
 * SISP: 5
 * VISP: 347
 * SLTWR:
-* VTWR:
+* VTWR: 23
 * Tech: veryHeavyRocketry
 * Cost: 2,000
 * Unlock Cost: 11,000
