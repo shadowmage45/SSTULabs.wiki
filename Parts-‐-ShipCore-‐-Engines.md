@@ -68,7 +68,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ![](http://i.imgur.com/P4OHI0k.png)
 
 ## J-2
-* Use:  Restartable second-stage engine.
+* Use: Restartable second-stage engine.
 * Thrust: 423
 * Mass: 2.93
 * SISP: 200
