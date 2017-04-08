@@ -184,6 +184,19 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 8,000
 ![](http://i.imgur.com/JY9PxYN.png)
 
+## RD-171
+* Use:  First Stage Lifter
+* Thrust: 
+* Mass: 
+* SISP:
+* VISP:
+* SLTWR:
+* VTWR:
+* Tech:
+* Cost: 
+* Unlock Cost: 
+![](http://i.imgur.com/clL0hYC.png)
+
 ## RD-180
 * Use:  First Stage Lifter
 * Thrust: 1,700
@@ -196,6 +209,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Cost: 60,000
 * Unlock Cost: 15,000
 ![](http://i.imgur.com/dnBF3lv.png)
+
 
 ## MSRB - Modular Solid Rocket Booster  
 Modular part that includes capability to choose diameter, number of segments, nozzle geometry, and nosecone geometry.
