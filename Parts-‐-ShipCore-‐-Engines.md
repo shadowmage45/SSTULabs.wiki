@@ -42,7 +42,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ![](http://i.imgur.com/7AMSXyh.png)
 
 ## Merlin-1A
-* Use: Lifter Engine
+* Use: Low thrust lifter engine designed for clustering
 * Thrust: 152
 * Mass: 0.87
 * SISP: 254
@@ -55,7 +55,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ![](http://i.imgur.com/8ML5XPP.png)
 
 ## Merlin-1B
-* Use: Lifter Engine
+* Use: Low thrust lifter engine designed for clustering
 * Thrust: 161
 * Mass: 1.08
 * SISP: 265
@@ -76,9 +76,61 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * SLTWR:
 * VTWR:
 * Tech: heavyRocketry
-* Cost: 1000
+* Cost: 1,000
 * Unlock Cost: 5,000
 ![](http://i.imgur.com/rC2Fedh.png)
+
+## Merlin-1C
+* Use: Low thrust lifter engine designed for clustering
+* Thrust: 197
+* Mass: 0.87
+* SISP: 267
+* VISP: 305
+* SLTWR:
+* VTWR:
+* Tech: heavierRocketry
+* Cost: 1,100
+* Unlock Cost: 6,000
+![](http://i.imgur.com/ZYGkjo5.png)
+
+## Merlin-1CV
+* Use: Vacuum Optimized Engine
+* Thrust: 213
+* Mass: 1.06
+* SISP: 10
+* VISP: 336
+* SLTWR:
+* VTWR:
+* Tech: heavierRocketry
+* Cost: 1,200
+* Unlock Cost: 7,000
+![](http://i.imgur.com/BF4Ek40.png)
+
+## Merlin-1D
+* Use: Low thrust lifter engine designed for clustering
+* Thrust: 304
+* Mass: 1.1
+* SISP: 282
+* VISP: 320
+* SLTWR:
+* VTWR:
+* Tech: veryHeavyRocketry
+* Cost: 1,600
+* Unlock Cost: 9,000
+![](http://i.imgur.com/XbN7hXf.png)
+
+## Merlin-1DV
+* Use: Vacuum Optimized Engine
+* Thrust: 345
+* Mass: 1.43
+* SISP: 5
+* VISP: 347
+* SLTWR:
+* VTWR:
+* Tech: veryHeavyRocketry
+* Cost: 2,000
+* Unlock Cost: 11,000
+![](http://i.imgur.com/kwkNTUg.png)
 
 ## RS-25
 * Use: High-efficiency re-usable LH2 engine.
