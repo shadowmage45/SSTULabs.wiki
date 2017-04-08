@@ -41,6 +41,45 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 8,000
 ![](http://i.imgur.com/7AMSXyh.png)
 
+## Merlin-1A
+* Use: Lifter Engine
+* Thrust: 152
+* Mass: 0.87
+* SISP: 254
+* VISP: 289
+* SLTWR:
+* VTWR:
+* Tech: basicRocketry
+* Cost: 800
+* Unlock Cost: 3,600
+![](http://i.imgur.com/8ML5XPP.png)
+
+## Merlin-1B
+* Use: Lifter Engine
+* Thrust: 161
+* Mass: 1.08
+* SISP: 265
+* VISP: 302
+* SLTWR:
+* VTWR:
+* Tech: advRocketry
+* Cost: 900
+* Unlock Cost: 4,000
+![](http://i.imgur.com/rBj3pdC.png)
+
+## Merlin-1BV
+* Use: Vacuum Optimized Engine
+* Thrust: 197
+* Mass: 1.57
+* SISP: 15
+* VISP: 322
+* SLTWR:
+* VTWR:
+* Tech: heavyRocketry
+* Cost: 1000
+* Unlock Cost: 5,000
+![](http://i.imgur.com/rC2Fedh.png)
+
 ## RS-25
 * Use: High-efficiency re-usable LH2 engine.
 * Thrust: 932
