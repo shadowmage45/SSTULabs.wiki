@@ -5,7 +5,7 @@ A series of parts loosely inspired by the NASA Constellation program. Includes 2
 
 ### SSTU - LC2 Pod, LC3 Pod, and LC5 Pod
 A 2, 3, and 6 Kerbal landing pods with all the bells and whistles.
-* Crew Capacity: 2
+* Crew Capacity: 2, 3, and 6
 * Integrated Docking Port
 * Integrated RCS
 * Integrated Transmitter (short range)
