@@ -147,41 +147,41 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RD-107A
 * Use:  First Stage Lifter
-* Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Thrust: 393
+* Mass: 1.95
+* SISP: 247
+* VISP: 300
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: heavyRocketry
+* Cost: 2,000
+* Unlock Cost: 8,000
 ![](http://i.imgur.com/tfIuTkv.png)
 
 ## RD-107X
 * Use:  First Stage Lifter
-* Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Thrust: 373
+* Mass: 1.95
+* SISP: 247
+* VISP: 300
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: heavyRocketry
+* Cost: 2,000
+* Unlock Cost: 8,000
 ![](http://i.imgur.com/VfuLgPP.png)
 
 ## RD-108A
 * Use:  First Stage Lifter
-* Thrust: 
-* Mass: 
-* SISP:
-* VISP: 
+* Thrust: 373
+* Mass: 1.95
+* SISP: 247
+* VISP: 300
 * SLTWR:
 * VTWR:
-* Tech:
-* Cost:
-* Unlock Cost:
+* Tech: heavyRocketry
+* Cost: 2,000
+* Unlock Cost: 8,000
 ![](http://i.imgur.com/JY9PxYN.png)
 
 ## MSRB - Modular Solid Rocket Booster  
