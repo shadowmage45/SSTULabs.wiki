@@ -28,6 +28,19 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 160,000
 ![](http://i.imgur.com/5MSndcf.png)
 
+## H-1
+* Use: Lifter Engine
+* Thrust: 388
+* Mass: 1.638
+* SISP: 255
+* VISP: 290
+* SLTWR:
+* VTWR:
+* Tech: heavyRocketry
+* Cost: 2,000
+* Unlock Cost: 8,000
+![](http://i.imgur.com/7AMSXyh.png)
+
 ## RS-25
 * Use: High-efficiency re-usable LH2 engine.
 * Thrust: 932
