@@ -376,6 +376,33 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 850
 ![](http://i.imgur.com/veDpl6u.png)
 
+## Lunar Module Descent and Assent Engines
+## LMDE
+* Use: 
+* Propellant: Hypergolic
+* Thrust: 18.5
+* Mass: 0.293
+* SISP: 255
+* VISP: 311
+* SLTWR:
+* VTWR:
+* Tech: propulsionSystems
+* Cost: 300
+* Unlock Cost: 1,200
+## LMAE
+* Use: 
+* Propellant: Hypergolic
+* Thrust: 6.5
+* Mass: 0.135
+* SISP: 255
+* VISP: 311
+* SLTWR:
+* VTWR:
+* Tech: propulsionSystems
+* Cost: 150
+* Unlock Cost: 600
+![](http://i.imgur.com/MCHAd9g.png)
+
 
 ## MSRB - Modular Solid Rocket Booster  
 Modular part that includes capability to choose diameter, number of segments, nozzle geometry, and nosecone geometry.
