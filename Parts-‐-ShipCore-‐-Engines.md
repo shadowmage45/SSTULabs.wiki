@@ -348,6 +348,21 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 1,000
 ![](http://i.imgur.com/EmhezHK.png)
 
+## LR81-8048
+* Use:  Service module thruster.
+* Propellant: Hypergolic
+* Thrust: 27
+* Mass: 0.16
+* SISP: 260
+* VISP: 276
+* SLTWR:
+* VTWR:
+* Tech: generalRocketry
+* Cost: 150
+* Unlock Cost: 750
+![](http://i.imgur.com/Do2SUh2.png)
+
+
 
 ## MSRB - Modular Solid Rocket Booster  
 Modular part that includes capability to choose diameter, number of segments, nozzle geometry, and nosecone geometry.
