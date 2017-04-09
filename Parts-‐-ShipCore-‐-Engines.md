@@ -4,6 +4,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## F-1
 * Use: Large Lifter Engine
+* Propellant: LFO
 * SeaLvl Thrust: 2,773
 * Vacuum Thrust: 3,174
 * Mass: 11.405
@@ -18,6 +19,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## F-1B
 * Use: Large Lifter Engine
+* Propellant: LFO
 * SeaLvl Thrust: 3,279
 * Vacuum Thrust: 4,190
 * Mass: 13.1
@@ -32,6 +34,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## H-1
 * Use: Lifter Engine
+* Propellant: LFO
 * SeaLvl Thrust: 342
 * Vacuum Thrust: 388
 * Mass: 1.638
@@ -46,6 +49,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1A
 * Use: Low thrust lifter engine designed for clustering
+* Propellant: LFO
 * SeaLvl Thrust: 133
 * Vacuum Thrust: 152
 * Mass: 0.87
@@ -60,6 +64,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1B
 * Use: Low thrust lifter engine designed for clustering
+* Propellant: LFO
 * SeaLvl Thrust: 143
 * Vacuum Thrust: 161
 * Mass: 1.08
@@ -74,6 +79,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1BV
 * Use: Vacuum Optimized Engine
+* Propellant: LFO
 * SeaLvl Thrust: 0
 * Vacuum Thrust: 197
 * Mass: 1.57
@@ -88,6 +94,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1C
 * Use: Low thrust lifter engine designed for clustering
+* Propellant: LFO
 * SeaLvl Thrust: 173
 * Vacuum Thrust: 197
 * Mass: 0.87
@@ -102,6 +109,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1CV
 * Use: Vacuum Optimized Engine
+* Propellant: LFO
 * SeaLvl Thrust: 0
 * Vacuum Thrust: 213
 * Mass: 1.06
@@ -116,6 +124,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1D
 * Use: Low thrust lifter engine designed for clustering
+* Propellant: LFO
 * SeaLvl Thrust: 268
 * Vacuum Thrust: 304
 * Mass: 1.1
@@ -130,6 +139,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## Merlin-1DV
 * Use: Vacuum Optimized Engine
+* Propellant: LFO
 * SeaLvl Thrust: 0
 * Vacuum Thrust: 330
 * Mass: 1.43
@@ -143,7 +153,8 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ![](http://i.imgur.com/kwkNTUg.png)
 
 ## RS-25
-* Use: High-efficiency re-usable LH2 engine.
+* Use: High-efficiency re-usable hydrolox engine.
+* Propellant: Hydrolox
 * Thrust: 932
 * Mass: 5.75
 * SISP: 365
@@ -156,7 +167,8 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 ![](http://i.imgur.com/sWlzO4B.png)
 
 ## RS-68
-* Use:  Low-cost disposable LH2 engine.
+* Use:  Low-cost disposable hydrolox engine.
+* Propellant: Hydrolox
 * Thrust: 1,356
 * Mass: 10.81
 * SISP: 365
@@ -170,6 +182,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## J-2
 * Use: Restartable second-stage engine.
+* Propellant: Hydrolox
 * Thrust: 423
 * Mass: 2.93
 * SISP: 200
@@ -183,6 +196,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## J-2X
 * Use:  Restartable second-stage engine.
+* Propellant: Hydrolox
 * Thrust: 535
 * Mass: 4.05
 * SISP: 342
@@ -194,34 +208,9 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 38,000
 ![](http://i.imgur.com/aY0FVxS.png)
 
-## AJ10-137
-* Use:  Service module thruster.
-* Thrust: 37
-* Mass: 0.4096
-* SISP: 260
-* VISP: 314
-* SLTWR:
-* VTWR:
-* Tech: propulsionSystems
-* Cost: 400
-* Unlock Cost: 1,600
-![](http://i.imgur.com/qXTPBrn.png)
-
-## AJ10-190
-* Use:  Service module thruster.
-* Thrust: 11
-* Mass: 0.2
-* SISP: 260
-* VISP: 330
-* SLTWR:
-* VTWR:
-* Tech: precisionPropulsion
-* Cost: 250
-* Unlock Cost: 1,000
-![](http://i.imgur.com/EmhezHK.png)
-
 ## RL10A-3
 * Use:  Upper stage high-efficiency engine.
+* Propellant: Hydrolox
 * Thrust: 27
 * Mass: 0.215
 * SISP: 170
@@ -235,6 +224,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RL10A-4
 * Use:  Upper stage high-efficiency engine.
+* Propellant: Hydrolox
 * Thrust: 37
 * Mass: 0.275
 * SISP: 150
@@ -248,6 +238,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RL10B-2
 * Use:  Upper stage high-efficiency engine.
+* Propellant: Hydrolox
 * Thrust: 45
 * Mass: 0.45
 * SISP: 90
@@ -261,6 +252,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RD-107A
 * Use:  First Stage Lifter
+* Propellant: LFO
 * Thrust: 393
 * Mass: 1.95
 * SISP: 247
@@ -274,6 +266,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RD-107X
 * Use:  First Stage Lifter
+* Propellant: LFO
 * Thrust: 373
 * Mass: 1.95
 * SISP: 247
@@ -287,6 +280,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RD-108A
 * Use:  First Stage Lifter
+* Propellant: LFO
 * Thrust: 373
 * Mass: 1.95
 * SISP: 247
@@ -300,6 +294,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RD-171
 * Use:  First Stage Lifter
+* Propellant: LFO
 * Thrust: 
 * Mass: 
 * SISP:
@@ -313,6 +308,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 
 ## RD-180
 * Use:  First Stage Lifter
+* Propellant: LFO
 * Thrust: 1,700
 * Mass: 8.98
 * SISP: 311
@@ -323,6 +319,34 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Cost: 60,000
 * Unlock Cost: 15,000
 ![](http://i.imgur.com/dnBF3lv.png)
+
+## AJ10-137
+* Use:  Service module thruster.
+* Propellant: Hypergolic
+* Thrust: 37
+* Mass: 0.4096
+* SISP: 260
+* VISP: 314
+* SLTWR:
+* VTWR:
+* Tech: propulsionSystems
+* Cost: 400
+* Unlock Cost: 1,600
+![](http://i.imgur.com/qXTPBrn.png)
+
+## AJ10-190
+* Use:  Service module thruster.
+* Propellant: Hypergolic
+* Thrust: 11
+* Mass: 0.2
+* SISP: 260
+* VISP: 330
+* SLTWR:
+* VTWR:
+* Tech: precisionPropulsion
+* Cost: 250
+* Unlock Cost: 1,000
+![](http://i.imgur.com/EmhezHK.png)
 
 
 ## MSRB - Modular Solid Rocket Booster  
