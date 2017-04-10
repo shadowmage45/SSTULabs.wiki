@@ -236,6 +236,21 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 1,600
 ![](http://i.imgur.com/34HDBmv.png)
 
+## RL10A-5
+* Use:  Upper stage high-efficiency engine.
+* Propellant: Hydrolox
+* Thrust: 26.5
+* Mass: 0.215
+* SISP: 316
+* VISP: 373
+* SLTWR:
+* VTWR:
+* Tech: propulsionSystems
+* Cost: 400
+* Unlock Cost: 1,600
+![](http://i.imgur.com/YYgkA1V.png)
+
+
 ## RL10B-2
 * Use:  Upper stage high-efficiency engine.
 * Propellant: Hydrolox
