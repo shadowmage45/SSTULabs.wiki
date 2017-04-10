@@ -15,7 +15,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavierRocketry
 * Cost: 30,000
 * Unlock Cost: 120,000
-![](http://i.imgur.com/eOaXzfh.png)
+![SSTU F-1 Engine](http://i.imgur.com/eOaXzfh.png)
 
 ## F-1B
 * Use: Large Lifter Engine
@@ -30,7 +30,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: veryHeavyRocketry
 * Cost: 40,000
 * Unlock Cost: 160,000
-![](http://i.imgur.com/5MSndcf.png)
+![SSTU F-1B Engine](http://i.imgur.com/5MSndcf.png)
 
 ## H-1
 * Use: Lifter Engine
@@ -45,7 +45,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavyRocketry
 * Cost: 2,000
 * Unlock Cost: 8,000
-![](http://i.imgur.com/7AMSXyh.png)
+![SSTU H-1 Engine](http://i.imgur.com/7AMSXyh.png)
 
 ## Merlin-1A
 * Use: Low thrust lifter engine designed for clustering
@@ -60,7 +60,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: basicRocketry
 * Cost: 800
 * Unlock Cost: 3,600
-![](http://i.imgur.com/8ML5XPP.png)
+![SSTU Merlin-1A Engine](http://i.imgur.com/8ML5XPP.png)
 
 ## Merlin-1B
 * Use: Low thrust lifter engine designed for clustering
@@ -75,7 +75,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: advRocketry
 * Cost: 900
 * Unlock Cost: 4,000
-![](http://i.imgur.com/rBj3pdC.png)
+![SSTU Merlin-1B Engine](http://i.imgur.com/rBj3pdC.png)
 
 ## Merlin-1BV
 * Use: Vacuum Optimized Engine
