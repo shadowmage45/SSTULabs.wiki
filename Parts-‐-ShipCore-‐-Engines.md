@@ -150,7 +150,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: veryHeavyRocketry
 * Cost: 2,000
 * Unlock Cost: 11,000
-![](http://i.imgur.com/kwkNTUg.png)
+![SSTU Merlin-1DV Engine](http://i.imgur.com/kwkNTUg.png)
 
 ## RS-25
 * Use: High-efficiency re-usable hydrolox engine.
@@ -164,7 +164,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavierRocketry
 * Cost: 15,000
 * Unlock Cost: 60,000
-![](http://i.imgur.com/sWlzO4B.png)
+![SSTU RS-25 Engine](http://i.imgur.com/sWlzO4B.png)
 
 ## RS-68
 * Use:  Low-cost disposable hydrolox engine.
@@ -178,7 +178,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: veryHeavyRocketry
 * Cost: 20,000
 * Unlock Cost: 80,000
-![](http://i.imgur.com/P4OHI0k.png)
+![SSTU RS-68 Engine](http://i.imgur.com/P4OHI0k.png)
 
 ## J-2
 * Use: Restartable second-stage engine.
@@ -192,7 +192,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: fuelSystems
 * Cost: 5,500
 * Unlock Cost: 22,000
-![](http://i.imgur.com/tYV4B8i.png)
+![SSTU J-2 Engine](http://i.imgur.com/tYV4B8i.png)
 
 ## J-2X
 * Use:  Restartable second-stage engine.
@@ -206,7 +206,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: veryHeavyRocketry
 * Cost: 9,500
 * Unlock Cost: 38,000
-![](http://i.imgur.com/aY0FVxS.png)
+![SSTU J-2X Engine](http://i.imgur.com/aY0FVxS.png)
 
 ## RL10A-3
 * Use:  Upper stage high-efficiency engine.
@@ -220,7 +220,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: advRocketry
 * Cost: 400
 * Unlock Cost: 1,600
-![](http://i.imgur.com/9gpNnHD.png)
+![SSTU RL10A-3 Engine](http://i.imgur.com/9gpNnHD.png)
 
 ## RL10A-4
 * Use:  Upper stage high-efficiency engine.
@@ -234,7 +234,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: propulsionSystems
 * Cost: 525
 * Unlock Cost: 1,600
-![](http://i.imgur.com/34HDBmv.png)
+![SSTU RL10A-4 Engine](http://i.imgur.com/34HDBmv.png)
 
 ## RL10A-5
 * Use:  Upper stage high-efficiency engine.
@@ -248,7 +248,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: propulsionSystems
 * Cost: 400
 * Unlock Cost: 1,600
-![](http://i.imgur.com/YYgkA1V.png)
+![SSTU RL10A-5 Engine](http://i.imgur.com/YYgkA1V.png)
 
 
 ## RL10B-2
@@ -263,7 +263,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: advFuelSystems
 * Cost: 650
 * Unlock Cost: 2,000
-![](http://i.imgur.com/qvLQbG0.png)
+![SSTU RL10B-2 Engine](http://i.imgur.com/qvLQbG0.png)
 
 ## RD-107A
 * Use:  First Stage Lifter
@@ -277,7 +277,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavyRocketry
 * Cost: 2,000
 * Unlock Cost: 8,000
-![](http://i.imgur.com/tfIuTkv.png)
+![SSTU RD-107A Engine](http://i.imgur.com/tfIuTkv.png)
 
 ## RD-107X
 * Use:  First Stage Lifter
