@@ -90,7 +90,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavyRocketry
 * Cost: 1,000
 * Unlock Cost: 5,000
-![](http://i.imgur.com/rC2Fedh.png)
+![SSTU Merlin-1BV](http://i.imgur.com/rC2Fedh.png)
 
 ## Merlin-1C
 * Use: Low thrust lifter engine designed for clustering
@@ -105,7 +105,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavierRocketry
 * Cost: 1,100
 * Unlock Cost: 6,000
-![](http://i.imgur.com/ZYGkjo5.png)
+![SSTU Merlin-1C](http://i.imgur.com/ZYGkjo5.png)
 
 ## Merlin-1CV
 * Use: Vacuum Optimized Engine
@@ -120,7 +120,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: heavierRocketry
 * Cost: 1,200
 * Unlock Cost: 7,000
-![](http://i.imgur.com/BF4Ek40.png)
+![SSTU Merlin-1CV](http://i.imgur.com/BF4Ek40.png)
 
 ## Merlin-1D
 * Use: Low thrust lifter engine designed for clustering
