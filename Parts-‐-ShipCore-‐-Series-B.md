@@ -3,7 +3,7 @@ A series of parts loosely inspired by the NASA Apollo program.  Includes a 2.5m 
 
 ## The Parts
 
-### SC-A-CM - 2.5m Command Module
+### SC-B-CM - 2.5m Command Module
 * Crew Capacity: 3
 * Integrated RCS ports (20 ea)
 * Integrated heat-shield
@@ -15,7 +15,7 @@ A series of parts loosely inspired by the NASA Apollo program.  Includes a 2.5m 
 * NO IVA (uses stock Mk1-2 as placeholder, though it does not fit very well)
 ![](http://i.imgur.com/tRtb6ZZ.png)
   
-### SC-A-SM - 2.5m Apollo style Service Module
+### SC-B-SM - 2.5m Apollo style Service Module
 * Integrated engine (AJ10-137)
 * Integrated RCS ports (16 ea)
 * Integrated ASAS / Reaction wheel
@@ -23,7 +23,7 @@ A series of parts loosely inspired by the NASA Apollo program.  Includes a 2.5m 
 * Integrated fuel capacity (MonoPropellant)
 ![](http://i.imgur.com/yokzqeq.png)
 
-### SC-A-BPC - Boost Protective Cover / Launch Abort System for SC-A-CM
+### SC-B-BPC - Boost Protective Cover / Launch Abort System for SC-A-CM
 * Integrated decoupler auto-depletion decoupler (for automatic jettison action upon abort completion)
 * Ability to use in abort mode or jettison mode; can still use jettison mode after abort has been done.
 * Includes two sets of motors and two different fuel types to enable separate abort and jettison motor setups.
