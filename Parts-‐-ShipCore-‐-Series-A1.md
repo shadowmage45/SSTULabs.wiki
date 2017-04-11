@@ -1,4 +1,4 @@
-# Ship Core: Series C
+# Ship Core: Series A1
 A series of parts based around a 1.875m Command Module and accessories, inspired by and modeled after the more recent Soyuz spacecraft designs. 
    
 Includes two-kerbal capacity Orbital and Descent modules, a service module for orbital propulsion and energy generation, and a launch abort system for crew protection during ascent.  
