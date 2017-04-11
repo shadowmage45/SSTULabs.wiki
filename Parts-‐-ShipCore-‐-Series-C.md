@@ -1,4 +1,4 @@
-# Ship Core: Series B
+# Ship Core: Series C
 A series of parts loosely inspired by the NASA Orion program.  Includes a 3.75m command pod and accessories.  
 ![](http://i.imgur.com/H8G7LDl.png)  
   
