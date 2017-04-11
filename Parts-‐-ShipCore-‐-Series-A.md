@@ -16,6 +16,18 @@ Includes two-kerbal capacity Orbital and Descent modules, a service module for o
 
 ## SC-A-SM - Service Module
 ![](http://i.imgur.com/hsmvMLo.png)
+* Use: Orbital Service Module
+* Electric Charge: 650
+* Propellant: Hypergolic
+* SeaLvl Thrust:
+* Vacuum Thrust: 1.225
+* Mass: 0.95
+* SISP: 244
+* VISP: 300
+* VTWR: 
+* Tech: heavyRocketry
+* Cost: 2,276
+* Unlock Cost: 8,000
 
 ## SC-A-BPC - Boost Protective Cover / Launch Abort System
 ![](http://i.imgur.com/UpxUtH4.png)
