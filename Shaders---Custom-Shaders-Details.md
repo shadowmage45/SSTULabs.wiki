@@ -18,10 +18,10 @@ _Multiplier - unknown, seems to be statically set to '2'
 #### Standard Shaders (diff/spec/bump/emit)
 _MainTex - Main Texture.  RGB or RGB-SpecA  
 _BumpMap - Normal map texture.  
-_RimColor - Part Mouse-over Highlighting (editor/flight).  Blackbody radiation glow.  
+_RimColor - Part Mouse-over Highlighting (editor/flight).
 _RimFalloff - Part Mouse-over Highlighting? seems to be statically set to '2'  
 _Opacity - Part Mouse-over Highlighting.  Controls if a part should be transparent while in the editor while unattached to a craft.  Also used for stock fairings and 'see through' parts/modules (service bays).  
-_TemperatureColor - ??? Used, but unknown wtf it does.  How is it different than blackbody glow?  Is it used by the 'part temperature overlay'?  
+_TemperatureColor - blackbody radiation glow.  Unknown if it also handles the 'temperature overlay' feature.
 _EmissiveColor - Only used in IVA props for glowing button updating (status lights).  
 _Color - Only used in IVA props and 'GalaxyCubeControl' whatever that is...  
 _TintColor - Unused  
