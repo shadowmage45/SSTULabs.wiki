@@ -335,6 +335,20 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Unlock Cost: 15,000
 ![](http://i.imgur.com/dnBF3lv.png)
 
+## RD-181
+* Use:  First Stage Lifter
+* Propellant: LFO
+* Thrust:
+* Mass: 
+* SISP:
+* VISP:
+* SLTWR:
+* VTWR:
+* Tech: 
+* Cost: 
+* Unlock Cost: 
+![](http://i.imgur.com/FTEKWhN.png)
+
 ## AJ10-137
 * Use:  Service module thruster.
 * Propellant: Hypergolic
