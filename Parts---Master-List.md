@@ -67,7 +67,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-RD-0110
 * SC-ENG-RD-180
 * SC-ENG-RD-171
-* _SC-ENG-RD-191_
+* SC-ENG-RD-191
 * SC-ENG-H-1
 * SC-ENG-LR81-8048
 * SC-ENG-LR81-8096
@@ -78,8 +78,8 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-Merlin-1CV
 * SC-ENG-Merlin-1D
 * SC-ENG-Merlin-1DV
-* _SC-ENG-LMAE_ - placeholder available
-* _SC-ENG-LMDE_ - placeholder available
+* SC-ENG-LMAE
+* SC-ENG-LMDE
 * _SC-ENG-RD-0124_
 * SC-ENG-MSRB - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Four body variants and six nozzle variants are available.  Multiple texture sets available.
 
@@ -104,11 +104,11 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-C-ICPS
 * SC-C-HUS
 
-#### Series D (1.875m command pod) - VA based - 3 crew
-* _SC-D-CM_  
-* _SC-D-CMX_ - no heatshield or parachute
-* _SC-D-SM_
-* _SC-D-BPC_
+#### Series V (1.875m command pod) - VA based - 3 crew
+* _SC-V-CM_  
+* _SC-V-CMX_ - no heatshield or parachute
+* _SC-V-SM_
+* _SC-V-BPC_
 
 #### Series E (Space Shuttle)
 * SC-E-FS - Fuselage.  Integrated engines, cargo bay, RCS, wheels.
@@ -121,18 +121,30 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-E-DA - Docking Adapter and Airlock.  Includes crew capacity of 1.
 * SC-E-DAX - Extending Docking Adapter and Airlock.  Includes crew capacity of 1.  Extends out of cargo bay to allow for docking with non-extruded docking ports.
 
-#### Series F - Space-X Dragon (cargo) and Dragon (crew) capsules and SMs
-* SC-F-CM - Dragon Crew capsule.  Includes heat shield, rcs, sas, parachutes.  Includes retro rockets and fuel for propulsive landing and/or launch-abort.
-* SC-F-CMX - Dragon Cargo capsule.  Includes rcs, and sas.
-* SC-F-SM - Standard (short) Dragon Service Module
-* SC-F-SMX - Extended (long) Dragon Service Module
+#### Series D - Space-X Dragon (cargo) and Dragon (crew) capsules and SMs (WIP)
+* SC-D-CM - Dragon2 Crew capsule.  Includes heat shield, rcs, sas, parachutes.  Includes retro rockets and fuel for propulsive landing and/or launch-abort.
+* SC-D-SM - Standard Dragon2 Service Module
+* SC-D-SML - Extended Dragon2 Service Module?
+* SC-D-CMX - Dragon Cargo capsule.  Includes rcs, and sas.
+* SC-D-SMX - Dragon Cargo Service Module
 
-#### Series OA - Orbital Freighter Type A (CONCEPT)
-* Rework of the original SC-C part series.  Might be a more 'standard' layout -- see NASA Phoenix Mars lander concept
+#### Series G - Gemini (WIP)
+* SC-G-RV - RV segment
+* SC-G-CM - Main Re-entry module
+* SC-G-RM - Retro Module
+* SC-G-SM - Service (Equipment) Module
+* SC-G-CM-Ext - Big-G extended hab
+* SC-G-SML - Big-G service module
 
-#### Series IA - Interplanetary Freighter Type A (CONCEPT)
+#### Series M - Mercury (WIP)
+* SC-M-BPC
+* SC-M-CM
+* SC-M-SM
+
+#### Series IA - Interplanetary Type A (CONCEPT)
 * Large interplanetary long-voyage oriented parts.  
 * Might include a new selection of various types of NTR motors (mostly large/clustered) -- these parts will likely be part of SC-ENG  
+* Possible inclusion of nuclear reactors, large SAS/RCS systems, dockable freight containers w/auto load balancing.
 
 ----
 
