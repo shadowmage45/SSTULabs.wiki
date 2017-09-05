@@ -4,10 +4,11 @@
 * Recoloring changes for current SC pods (SC-A/B/C/E)
   * Bit of texture work
   * Lots of config work
-  * Mostly finished, needs polish and cleanup, few more texture sets for some parts (alternate NRM for SC-A/soyuz)
+  * Mostly finished, needs polish and cleanup, few more texture sets for some parts (alternate NRM+DIFF+SPEC for all)
 * Upper-stage SRBs w/RCS and finer-grained adjustment.
   * Modeling work to UV the models, and setup hierarchy
   * Texture work to create textures for models (and/or re-use the existing textures where possible)
+* Rework/refresh/update/cleanup of ModularHeatShield code and part balance (mass/thermals)
 
 #### Upcoming
 * Mod integration patches
