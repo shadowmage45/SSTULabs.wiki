@@ -2,13 +2,12 @@
 
 #### Current/WIP:
 * Recoloring changes for current SC pods (SC-A/B/C/E)
-  * Bit of texture work
-  * Lots of config work
-  * Mostly finished, needs polish and cleanup, few more texture sets for some parts (alternate NRM+DIFF+SPEC for all)
+  * SC-E (shuttle) textures need reworked.  What a nightmare...
 * Upper-stage SRBs w/RCS and finer-grained adjustment.
   * Modeling work to UV the models, and setup hierarchy
   * Texture work to create textures for models (and/or re-use the existing textures where possible)
 * Rework/refresh/update/cleanup of ModularHeatShield code and part balance (mass/thermals)
+* Finishing up of SC-V (VA capsule) models, textures, configs.
 
 #### Upcoming
 * Mod integration patches
@@ -19,7 +18,6 @@
 * New SC pods
   * SC-M - Mercury
   * SC-G - Gemini
-  * SC-V - VA
   * SC-D1 - Dragon1
   * SC-D2 - Dragon2
 * Vertical LanderCore refresh
