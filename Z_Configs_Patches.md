@@ -3,8 +3,7 @@
 ### List of Mods
 #### Logistics
 * USI-LS
-* USI-MKS/OKS/UKS
-  * GroundConstruction (or wetf) needs removed completely, replaced with EPL equivalent functionality.
+* USI-MKS
 * EPL
 #### Parts
 * Near Future - Spacecraft
@@ -16,9 +15,11 @@
 * SSTU
 * KerbalFoundries
 #### Gameplay
-* KIS/KAS
+* KIS
+* KAS
 * MJ
 * Community Tech Tree
+* RealPlume
 * Visual Enhancements
   * SVE using:
     * EVE
@@ -50,5 +51,8 @@
     - [ ] Square
     - [ ] Annular
   - [ ] Remove KerbalAtomics/CryoEngines fuel tanks (or convert to MFT)
+  - [ ] Convert CryoEngines to use SSTU Engine Clustering
+  - [ ] Convert NF Propulsion to use SSTU Engine Clustering
+  - [ ] Convert NF Launch Vehicles to use SSTU Engine Clustering
 * KerbalFoundries
   - [ ] Stock Conversion patch
