@@ -36,14 +36,13 @@
   - [ ] Add LS resources to containers
   - [ ] Add LS modules to crewed parts
 * USI-MKS
-  - [ ] Remove all 'kontainers'
-  - [ ] Create new MFT part using 'kontainer' models
-  - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules / functionality
+  - [ ] Remove all 'kontainers' or convert to MFT
+  - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
 * EPL Compat
   - [ ] Remove all EPL tanks/containers
   - [ ] Convert EPL to use mat kits / spec parts setup
   - [ ] Add EPL workshop to crewed parts
-  - [ ] Add EPL resources to containers
+  - [ ] Add EPL resources to SSTU containers / MFT parts
 * Near Future
   - [ ] Convert Construction series into modular part / MFT / Cargo-bay / truss setup.
     - [ ] Octo
