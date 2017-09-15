@@ -30,9 +30,9 @@
 * KSPWheel
 
 ### Patches
-* Stock Part Removal
-  - [ ] Fuel Tanks - all standard round tanks
-  - [ ] Engines - all standard stack-mount LFO engines
+* Stock Adjustments
+  - [ ] Remove Fuel Tanks - all standard round tanks
+  - [ ] Remove Engines - all standard stack-mount LFO engines (keep ion, nrv)
 * USI-LS Compat
   - [ ] Add LS resources to containers
   - [ ] Add LS modules to crewed parts
