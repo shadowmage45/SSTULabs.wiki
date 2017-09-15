@@ -39,6 +39,9 @@
 * USI-MKS
   - [ ] Remove all 'kontainers' or convert to MFT
   - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
+  - [ ] Convert USI rovers/wheels/legs to use KSPWheel
+* USI-Konstruction
+  - [ ] Convert wheels/legs to use KSPWheel
 * EPL Compat
   - [ ] Remove all EPL tanks/containers
   - [ ] Convert EPL to use mat kits / spec parts setup
@@ -54,5 +57,6 @@
   - [ ] Convert CryoEngines to use SSTU Engine Clustering
   - [ ] Convert NF Propulsion to use SSTU Engine Clustering
   - [ ] Convert NF Launch Vehicles to use SSTU Engine Clustering
+  - [ ] Convert legs/wheels to use KSPWheel
 * KerbalFoundries
   - [ ] Stock Conversion patch
