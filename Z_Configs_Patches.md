@@ -16,6 +16,7 @@
 * KerbalFoundries
 * WBI-Buffalo Rover (converted to MKS/SSTU)
 * OrbitalScience (DMOS)
+* Airplanes Plus (reworked to not use firespitter)
 #### Gameplay
 * KIS
 * KAS
