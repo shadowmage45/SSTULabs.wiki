@@ -44,9 +44,21 @@
   - [ ] Add LS resources to containers
   - [ ] Add LS modules to crewed parts
 * USI-MKS
-  - [ ] Remove all 'kontainers' or convert to MFT
+  - [x] Remove all 'kontainers' or convert to a single MFT part with adjustable diameter and textures
   - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
+    * Ranger_Workshop
+    * Tundra_AssemblyPlant
+    * Tundra_Workshop250
   - [ ] Convert USI rovers/wheels/legs to use KSPWheel
+  - [ ] Remove Firespitter from all parts, replace with SSTU equivalent modules
+    * KER_Adapter
+    * KER_Crate
+    * KER_Tank
+    * KER_WheelBay
+    * KER_WheelBay_Short
+    * MKS_EL_OrbitalDock
+    * Ranger_ISM
+    * Tundra_ISM
 * USI-Konstruction
   - [ ] Convert wheels/legs to use KSPWheel
 * EPL Compat
