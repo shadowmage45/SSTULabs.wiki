@@ -14,6 +14,7 @@
 * KerbalAtomics
 * SSTU
 * KerbalFoundries
+* Buffalo Rover
 #### Gameplay
 * KIS
 * KAS
@@ -60,3 +61,4 @@
   - [ ] Convert legs/wheels to use KSPWheel
 * KerbalFoundries
   - [ ] Stock Conversion patch
+  - [ ] WBI - Buffalo Patch
