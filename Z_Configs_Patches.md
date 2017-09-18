@@ -4,6 +4,8 @@
 #### Logistics
 * USI-LS
 * USI-MKS
+  * Modified to not use GroundConstruction
+  * Modified to not use Firespitter
 * EPL
 #### Parts
 * Near Future - Spacecraft
