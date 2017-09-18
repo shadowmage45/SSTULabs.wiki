@@ -16,9 +16,10 @@
 * KerbalAtomics
 * SSTU
 * KerbalFoundries
-* WBI-Buffalo Rover (converted to MKS/SSTU)
+* WBI-Buffalo Rover (converted to MKS/SSTU modules for converters, fuels, etc)
 * OrbitalScience (DMOS)
-* Airplanes Plus (reworked to not use firespitter)
+* Airplanes Plus
+  * Modified to not use Firespitter
 #### Gameplay
 * KIS
 * KAS
