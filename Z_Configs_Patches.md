@@ -14,7 +14,8 @@
 * KerbalAtomics
 * SSTU
 * KerbalFoundries
-* Buffalo Rover
+* WBI-Buffalo Rover (converted to MKS/SSTU)
+* OrbitalScience (DMOS)
 #### Gameplay
 * KIS
 * KAS
@@ -28,6 +29,8 @@
     * Distant Object Enhancement
 #### Dependencies
 * Community Resource Pack
+* Community Tech Tree
+* Community Category Kit
 * KSPWheel
 
 ### Patches
