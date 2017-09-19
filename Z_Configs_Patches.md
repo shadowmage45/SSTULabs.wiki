@@ -81,3 +81,4 @@
 * KerbalFoundries
   - [ ] Stock Conversion patch
   - [ ] WBI - Buffalo Patch
+  - [ ] KRE - https://forum.kerbalspaceprogram.com/index.php?/topic/138871-13-kre-kerbal-reusability-expansion/
