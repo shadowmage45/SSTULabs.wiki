@@ -389,7 +389,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: generalRocketry
 * Cost: 150
 * Unlock Cost: 750
-![](http://i.imgur.com/Do2SUh2.png)
+![](https://i.imgur.com/CbG9ss3.png)
 
 ## LR81-8096
 * Use:  Service module thruster.
@@ -403,7 +403,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: propulsionSystems
 * Cost: 190
 * Unlock Cost: 850
-![](http://i.imgur.com/veDpl6u.png)
+![](https://i.imgur.com/mgxVvKJ.png)
 
 ## Lunar Module Descent and Assent Engines
 ## LMDE
@@ -418,6 +418,8 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: propulsionSystems
 * Cost: 300
 * Unlock Cost: 1,200
+![](https://i.imgur.com/F9fMOlb.png)
+
 ## LMAE
 * Use: 
 * Propellant: Hypergolic
@@ -430,7 +432,7 @@ Each of these engines uses a plugin to allow for in-editor configuration of the 
 * Tech: propulsionSystems
 * Cost: 150
 * Unlock Cost: 600
-![](http://i.imgur.com/MCHAd9g.png)
+![](https://i.imgur.com/e6ZH4Nr.png)
 
 
 ## MSRB - Modular Solid Rocket Booster  
