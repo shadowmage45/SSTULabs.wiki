@@ -3,11 +3,8 @@
 #### Current/WIP:
 * Recoloring changes for current SC pods (SC-A/B/C/E)
   * SC-E (shuttle) textures need reworked.  What a nightmare...
-* Upper-stage SRBs w/RCS and finer-grained adjustment.
-  * Modeling work to UV the models, and setup hierarchy
-  * Texture work to create textures for models (and/or re-use the existing textures where possible)
-* Rework/refresh/update/cleanup of ModularHeatShield code and part balance (mass/thermals)
-* Finishing up of SC-V (VA capsule) models, textures, configs.
+* ModularRCS PartModule -- scalable RCS ports w/ fuel type selection and structural-stand-off selection
+  * Module mostly working, needs more models added for stand offs
 
 #### Upcoming
 * Mod integration patches
