@@ -60,8 +60,6 @@
     * MKS_EL_OrbitalDock
     * Ranger_ISM
     * Tundra_ISM
-* USI-Konstruction
-  - [ ] Convert wheels/legs to use KSPWheel
 * EPL Compat
   - [ ] Remove all EPL tanks/containers
   - [ ] Convert EPL to use mat kits / spec parts setup
@@ -79,6 +77,7 @@
   - [ ] Convert NF Launch Vehicles to use SSTU Engine Clustering
   - [ ] Convert legs/wheels to use KSPWheel
 * KerbalFoundries
+  - [ ] USI - Konstruction
   - [ ] Stock Conversion patch
   - [ ] WBI - Buffalo Patch
   - [ ] KRE - https://forum.kerbalspaceprogram.com/index.php?/topic/138871-13-kre-kerbal-reusability-expansion/
