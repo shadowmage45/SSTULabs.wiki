@@ -20,7 +20,15 @@
 * Vertical LanderCore refresh
   * Update geometry on pods - few more details, add recoloring support
   * New fuel tanks - new models, new textures
-  * Rework model-switch system for easier-to-use system/more reliable system
+    * Three (four?) variants
+      * Skeletal - Solid
+      * Skeletal - Hollow
+      * Paneled - Solid
+      * Paneled - Hollow
+    * Each body variant style will have its own adapter selection
+    * Can re-use meshes between hollow and solid variants by swapping to new AO bake
+    * Will require additional support in the MFT module for 'adapters-by-variant', where the adapter selection will be determined by the current body variant.
+  * Rework model-switch system for easier-to-use system/more reliable system (used on pods)   
 * Horizontal LanderCore new parts
   * Pods, SM, LM, Fuel Tanks
 * Probe Core or Service Module selection
