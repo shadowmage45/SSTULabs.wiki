@@ -7,6 +7,7 @@
   * Module mostly working, needs more models added for stand offs
 * Vertical LanderCore refresh
   * Update geometry on pods - few more details, add recoloring support
+  * One new pod -- vertical Altair version - ~2.5m cylindrical lander pod
   * New fuel tanks - new models, new textures
     * Three (four?) variants
       * Skeletal - Solid
