@@ -103,10 +103,10 @@
   - [ ] Make sure MKS-EPL Shipyard model is still available (need orbital construction dock)
 * Near Future
   - [ ] Convert Construction series into single modular part / MFT / Cargo-bay / truss setup.
-    - [ ] Octo
-    - [ ] Hex
-    - [ ] Square
-    - [ ] Annular
+    - [x] Octo
+    - [x] Hex
+    - [x] Square
+    - [x] Annular
     - [ ] Including defs for all adapters -- use new variant support to set adapters to the proper main body variants.
     - [ ] Include the new MFT-NFC part in the USI/MKS resource patches -- need all resources available for the resource-laden truss variants.
   - [x] Remove existing NF construction part definitions (keep adapters for stand-alone use?)
