@@ -44,6 +44,7 @@
 * USI-LS Compat
   - [ ] Add LS resources to containers
   - [ ] Add LS modules to crewed parts
+  - [x] Remove extra parts (supply containers)
 * USI-MKS
   - [x] Remove all 'kontainers' or convert to a single MFT part with adjustable diameter and textures
   - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
