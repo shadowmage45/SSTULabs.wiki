@@ -10,6 +10,9 @@
 #### Parts
 * Near Future - Spacecraft
 * Near Future - Solar/Electrical
+  * WTF are the new deps in the NF suite; 
+    * DynamicBatteryStorage is a NF-specific solution to time-warp and EC problems.
+    * Sadly, requires hard-coded dependency in order to add new 'power handler' types, as they cannot be added through config/etc, but instead each requires a new class be created.
 * Near Future - Propulsion
 * Near Future - Construction
 * CryoEngines
@@ -19,18 +22,19 @@
 * WBI-Buffalo Rover (converted to MKS/SSTU modules for converters, fuels, etc)
 * OrbitalScience (DMOS)
 * Airplanes Plus
-  * Modified to not use Firespitter
+  * ~~Modified to not use Firespitter~~ (FS too ingrained without writing custom modules for everything... which I might do later)
 #### Gameplay
 * KIS
-* KAS
+* KAS?
 * MJ
 * Community Tech Tree
-* RealPlume
+* RealPlume (+Smokescreen)
 * Visual Enhancements
   * SVE using:
     * EVE
     * Scatterer
     * Distant Object Enhancement
+
 #### Dependencies
 * Community Resource Pack
 * Community Tech Tree
@@ -39,8 +43,11 @@
 
 ### Patches
 * Stock Adjustments
-  - [ ] Remove Fuel Tanks - all standard round tanks
-  - [ ] Remove Engines - all standard stack-mount LFO engines (keep ion, nrv)
+  - [x] Remove Fuel Tanks - all standard round tanks
+  - [x] Remove Engines - all standard stack-mount LF/O engines (keep ion)
+  - [ ] Remove stock RCS
+  - [ ] Remove stock probe-cores
+
 * USI-LS Compat
   - [ ] Add LS resources to containers
     - [x] MFT-A
@@ -70,14 +77,16 @@
     - [ ] ST-HAB-XXX
     - [ ] ST-CFG-XXX
   - [x] Remove extra parts (supply containers)
+  - [ ] Add model defs and tank configs for MFT-R for the supply-pak models
 * USI-MKS
   - [x] Remove all 'kontainers' or convert to a single MFT part with adjustable diameter and textures
   - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
     * Ranger_Workshop
     * Tundra_AssemblyPlant
     * Tundra_Workshop250
-  - [ ] Convert USI rovers/wheels/legs to use KSPWheel
-  - [ ] Remove Firespitter from all parts, replace with SSTU equivalent modules
+  - [ ] Convert USI rovers/wheels/legs to use KSPWheel (karibou)
+  - [x] Add MKS resources to MFT tanks
+  - [ ] Remove Firespitter from all parts, replace with SSTU equivalent modules (what is it even used for?)
     * KER_Adapter
     * KER_Crate
     * KER_Tank
@@ -87,10 +96,11 @@
     * Ranger_ISM
     * Tundra_ISM
 * EPL Compat
-  - [ ] Remove all EPL tanks/containers
-  - [ ] Convert EPL to use mat kits / spec parts setup
-  - [ ] Add EPL workshop to crewed parts
-  - [ ] Add EPL resources to SSTU containers / MFT parts
+  - [x] Remove all EPL tanks/containers
+  - [x] Convert EPL to use mat kits / spec parts setup (patches included in current MKS)
+  - [ ] Add EPL workshop to SSTU crewed parts (with appropriate efficiency mults)
+  - [x] Add ~~EPL~~ MKS construction resources to SSTU containers / MFT parts (handled through SSTU-MKS patches)
+  - [ ] Make sure MKS-EPL Shipyard model is still available (need orbital construction dock)
 * Near Future
   - [ ] Convert Construction series into modular part / MFT / Cargo-bay / truss setup.
     - [ ] Octo
@@ -104,6 +114,6 @@
   - [ ] Convert legs/wheels to use KSPWheel
 * KerbalFoundries
   - [ ] USI - Konstruction
-  - [ ] Stock Conversion patch
+  - [ ] Stock Conversion patch (WIP, needs a bit of attention, esp. for landing legs).
   - [ ] WBI - Buffalo Patch
   - [ ] KRE - https://forum.kerbalspaceprogram.com/index.php?/topic/138871-13-kre-kerbal-reusability-expansion/
