@@ -43,7 +43,32 @@
   - [ ] Remove Engines - all standard stack-mount LFO engines (keep ion, nrv)
 * USI-LS Compat
   - [ ] Add LS resources to containers
+    - [x] MFT-A
+    - [x] MFT-D
+    - [x] MFT-S
+    - [x] MFT-L
+    - [x] MUS
+    - [x] SC-A
+    - [x] SC-B
+    - [x] SC-C
+    - [x] SC-E
+    - [ ] SC-V
+    - [x] LC-POD-X
+    - [x] ST-DOS-XXX
+    - [x] ST-COS-XXX
+    - [x] ST-HAB-XXX
+    - [x] ST-CFG-XXX
   - [ ] Add LS modules to crewed parts
+    - [ ] SC-A
+    - [ ] SC-B
+    - [ ] SC-C
+    - [ ] SC-E
+    - [ ] SC-V
+    - [ ] LC-POD-X
+    - [ ] ST-DOS-XXX
+    - [ ] ST-COS-XXX
+    - [ ] ST-HAB-XXX
+    - [ ] ST-CFG-XXX
   - [x] Remove extra parts (supply containers)
 * USI-MKS
   - [x] Remove all 'kontainers' or convert to a single MFT part with adjustable diameter and textures
