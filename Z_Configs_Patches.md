@@ -102,11 +102,14 @@
   - [x] Add ~~EPL~~ MKS construction resources to SSTU containers / MFT parts (handled through SSTU-MKS patches)
   - [ ] Make sure MKS-EPL Shipyard model is still available (need orbital construction dock)
 * Near Future
-  - [ ] Convert Construction series into modular part / MFT / Cargo-bay / truss setup.
+  - [ ] Convert Construction series into single modular part / MFT / Cargo-bay / truss setup.
     - [ ] Octo
     - [ ] Hex
     - [ ] Square
     - [ ] Annular
+    - [ ] Including defs for all adapters -- use new variant support to set adapters to the proper main body variants.
+    - [ ] Include the new MFT-NFC part in the USI/MKS resource patches -- need all resources available for the resource-laden truss variants.
+  - [x] Remove existing NF construction part definitions (keep adapters for stand-alone use?)
   - [ ] Remove KerbalAtomics/CryoEngines fuel tanks (or convert to MFT)
   - [ ] Convert CryoEngines to use SSTU Engine Clustering
   - [ ] Convert NF Propulsion to use SSTU Engine Clustering
@@ -115,5 +118,5 @@
 * KerbalFoundries
   - [ ] USI - Konstruction
   - [ ] Stock Conversion patch (WIP, needs a bit of attention, esp. for landing legs).
-  - [ ] WBI - Buffalo Patch
+  - [ ] WBI - Buffalo Patch (WIP, needs verification and cleanup; needs adaption to use KSPWheel constraint module (stock module fails in editor))
   - [ ] KRE - https://forum.kerbalspaceprogram.com/index.php?/topic/138871-13-kre-kerbal-reusability-expansion/
