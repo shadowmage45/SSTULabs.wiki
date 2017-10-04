@@ -59,23 +59,23 @@
     - [x] SC-B
     - [x] SC-C
     - [x] SC-E
-    - [ ] SC-V
+    - [x] SC-V
     - [x] LC-POD-X
     - [x] ST-DOS-XXX
     - [x] ST-COS-XXX
     - [x] ST-HAB-XXX
     - [x] ST-CFG-XXX
   - [ ] Add LS modules to crewed parts
-    - [ ] SC-A
-    - [ ] SC-B
-    - [ ] SC-C
-    - [ ] SC-E
-    - [ ] SC-V
+    - [x] SC-A
+    - [x] SC-B
+    - [x] SC-C
+    - [x] SC-E
+    - [x] SC-V
     - [ ] LC-POD-X
-    - [ ] ST-DOS-XXX
-    - [ ] ST-COS-XXX
-    - [ ] ST-HAB-XXX
-    - [ ] ST-CFG-XXX
+    - [x] ST-DOS-XXX
+    - [x] ST-COS-XXX
+    - [x] ST-HAB-XXX
+    - [x] ST-CFG-XXX
   - [x] Remove extra parts (supply containers)
   - [ ] Add model defs and tank configs for MFT-R for the supply-pak models
 * USI-MKS
@@ -110,6 +110,7 @@
     - [ ] Including defs for all adapters -- use new variant support to set adapters to the proper main body variants.
     - [ ] Include the new MFT-NFC part in the USI/MKS resource patches -- need all resources available for the resource-laden truss variants.
   - [x] Remove existing NF construction part definitions (keep adapters for stand-alone use?)
+  - [ ] Convert NF construction adapters to use ModelSwitch/etc (remove B9PartSwitch dependency)
   - [ ] Remove KerbalAtomics/CryoEngines fuel tanks (or convert to MFT)
   - [ ] Convert CryoEngines to use SSTU Engine Clustering
   - [ ] Convert NF Propulsion to use SSTU Engine Clustering
@@ -120,3 +121,4 @@
   - [ ] Stock Conversion patch (WIP, needs a bit of attention, esp. for landing legs).
   - [ ] WBI - Buffalo Patch (WIP, needs verification and cleanup; needs adaption to use KSPWheel constraint module (stock module fails in editor))
   - [ ] KRE - https://forum.kerbalspaceprogram.com/index.php?/topic/138871-13-kre-kerbal-reusability-expansion/
+  - [ ] Airplanes Plus - Convert wheels to use KSPWheel system
