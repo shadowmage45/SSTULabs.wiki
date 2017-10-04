@@ -34,6 +34,7 @@
     * EVE
     * Scatterer
     * Distant Object Enhancement
+* Final Frontier (kerbal accomplishments)
 
 #### Dependencies
 * Community Resource Pack
@@ -48,8 +49,10 @@
   - [ ] Remove stock RCS (4-way, linear, vernier)
   - [ ] Remove stock probe-cores (except stayputnik?)
   - [ ] Remove stock decouplers (all except separators)
+  - [ ] Remove stock fairings (all)
+  - [ ] Remove stock heat-shields
 * USI-LS Compat
-  - [x] Add LS resources to containers
+  - [ ] Add LS resources to containers
     - [x] MFT-A
     - [x] MFT-D
     - [x] MFT-S
@@ -60,7 +63,7 @@
     - [x] SC-C
     - [x] SC-E
     - [x] SC-V
-    - [x] LC-POD-X
+    - [ ] LC-POD-X
     - [x] ST-DOS-XXX
     - [x] ST-COS-XXX
     - [x] ST-HAB-XXX
@@ -77,7 +80,7 @@
     - [x] ST-HAB-XXX
     - [x] ST-CFG-XXX
   - [x] Remove extra parts (supply containers)
-  - [ ] Add model defs and tank configs for MFT-R for the supply-pak models
+  - [ ] Add model defs and tank configs to MFT-R for the USI-LS supply-pak models
 * USI-MKS
   - [x] Remove all 'kontainers' or convert to a single MFT part with adjustable diameter and textures
   - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
