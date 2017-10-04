@@ -45,11 +45,11 @@
 * Stock Adjustments
   - [x] Remove Fuel Tanks - all standard round tanks
   - [x] Remove Engines - all standard stack-mount LF/O engines (keep ion)
-  - [ ] Remove stock RCS
-  - [ ] Remove stock probe-cores
-
+  - [ ] Remove stock RCS (4-way, linear, vernier)
+  - [ ] Remove stock probe-cores (except stayputnik?)
+  - [ ] Remove stock decouplers (all except separators)
 * USI-LS Compat
-  - [ ] Add LS resources to containers
+  - [x] Add LS resources to containers
     - [x] MFT-A
     - [x] MFT-D
     - [x] MFT-S
@@ -99,8 +99,12 @@
   - [x] Remove all EPL tanks/containers
   - [x] Convert EPL to use mat kits / spec parts setup (patches included in current MKS)
   - [ ] Add EPL workshop to SSTU crewed parts (with appropriate efficiency mults)
+    - [ ] ST-HAB
+    - [ ] ST-CFG
+    - [ ] ST-DOS
+    - [ ] ST-COS
   - [x] Add ~~EPL~~ MKS construction resources to SSTU containers / MFT parts (handled through SSTU-MKS patches)
-  - [ ] Make sure MKS-EPL Shipyard model is still available (need orbital construction dock)
+  - [x] Make sure MKS-EPL Shipyard model is still available (need orbital construction dock)
 * Near Future
   - [ ] Convert Construction series into single modular part / MFT / Cargo-bay / truss setup.
     - [x] Octo
