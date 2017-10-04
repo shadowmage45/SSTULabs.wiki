@@ -45,12 +45,12 @@
 ### Patches
 * Stock Adjustments
   - [x] Remove Fuel Tanks - all standard round tanks
-  - [x] Remove Engines - all standard stack-mount LF/O engines (keep ion)
-  - [ ] Remove stock RCS (4-way, linear, vernier)
+  - [x] Remove Engines - all standard stack-mount LF/O engines (keep ion, jet)
+  - [x] Remove stock RCS (4-way, linear)
   - [ ] Remove stock probe-cores (except stayputnik?)
   - [ ] Remove stock decouplers (all except separators)
-  - [ ] Remove stock fairings (all)
-  - [ ] Remove stock heat-shields
+  - [x] Remove stock fairings (all)
+  - [x] Remove stock heat-shields
 * USI-LS Compat
   - [ ] Add LS resources to containers
     - [x] MFT-A
