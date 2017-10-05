@@ -114,9 +114,11 @@
     - [x] Hex
     - [x] Square
     - [x] Annular
-    - [ ] Including defs for all adapters -- use new variant support to set adapters to the proper main body variants.
+    - [x] Including defs for all adapters -- use new variant support to set adapters to the proper main body variants.
+    - [ ] Setup tech-tree unlocks for the truss lengths and variants
     - [ ] Include the new MFT-NFC part in the USI/MKS resource patches -- need all resources available for the resource-laden truss variants.
   - [x] Remove existing NF construction part definitions (keep adapters for stand-alone use?)
+  - [ ] What to do about the crewed/pressurized parts?
   - [ ] Convert NF construction adapters to use ModelSwitch/etc (remove B9PartSwitch dependency)
     * Will need an updated/simplified ModelSwitch; don't feel like figuring out the existing one (it is that much of a mess)
   - [ ] Remove KerbalAtomics/CryoEngines fuel tanks (or convert to MFT)
