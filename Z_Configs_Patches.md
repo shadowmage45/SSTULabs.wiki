@@ -100,12 +100,12 @@
     * Tundra_ISM
 * EPL Compat
   - [x] Remove all EPL tanks/containers
-  - [x] Convert EPL to use mat kits / spec parts setup (patches included in current MKS)
-  - [ ] Add EPL workshop to SSTU crewed parts (with appropriate efficiency mults)
-    - [ ] ST-HAB
-    - [ ] ST-CFG
-    - [ ] ST-DOS
-    - [ ] ST-COS
+  - [x] Convert EPL to use mat kits / spec parts setup (patches included in current MKS, might need to stash for future)
+  - [x] Add EPL workshop to SSTU crewed parts (with appropriate efficiency mults)
+    - [x] ST-HAB
+    - [x] ST-CFG
+    - [x] ST-DOS
+    - [x] ST-COS
   - [x] Add ~~EPL~~ MKS construction resources to SSTU containers / MFT parts (handled through SSTU-MKS patches)
   - [x] Make sure MKS-EPL Shipyard model is still available (need orbital construction dock)
 * Near Future
@@ -118,6 +118,7 @@
     - [ ] Include the new MFT-NFC part in the USI/MKS resource patches -- need all resources available for the resource-laden truss variants.
   - [x] Remove existing NF construction part definitions (keep adapters for stand-alone use?)
   - [ ] Convert NF construction adapters to use ModelSwitch/etc (remove B9PartSwitch dependency)
+    * Will need an updated/simplified ModelSwitch; don't feel like figuring out the existing one (it is that much of a mess)
   - [ ] Remove KerbalAtomics/CryoEngines fuel tanks (or convert to MFT)
   - [ ] Convert CryoEngines to use SSTU Engine Clustering
   - [ ] Convert NF Propulsion to use SSTU Engine Clustering
