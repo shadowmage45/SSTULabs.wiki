@@ -87,7 +87,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-A-DM
 * SC-A-SM
 * SC-A-BPC
-* SC-A-SMX - Single Part Progress Analogue (station resupply craft) - WIP
+* SC-A-SMX - Single Part Progress Analogue (station resupply craft) - WIP, no separation or down-mass capacity.
 
 #### Series B (2.5m command pod) - Apollo inspired:
 * SC-B-CM
@@ -140,9 +140,9 @@ All engines available in various clusters, depending upon engine geometry.
 
 #### ST-COS - Combinable Orbital Segment - Loosely based on ISS-USOS
 * COS-HAB-XS - Very Small habitation module - cozy!
-* COS-HAB-S - 
-* COS-HAB-M - 
-* COS-HAB-L - 
+* COS-HAB-S - Small habitation module.
+* COS-HAB-M - Medium habitation module.
+* COS-HAB-L - Large habitation module.
 * COS-LAB-S - 
 * COS-LAB-M - 
 * COS-LAB-L - 
