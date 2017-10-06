@@ -21,7 +21,10 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-GEN-RCS-4F-T - 4-way upper-stage RCS block (L/R/DD)
 * SC-GEN-RCS-6A-T - 6-port upper stage RCS block (L/R/UU)
 * SC-GEN-RCS-8A-T - 8-port upper stage RCS block (L/R/UU/FF)
-* _SC-GEN-MRCS_ - Modular RCS part; allows for switching of models, # of nozzles, and fuel type(s) used.
+* SC-GEN-DP-1P - 1.25m passive docking port, with parachute and docking lights.
+* SC-GEN-DP-0P - 0.625m passive docking port, with parachute and docking lights.
+* _SC-GEN-DP-1A_ - 1.25m active docking port, with docking lights
+* _SC-GEN-DP-0A_ - 0.625m active docking port, with docking lights
 * _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 
 #### Fuel Tanks:
@@ -34,8 +37,7 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-TANK-MFT-L - Octogonal Lander Core tanks; reworked into a single MFT'ized part.
 * SC-TANK-MFT-R - Radial attached tank selection.  Currently available using stock part models.  Supports rescaling and fuel switching.
 * SC-TANK-MFT-S - Spherical tanks -- framed variants are available, non-framed variants are WIP.
-* SC-TANK-MUS-CB - Modular Upper Stage - Common Bulkhead Upper Stage
-* SC-TANK-MUS-ST - Modular Upper Stage - Split Tank Upper Stage
+* SC-TANK-MUS - Modular Upper Stage - Choose from Common Bulkhead or Split Tank - includes batteries, RCS port selection, and integrated monopropellant fuel cell.
 * _SC-TANK-MSM_ - Service Module Fuel Tank - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.  Includes selectable top and bottom adapters.  Possible just re-use the ModularStationCore setup with solar panel and docking port switching.  Part should be usable stand-alone as a propulsion (fuel?) module, and as a complete cargo-delivery part (minus engines)
 * SC-TANK-MCB-A - Modular Cargo Bay - Saddle Truss.  Full truss and saddle variants available.
 * _SC-TANK-MCB-B_ - Modular Cargo Bay - Round, flap
@@ -77,6 +79,8 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-LMDE
 * _SC-ENG-RD-0124_
 * SC-ENG-MSRB - Modular SRB - Allow for changing of segments and diameter.  Adjust engine stats from config defined settings.  Four body variants and six nozzle variants are available.  Multiple texture sets available.
+* SC-ENG-SRB-A - Lower Stage Modular SRB.  Select the diameter, number of segments in the editor, and nozzle model.  Includes multiple segment styles of various lengths and appearance.
+* SC-ENG-SRB-U - Upper Stage Modular SRB.  Select the diameter, length of body, and nozzle models in the editor.  Some nozzles include attitude control RCS thrusters (rcs fuel included when applicable).
 
 #### Series A (1.875 command pod) - Soyuz inspired:  
 * SC-A-OM
@@ -100,10 +104,9 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-C-HUS
 
 #### Series V (1.875m command pod) - VA based - 3 crew
-* _SC-V-CM_  
-* _SC-V-CMX_ - no heatshield or parachute
-* _SC-V-SM_
-* _SC-V-BPC_
+* SC-V-CM - Command Module -- integrated heat shield, docking port, parachute.
+* SC-V-RM - Retro Module -- retro motors, drogue chutes, RCS for attitude control during reentry.
+* SC-V-LAS - Launch Abort System
 
 #### Series E (Space Shuttle)
 * SC-E-FS - Fuselage.  Integrated engines, cargo bay, RCS, wheels.
@@ -115,31 +118,6 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-E-ER - Right Elevon.
 * SC-E-DA - Docking Adapter and Airlock.  Includes crew capacity of 1.
 * SC-E-DAX - Extending Docking Adapter and Airlock.  Includes crew capacity of 1.  Extends out of cargo bay to allow for docking with non-extruded docking ports.
-
-#### Series D - Space-X Dragon (cargo) and Dragon (crew) capsules and SMs (WIP)
-* SC-D-CM - Dragon2 Crew capsule.  Includes heat shield, rcs, sas, parachutes.  Includes retro rockets and fuel for propulsive landing and/or launch-abort.
-* SC-D-SM - Standard Dragon2 Service Module
-* SC-D-SML - Extended Dragon2 Service Module?
-* SC-D-CMX - Dragon Cargo capsule.  Includes rcs, and sas.
-* SC-D-SMX - Dragon Cargo Service Module
-
-#### Series G - Gemini (WIP)
-* SC-G-RV - RV segment
-* SC-G-CM - Main Re-entry module
-* SC-G-RM - Retro Module
-* SC-G-SM - Service (Equipment) Module
-* SC-G-CM-Ext - Big-G extended hab
-* SC-G-SML - Big-G service module
-
-#### Series M - Mercury (WIP)
-* SC-M-BPC
-* SC-M-CM
-* SC-M-SM
-
-#### Series IA - Interplanetary Type A (CONCEPT)
-* Large interplanetary long-voyage oriented parts.  
-* Might include a new selection of various types of NTR motors (mostly large/clustered) -- these parts will likely be part of SC-ENG  
-* Possible inclusion of nuclear reactors, large SAS/RCS systems, dockable freight containers w/auto load balancing.
 
 ----
 
@@ -153,15 +131,15 @@ All engines available in various clusters, depending upon engine geometry.
 
 ### Station Core:  
 #### ST-DOS - Dockable Orbital Segment - Loosely based on Russian DOS/FGB modules and ISS-ROS.
-* DOS-COM
-* DOS-HAB
-* DOS-LAB
-* DOS-FEM
-* DOS-TKS - service module for SC-D spacecraft.  Also usable as a station part.
-* DOS-PWR
+* DOS-COM - Command and Control Module - Ideal for the basis of large modular stations.
+* DOS-HAB - Habitat Module - a place for your Kerbals to sleep and eat?.
+* DOS-LAB - Laboratory Module - Earn that precious science!
+* DOS-FEM - Fitness and Entertainment Module - Workout, or relax while watching some videos.
+* DOS-TKS - service module for SC-D spacecraft.  Also usable as a station part, and includes a small laboratory.
+* DOS-PWR - Power Module - Dedicated power generation.  Also includes a small laboratory!
 
 #### ST-COS - Combinable Orbital Segment - Loosely based on ISS-USOS
-* COS-HAB-XS - 
+* COS-HAB-XS - Very Small habitation module - cozy!
 * COS-HAB-S - 
 * COS-HAB-M - 
 * COS-HAB-L - 
