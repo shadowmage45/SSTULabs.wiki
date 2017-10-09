@@ -52,7 +52,7 @@
   - [x] Remove stock fairings (all)
   - [x] Remove stock heat-shields
 * USI-LS Compat
-  - [ ] Add LS resources to containers
+  - [x] Add LS resources to containers
     - [x] MFT-A
     - [x] MFT-D
     - [x] MFT-S
@@ -63,18 +63,18 @@
     - [x] SC-C
     - [x] SC-E
     - [x] SC-V
-    - [ ] LC-POD-X
+    - [x] LC-POD-X
     - [x] ST-DOS-XXX
     - [x] ST-COS-XXX
     - [x] ST-HAB-XXX
     - [x] ST-CFG-XXX
-  - [ ] Add LS modules to crewed parts
+  - [x] Add LS modules to crewed parts
     - [x] SC-A
     - [x] SC-B
     - [x] SC-C
     - [x] SC-E
     - [x] SC-V
-    - [ ] LC-POD-X
+    - [x] LC-POD-X
     - [x] ST-DOS-XXX
     - [x] ST-COS-XXX
     - [x] ST-HAB-XXX
@@ -83,11 +83,11 @@
   - [ ] Add model defs and tank configs to MFT-R for the USI-LS supply-pak models
 * USI-MKS
   - [x] Remove all 'kontainers' or convert to a single MFT part with adjustable diameter and textures
+  - [ ] Add USI modules to MFT parts (warehouse/logistics)
   - [ ] Remove GroundConstruction dependency - replace with EPL equivalent modules and functionality
     * Ranger_Workshop
     * Tundra_AssemblyPlant
     * Tundra_Workshop250
-  - [ ] Convert USI rovers/wheels/legs to use KSPWheel (karibou)
   - [x] Add MKS resources to MFT tanks
   - [ ] Remove Firespitter from all parts, replace with SSTU equivalent modules (what is it even used for?)
     * KER_Adapter
@@ -128,6 +128,9 @@
   - [ ] Convert legs/wheels to use KSPWheel
 * KerbalFoundries
   - [ ] USI - Konstruction
+  - [ ] USI - Karibou
+  - [ ] USI - Malemute
+  - [ ] USI - Akita
   - [ ] Stock Conversion patch (WIP, needs a bit of attention, esp. for landing legs).
   - [ ] WBI - Buffalo Patch (WIP, needs verification and cleanup; needs adaption to use KSPWheel constraint module (stock module fails in editor))
   - [ ] KRE - https://forum.kerbalspaceprogram.com/index.php?/topic/138871-13-kre-kerbal-reusability-expansion/
