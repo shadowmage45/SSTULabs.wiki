@@ -1,5 +1,21 @@
 # SSTU Custom Shaders
 
+## SSTU/PBR
+### Textures:
+* Detail Diff (RBG) Spec (A)
+* AO
+* NRM
+* User Mask
+  * created at runtime by recoloring system
+  * Used to lookup user-defined values
+  * Each pixel defines a specific property value; the location of the pixel determines what it defines
+  * Each user-configurable channel will consume X number of pixels
+  * Pixel arrangement to be done as if the texture was a linear array
+### Properties:
+* Albedo Color
+* Specular Color
+* Specular Amount
+
 ## SSTU/Masked
 
 ## SSTU/MaskedIcon
