@@ -2,9 +2,12 @@
 
 ## SSTU/PBR
 ### Textures:
-* Detail Diff (RBG) Spec (A)
-* AO
-* NRM
+* Diffuse Base - UV0
+* NRM - UV0
+* AO - UV1
+* NRM Detail - UV1
+* Diff/spec detail - UV1
+* Model Mask - UV1
 * User Mask
   * created at runtime by recoloring system
   * Used to lookup user-defined values
@@ -15,6 +18,10 @@
 * Albedo Color
 * Specular Color
 * Specular Amount
+* Specular Hardness
+
+### Process:
+* Mesh is assigned a 'material' from the materials library
 
 ## SSTU/Masked
 
