@@ -21,6 +21,10 @@
 * Specular Color
 * Specular Amount
 * Specular Hardness
+### Standard Materials
+* Brushed Metal
+* Foam
+* Standard Painted
 
 ### Process:
 * Mesh is assigned a 'material' from the materials library
