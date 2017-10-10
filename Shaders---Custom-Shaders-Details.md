@@ -3,10 +3,12 @@
 ## SSTU/PBR
 ### Textures:
 * Diffuse Base - UV0
+* Specular Base - UV0
 * NRM - UV0
 * AO - UV1
 * NRM Detail - UV1
-* Diff/spec detail - UV1
+* Diff detail - UV1
+* Spec detail - UV1
 * Model Mask - UV1
 * User Mask
   * created at runtime by recoloring system
