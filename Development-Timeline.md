@@ -5,17 +5,9 @@
 * ModularDecoupler/ControlCore - static-modeled decoupler and probe-core, with model-switch, scaling, etc.
 * Vertical LanderCore refresh
   * Update geometry on pods - few more details, add recoloring support
-  * One new pod -- vertical Altair version - ~2.5m cylindrical lander pod
-  * New fuel tanks - new models, new textures
-    * Three (four?) variants
-      * Skeletal - Solid
-      * Skeletal - Hollow
-      * Paneled - Solid
-      * Paneled - Hollow
-    * Each body variant style will have its own adapter selection
-    * Can re-use meshes between hollow and solid variants by swapping to new AO bake
-    * Will require additional support in the MFT module for 'adapters-by-variant', where the adapter selection will be determined by the current body variant.
-  * Rework model-switch system for easier-to-use system/more reliable system (used on pods)  
+  * New pod -- vertical Altair version - ~2.5m cylindrical lander pod
+  * New pod -- boeing lander
+  * Landing Legs - at least two variants, with single and quad-leg configurations.
 
 #### Upcoming
 * Mod integration patches
