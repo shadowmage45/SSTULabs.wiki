@@ -8,6 +8,8 @@
   * New pod -- vertical Altair version - ~2.5m cylindrical lander pod
   * New pod -- boeing lander
   * Landing Legs - at least two variants, with single and quad-leg configurations.
+  * Service Bay parts.  Same form-factor as the MFT-LV tanks, but intended for cargo use.
+    * Ensure that the boeing DSG concept is viable (hab inside the lowest service bay, tunnel through fuel tank to pod, airlock to exterior of SB)
 
 #### Upcoming
 * Mod integration patches
