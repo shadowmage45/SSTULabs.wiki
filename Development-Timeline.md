@@ -1,10 +1,8 @@
 ### General Development Timeline
 
 #### Current/WIP:
-* Recoloring changes for current SC pods (SC-A/B/C/E)
-  * SC-E (shuttle) textures need reworked.  What a nightmare...
-* ModularRCS PartModule -- scalable RCS ports w/ fuel type selection and structural-stand-off selection
-  * Module mostly working, needs more models added for stand offs
+* ModularRCS - Standoff models
+* ModularDecoupler/ControlCore - static-modeled decoupler and probe-core, with model-switch, scaling, etc.
 * Vertical LanderCore refresh
   * Update geometry on pods - few more details, add recoloring support
   * One new pod -- vertical Altair version - ~2.5m cylindrical lander pod
