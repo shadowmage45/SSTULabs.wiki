@@ -176,6 +176,9 @@ All engines available in various clusters, depending upon engine geometry.
   * Nose adapter selection
   * Rear adapter selection
   * Diameter selection
+  * Integrated Solar Panels
+    * Options and position determined by main body selection and scale.
+    * This is going to be goddamn ugly -- per-body, per-scale controls?  Yeah...no fucking thanks.
   * Integrated RCS
     * w/ vertical offset capability
     * RCS fuel type selection
