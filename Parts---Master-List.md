@@ -23,9 +23,10 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-GEN-RCS-8A-T - 8-port upper stage RCS block (L/R/UU/FF)
 * SC-GEN-DP-1P - 1.25m passive docking port, with parachute and docking lights.
 * SC-GEN-DP-0P - 0.625m passive docking port, with parachute and docking lights.
-* _SC-GEN-DP-1A_ - 1.25m active docking port, with docking lights
-* _SC-GEN-DP-0A_ - 0.625m active docking port, with docking lights
-* _SC-GEN-CDC - Customizable Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
+* SC-GEN-DP-1 - 1.25m docking port, with docking lights (no parachute)
+* SC-GEN-DP-0 - 0.625m docking port, with docking lights (no parachute)
+* _SC-GEN-MDC - Modular Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
+* _SC-GEN-MPC - Modular Probe Core_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 
 #### Fuel Tanks:
 * SC-TANK-MFT-A - Modular Fuel Tank - Hydrolox Variant
@@ -35,10 +36,10 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * SC-TANK-MFT-D - Soyuz style booster
 * _SC-TANK-MFT-F_ - Semi-Octagonal shipping-container styled container/tanks
 * SC-TANK-MFT-L - Octogonal Lander Core tanks; reworked into a single MFT'ized part.
-* SC-TANK-MFT-R - Radial attached tank selection.  Currently available using stock part models.  Supports rescaling and fuel switching.
-* SC-TANK-MFT-S - Spherical tanks -- framed variants are available, non-framed variants are WIP.
+* SC-TANK-MFT-LV - Updated Octagonal Lander Core tanks.  
+* SC-TANK-MFT-R - Radial attached tank selection.  Currently available using stock part models.  Supports rescaling and fuel switching.  Intend to add a few more model variants in the future.
+* SC-TANK-MFT-S - Spherical tanks -- framed and non framed variants are available.
 * SC-TANK-MUS - Modular Upper Stage - Choose from Common Bulkhead or Split Tank - includes batteries, RCS port selection, and integrated monopropellant fuel cell.
-* _SC-TANK-MSM_ - Service Module Fuel Tank - Customizable service module, integrated solar, fuel, rcs, probe-core, reaction-wheel, possible integrated engine.  Includes selectable top and bottom adapters.  Possible just re-use the ModularStationCore setup with solar panel and docking port switching.  Part should be usable stand-alone as a propulsion (fuel?) module, and as a complete cargo-delivery part (minus engines)
 * SC-TANK-MCB-A - Modular Cargo Bay - Saddle Truss.  Full truss and saddle variants available.
 * _SC-TANK-MCB-B_ - Modular Cargo Bay - Round, flap
 * _SC-TANK-MCB-C_ - Modular Cargo Bay - Round, rotate
@@ -166,8 +167,23 @@ All engines available in various clusters, depending upon engine geometry.
 
 ----
 
-### Satellite Core:
-* Single part probe body/bus system with integrated solar, rcs, fuel, generator, scanner/antenna; everything but the science payload
+### Service Module Core:
+* Single part body/bus system with integrated solar, rcs, fuel, generator, scanner/antenna; everything but the payload
+* Included features:
+  * Fuel tank
+  * Main tank variant and length/model selection
+    * Main tank may have integrated/animated 'service bay'?
+  * Nose adapter selection
+  * Rear adapter selection
+  * Diameter selection
+  * Integrated RCS
+    * w/ vertical offset capability
+    * RCS fuel type selection
+    * RCS model selection
+    * RCS scaling?
+  * Integrated antenna?
+    * Can have antenna options?  (will stock module support switching out antenna models and stats?)
+    * Position set by definition in the main-tank.
 
 ----
 
