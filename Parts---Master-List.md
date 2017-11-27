@@ -176,9 +176,13 @@ All engines available in various clusters, depending upon engine geometry.
   * Nose adapter selection
   * Rear adapter selection
   * Diameter selection
+  * Integrated self-fairing.  Use 'snap-to-second-node' functionality to allow for fairing around the engine.
+    * Airstream shield should be enabled on this one, to allow for shielding of anything stored on/in the SM body.
   * Integrated Solar Panels
     * Options and position determined by main body selection and scale.
-    * This is going to be goddamn ugly -- per-body, per-scale controls?  Yeah...no fucking thanks.
+    * Solar panels are not scaled.  Below certain scales, some panels will simply not fit on the body, so they will be disallowed below certain main-body scales.
+      * Each main body/tank definition will maintain a list of usable solar panel variants, and the minimum body scale at which they can be used.
+      * Each main body/tank definition will specify the # of, positions, and orientation, of each solar panel.  Yes, this means per-body-per-solar-panel setup.  (18 defs for EACH FUCKING TANK LENGTH)
   * Integrated RCS
     * w/ vertical offset capability
     * RCS fuel type selection
