@@ -121,6 +121,17 @@ ST-HAB-F     |      |     |     |     |     |     |
 ST-HAB-G     |      |     |     |     |     |     |
 ST-HAB-H     |      |     |     |     |     |     |
 
+----
+### Inflatable Habitat usage:
+Expandable/inflatable parts require "Rocket Parts" ("Materials Kits" in MKS installs) to be fitted out for use. This represents adding partitions, and all the fittings, life support systems, etc. required for the otherwise empty hab volume to be useful for living and working. There is no requirement that the fitting out parts be delivered at the same time, multiple supply missions might be necessary (see below).
+
+1. To see how much part mass must be delivered to the habitat, right click the part in the VAB parts menu:
+![](https://user-images.githubusercontent.com/17967275/33520014-ed0ff9f6-d76f-11e7-8e0b-ecb5b1a3b093.png)
+
+2. Knowing the required mass of rocket parts, you can then make sure you have an MFT tank that is attached to the Hab part, or could be docked to it later. To do this, place an MFT tank with the fuel selected as 'Rocket Parts." If you right click the part, Configure Containers will show you the mass of parts carried.which you can adjust as required.
+
+3. Once in place for inflation, right click the Hab part, and hit "inflate." If there is a tank attached with parts, they will be drained from that part. If the mass of parts is sufficient, then the Hab will inflate. If the mass of parts is below the required value, the parts drain from the attached tank, and are incremented in the hab part which will show how many more are needed. Another mission or missions can be flown to the station in order to reach the required number of parts, at which point the Hab inflates and is ready for use.
+
 ### USI-LS Part Stats and Functions
 * SOL - EC/S output from integrated solar panels
 * EC  - Kerbal-days of battery capacity
