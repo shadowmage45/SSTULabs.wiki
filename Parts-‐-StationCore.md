@@ -126,7 +126,7 @@ ST-HAB-H     |      |     |     |     |     |     |
 Expandable/inflatable parts require "Rocket Parts" ("Materials Kits" in MKS installs) to be fitted out for use. This represents adding partitions, and all the fittings, life support systems, etc. required for the otherwise empty hab volume to be useful for living and working. There is no requirement that the fitting out parts be delivered at the same time, multiple supply missions might be necessary (see below).
 
 1. To see how much part mass must be delivered to the habitat, right click the part in the VAB parts menu:
-![](https://user-images.githubusercontent.com/17967275/33520014-ed0ff9f6-d76f-11e7-8e0b-ecb5b1a3b093.png)
+<img src="https://user-images.githubusercontent.com/17967275/33520014-ed0ff9f6-d76f-11e7-8e0b-ecb5b1a3b093.png" alt="parts needed to inflate">
 
 2. Knowing the required mass of rocket parts, you can then make sure you have an MFT tank that is attached to the Hab part, or could be docked to it later. To do this, place an MFT tank with the fuel selected as 'Rocket Parts." If you right click the part, Configure Containers will show you the mass of parts carried.which you can adjust as required.
 
