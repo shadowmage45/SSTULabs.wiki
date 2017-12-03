@@ -129,7 +129,7 @@ Expandable/inflatable parts require "Rocket Parts" ("Materials Kits" in MKS inst
 ![find parts needed to inflate](https://user-images.githubusercontent.com/17967275/33520232-ef1b6a74-d773-11e7-94b0-47521fe90465.png)
 In this CFG-10 example, the amount is 9.36t.
 
-2. Knowing the required mass of rocket parts, you can then make sure you have an MFT tank that is attached to the Hab part, or could be docked to it later. To do this, place an MFT tank with the fuel selected as 'Rocket Parts." If you right click the part, Configure Containers will show you the mass of parts carried.which you can adjust as required.
+2. Knowing the required mass of rocket parts, you can then make sure you have an MFT tank that is attached to the Hab part, or could be docked to it later. To do this, place an MFT tank with the fuel selected as 'Rocket Parts." If you right click the part, Configure Containers will show you the mass of parts carried, which you can adjust as required via altering the % of the tank used for Rocket Parts, or via altering the size of the tank.
 ![](https://user-images.githubusercontent.com/17967275/33522380-4f3a268c-d7a8-11e7-92fe-abe4c7fd3515.png)
 In this case the tank has 10.62499t of Rocket Parts.
 
