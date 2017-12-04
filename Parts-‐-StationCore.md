@@ -129,9 +129,14 @@ Expandable/inflatable parts require "Rocket Parts" ("Materials Kits" in MKS inst
 ![find parts needed to inflate](https://user-images.githubusercontent.com/17967275/33520232-ef1b6a74-d773-11e7-94b0-47521fe90465.png)
 In this CFG-10 example, the amount is 9.36t.
 
+You can also place the part in the VAB/SPH, then right click the part. It shows the Inflation Resource needed, and how many units are required for inflation.
+![units required](https://user-images.githubusercontent.com/17967275/33576074-ec4a888c-d8fb-11e7-9048-7068da66beca.png)
+
 2. Knowing the required mass of rocket parts, you can then make sure you have an MFT tank that is attached to the Hab part, or could be docked to it later. To do this, place an MFT tank with the fuel selected as 'Rocket Parts." If you right click the part, Configure Containers will show you the mass of parts carried, which you can adjust as required via altering the % of the tank used for Rocket Parts, or via altering the size of the tank.
 ![](https://user-images.githubusercontent.com/17967275/33522380-4f3a268c-d7a8-11e7-92fe-abe4c7fd3515.png)
 In this case the tank has 10.62499t of Rocket Parts.
+
+If using the units of RocketParts to scale a tank rather than mass, simply select RocketParts as the "fuel" for the tank in question, then adjust the size until you have the desired number of units.
 
 3. Once in place for inflation, right click the Hab part, and hit "inflate." If there is a tank attached with parts, they will be drained from that part. If the mass of parts is sufficient, then the Hab will inflate. If the mass of parts is below the required value, the parts drain from the attached tank, and are incremented in the hab part which will show how many more are needed. Another mission or missions can be flown to the station in order to reach the required number of parts, at which point the Hab inflates and is ready for use.
 
