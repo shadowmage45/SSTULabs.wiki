@@ -1,8 +1,7 @@
 SSTU - Parts - Master List
 ----
 _Italics_ denote part is not finished, may be in concept, planning, or development phase.
-### Ship Core:
-#### General:  
+### General:  
 * SC-GEN-RBDC - Customizable Radial Booster Decoupler
 * SC-GEN-PDC - Procedural Decoupler
 * SC-GEN-PPC - Procedural Probe Core
@@ -28,7 +27,7 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * _SC-GEN-MDC - Modular Decoupler_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 * _SC-GEN-MPC - Modular Probe Core_ - Scalable with model-selection (Lattice, standard, octagonal, near-future truss)
 
-#### Fuel Tanks:
+### Fuel Tanks:
 * SC-TANK-MFT-A - Modular Fuel Tank - Hydrolox Variant
 * SC-TANK-MFT-B - Modular Fuel Tank - Kerolox Variant
 * SC-TANK-MFT-C - Modular Fuel Tank - Cryogenic - single tank (no interstage or piping)
@@ -45,7 +44,7 @@ _Italics_ denote part is not finished, may be in concept, planning, or developme
 * _SC-TANK-MCB-C_ - Modular Cargo Bay - Round, rotate
 * _SC-TANK-MCB-D_ - Modular Cargo Bay - Round, drop bay
 
-#### Engines:
+### Engines:
 All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-F1
 * SC-ENG-F1B
@@ -83,6 +82,7 @@ All engines available in various clusters, depending upon engine geometry.
 * SC-ENG-SRB-A - Lower Stage Modular SRB.  Select the diameter, number of segments in the editor, and nozzle model.  Includes multiple segment styles of various lengths and appearance.
 * SC-ENG-SRB-U - Upper Stage Modular SRB.  Select the diameter, length of body, and nozzle models in the editor.  Some nozzles include attitude control RCS thrusters (rcs fuel included when applicable).
 
+### Ship Core:
 #### Series A (1.875 command pod) - Soyuz inspired:  
 * SC-A-OM
 * SC-A-DM
